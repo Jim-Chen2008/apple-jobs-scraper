@@ -16,14 +16,14 @@
    }
   ],
   "positionId": "114438029",
-  "postingDate": "2026年11月29日",
+  "postingDate": "2026年11月30日",
   "postingTitle": "CN-Store Leader",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-11-29T08:26:23.343501269Z",
+  "postDateInGMT": "2026-11-30T09:36:16.008046590Z",
   "transformedPostingTitle": "cn-store-leader",
   "reqId": "PIPE-114438029",
   "managedPipelineRole": true,
@@ -56,14 +56,14 @@
    }
   ],
   "positionId": "114438255",
-  "postingDate": "2026年11月29日",
+  "postingDate": "2026年11月30日",
   "postingTitle": "CN-Senior Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-11-29T08:26:23.343508390Z",
+  "postDateInGMT": "2026-11-30T09:36:16.008055583Z",
   "transformedPostingTitle": "cn-senior-manager",
   "reqId": "PIPE-114438255",
   "managedPipelineRole": true,
@@ -96,14 +96,14 @@
    }
   ],
   "positionId": "114438027",
-  "postingDate": "2026年11月29日",
+  "postingDate": "2026年11月30日",
   "postingTitle": "CN-Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-11-29T08:26:23.343509834Z",
+  "postDateInGMT": "2026-11-30T09:36:16.008057035Z",
   "transformedPostingTitle": "cn-manager",
   "reqId": "PIPE-114438027",
   "managedPipelineRole": true,
@@ -136,14 +136,14 @@
    }
   ],
   "positionId": "114438030",
-  "postingDate": "2026年11月29日",
+  "postingDate": "2026年11月30日",
   "postingTitle": "CN-Specialist",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-11-29T08:26:23.343511082Z",
+  "postDateInGMT": "2026-11-30T09:36:16.008058283Z",
   "transformedPostingTitle": "cn-specialist",
   "reqId": "PIPE-114438030",
   "managedPipelineRole": true,
@@ -756,46 +756,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200693626",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200675943-0351",
-  "jobSummary": "Imagine what you could do here. At Apple, new ideas have a way of becoming phenomenal products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Do you love thinking analytically? Are you passionate about applying financial acumen to navigate complex commercial challenges? \n\nThe Greater China Sales Finance team is seeking a motivated and analytical Financial Analyst to support commercial investment decisions, evaluate go-to-market strategies, and modernize finance workflows through data analytics and technology.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-BJS",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Beijing",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200675943",
-  "postingDate": "2026年11月10日",
-  "postingTitle": "Financial Analyst – Greater China Sales Finance, Route-to-Market (RTM)",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-11-10T09:05:51.495Z",
-  "transformedPostingTitle": "financial-analyst-greater-china-sales-finance-route-to-market-rtm",
-  "reqId": "200675943-0351",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Corporate Functions",
-   "teamID": "teamsAndSubTeams-CORSV",
-   "teamCode": "CORSV"
-  },
-  "type": "PIPE",
-  "homeOffice": false,
-  "jobPositionId": "PIPE-200675943",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -2776,15 +2736,15 @@
    }
   ],
   "positionId": "200581775",
-  "postingDate": "2026年11月27日",
-  "postingTitle": "System Product Design Engineer",
+  "postingDate": "2026年11月30日",
+  "postingTitle": "Input / Mac Product Design Engineer",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-11-27T08:25:03.546Z",
-  "transformedPostingTitle": "system-product-design-engineer",
+  "postDateInGMT": "2026-11-30T08:45:32.196Z",
+  "transformedPostingTitle": "input-mac-product-design-engineer",
   "reqId": "200581775-1199",
   "managedPipelineRole": false,
   "standardWeeklyHours": 40,
@@ -3077,6 +3037,46 @@
   "homeOffice": false,
   "jobPositionId": "PIPE-200628625",
   "isMultiLocation": true,
+  "postExternal": true
+ },
+ {
+  "id": "200677823-3715",
+  "jobSummary": "Imagine what you could do here. At Apple, new ideas become extraordinary products, services and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you can accomplish. Would you like to shape the future of Apple's products and platform, and impact some of the most far-reaching software in the world?\n\nThe Core Data & Intelligence organization builds the data, models and services that accelerate the growth of Apple's services. This role sits on the team focused on iCloud. We enable better products, features and infrastructure for iCloud users, who access all their content across apps (Photos, Mail, Messages, FaceTime, Calendar and more) from all their devices, all the time. We do that by providing consistent, scalable, timely, accurate, complete and fully integrated data infrastructure and capabilities that accurately surface relevant information.\n\nWe're looking for an exceptional Data and Applied AI Engineer with a strong background in distributed data processing, sharp and demonstrable data intuition, and a passion for using data to make Apple's products and platform better. If hard, high-leverage problems at scale energize you, we'd love to hear from you.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200677823",
+  "postingDate": "2026年11月30日",
+  "postingTitle": "Senior Data and Applied AI Engineer, Core Data & Intelligence",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-11-30T03:00:44.308Z",
+  "transformedPostingTitle": "senior-data-and-applied-ai-engineer-core-data-intelligence",
+  "reqId": "200677823-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Software and Services",
+   "teamID": "teamsAndSubTeams-SFTWR",
+   "teamCode": "SFTWR"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200677823",
+  "isMultiLocation": false,
   "postExternal": true
  },
  {
@@ -4996,46 +4996,6 @@
   "type": "PIPE",
   "homeOffice": false,
   "jobPositionId": "PIPE-200693838",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200682872-3715",
-  "jobSummary": "Would you like to drive the future of Apple’s products, applications, and platform while having the unique opportunity to impact some of the most far-reaching software in the world? The Apple Services Engineering (ASE) organization leads the development and innovation on Apple’s cloud-centric products and experiences for users all over the world, including iCloud+, Photos, Mail, Messages, FaceTime, Calendar, Notes, etc. We are the foundation on which Apple’s software developers build the products that our customers love. Our multi-disciplinary data team plays a fundamental role in this mission by partnering closely with product, engineering, and business teams to develop a culture of leveraging data to inform and craft our strategy.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200682872",
-  "postingDate": "2026年11月06日",
-  "postingTitle": "Senior Product Data Scientist, iCloud",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-11-06T06:54:49.899Z",
-  "transformedPostingTitle": "senior-product-data-scientist-icloud",
-  "reqId": "200682872-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200682872",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -8676,7 +8636,7 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200681413",
-  "isMultiLocation": false,
+  "isMultiLocation": true,
   "postExternal": true
  },
  {
@@ -14640,46 +14600,6 @@
   "postExternal": true
  },
  {
-  "id": "200677823-3715",
-  "jobSummary": "Imagine what you could do here. At Apple, new ideas become extraordinary products, services and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you can accomplish. Would you like to shape the future of Apple's products and platform, and impact some of the most far-reaching software in the world?\n\nThe Core Data & Intelligence organization builds the data, models and services that accelerate the growth of Apple's services. This role sits on the team focused on iCloud. We enable better products, features and infrastructure for iCloud users, who access all their content across apps (Photos, Mail, Messages, FaceTime, Calendar and more) from all their devices, all the time. We do that by providing consistent, scalable, timely, accurate, complete and fully integrated data infrastructure and capabilities that accurately surface relevant information.\n\nWe're looking for an exceptional Data and Applied AI Engineer with a strong background in distributed data processing, sharp and demonstrable data intuition, and a passion for using data to make Apple's products and platform better. If hard, high-leverage problems at scale energize you, we'd love to hear from you.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200677823",
-  "postingDate": "2026年8月13日",
-  "postingTitle": "Senior Data and Applied AI Engineer, Core Data & Intelligence",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-13T15:35:33.342Z",
-  "transformedPostingTitle": "senior-data-and-applied-ai-engineer-core-data-intelligence",
-  "reqId": "200677823-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200677823",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200676925-3715",
   "jobSummary": "Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world? Join Apple’s Information Systems and Technology (IS&T) organization.  IS&T is the engine behind everything Apple does for customers and for the people who build for them. It’s Apple’s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions, and keeping the technology that defines modern life running flawlessly, IS&T makes the impossible feel effortless.\n\nDo you love building solutions to handle global complexity and immense scale? Imagine what you could do here.\n\nSales and Operations Engineering is part of IS&T and drives the technology behind Apple's global operations, sales, and supply chain. The team connects the systems that move products from factory to customer — bridging sales platforms with the operational infrastructure that keeps Apple running at scale and ensuring Apple's technology and business priorities move in lockstep.",
   "locations": [
@@ -18176,15 +18096,15 @@
    }
   ],
   "positionId": "200581776",
-  "postingDate": "2026年11月27日",
-  "postingTitle": "In-Region Product Design Engineer - ( Mechanical)",
+  "postingDate": "2026年11月30日",
+  "postingTitle": "Product Design Engineer - iPad",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-11-27T08:40:21.330Z",
-  "transformedPostingTitle": "in-region-product-design-engineer-mechanical",
+  "postDateInGMT": "2026-11-30T08:35:16.563Z",
+  "transformedPostingTitle": "product-design-engineer-ipad",
   "reqId": "200581776-3435",
   "managedPipelineRole": false,
   "standardWeeklyHours": 40,
@@ -19396,7 +19316,7 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200684399",
-  "isMultiLocation": false,
+  "isMultiLocation": true,
   "postExternal": true
  },
  {

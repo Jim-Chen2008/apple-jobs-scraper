@@ -540,6 +540,21 @@
   "description": "You will take ownership of sophisticated characterization and debugging frameworks for Mac platforms. Operating on a global scale, your expertise will bridge the gap between initial hardware architecture and final mass production, directly optimizing the quality of Mac systems. Expect to work closely with diverse, cross-functional engineering teams, with potential travel required to support worldwide operations."
  },
  {
+  "title": "Senior Data and Applied AI Engineer, Core Data & Intelligence",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200677823",
+  "postingDate": "2026年11月30日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200677823/senior-data-and-applied-ai-engineer-core-data-intelligence",
+  "minimumQualifications": "8+ years building efficient, large-scale data pipelines with Spark and other distributed data technologies (such as Hadoop, Presto, Flink or Druid).\nHighly proficient in at least one of Java, Python or Scala, with strong SQL skills.\nDeep expertise in data principles, data architecture and data modeling.\nSolid grasp of the data lifecycle, including lineage, governance, privacy, retention and anonymity.\nHands-on experience working with LLMs and developing AI agents.\nBachelor's degree in Computer Science or Engineering, or equivalent work experience in data engineering.",
+  "preferredQualifications": "Experience designing and building LLM-powered applications and intelligent agents at scale.\nExperience in a complex, matrixed organization on cross-functional or cross-business projects.\nStrong communication and collaboration skills, with the ability to lead discussions on technology strategy and approach.\nA track record of improving how an organization uses data.",
+  "description": "You will build large-scale data pipelines and backend services, and partner closely with teams across iCloud to turn business needs into data solutions, iterating quickly at every stage of the pipeline. You will have real ownership and influence over the data platform that powers iCloud analytics and drives decisions across our products."
+ },
+ {
   "title": "SRE Engineer",
   "team": "Software and Services",
   "teamCode": "SFTWR",
@@ -808,21 +823,6 @@
   "minimumQualifications": "BS in Electrical Engineering, Computer Engineering, or equivalent practical experience (MS/PhD preferred).\nProven experience managing, mentoring, or serving as a technical lead for hardware/software integration or RF engineering teams.\nStrong software engineering background with proficiency in C/C++, Python, or similar languages for test automation and algorithm development.\nSolid foundation in RF fundamentals, communications theory, RF metrics, and hardware impairments.\nHands-on familiarity with RF/Wireless lab equipment, test methodologies, and calibration systems.\nExcellent verbal and written English communication skills.",
   "preferredQualifications": "Deep domain expertise in wireless protocols (e.g., Cellular, Wi-Fi, Bluetooth, NFC, UWB) with proven experience architecting advanced test systems and leveraging statistical data tools to drive technical strategy.\nDemonstrated track record of building, mentoring, and scaling high-performing engineering teams while fostering accountability and technical excellence.\nProven ability to partner collaboratively across multidisciplinary teams—including Hardware, Firmware, Operations, and EPM—from early architecture through high-volume production.\nSkilled at navigating competing priorities, resolving cross-functional trade-offs, and driving consensus under tight schedule and quality constraints.\nExcellent communication and executive presence, with the ability to articulate complex technical trade-offs clearly and influence across organizational boundaries.",
   "description": "Lead, mentor, and grow a high-performing team of RF System Integration engineers, fostering a culture of technical excellence, innovation, and accountability.\nDrive the architecture, development, and continuous improvement of a multi-faceted C/C++ and Python RF automation software suite.\nOversee the design, validation, and optimization of RF calibration and testing algorithms across leading and emerging wireless standards.\nDefine technical roadmaps, manage resource allocation, and guide project execution from early concept and architecture through mass production.\nPartner closely with cross-functional teams—including RF Hardware, Firmware, Silicon Validation, Operations, and EPMs—to resolve complex system-level RF issues and drive root-cause analysis.\nEstablish rigorous engineering processes, review key technical designs and statistical test data, and navigate schedule, quality, and performance trade-offs.\nCommunicate project status, technical risks, and strategic trade-offs clearly to executive leadership and cross-functional stakeholders."
- },
- {
-  "title": "Senior Product Data Scientist, iCloud",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200682872",
-  "postingDate": "2026年11月06日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200682872/senior-product-data-scientist-icloud",
-  "minimumQualifications": "8+ years in a data analytics or data science role (6+ years in a data science role).\n\nYou have excellent verbal and written communication skills and experience communicating technical concepts to senior executive audiences in order to influence decisions with data.\n\nYou have proven experience in SQL and at least one programming language (e.g., Python, R) and are comfortable developing code in a team environment (e.g., git, notebooks, testing).\n\nYou think about data in terms of statistical distributions and have a big enough analytics toolbox to know how to find patterns in data, identify targets for performance, and identify sources of variance about those targets.\n\nYou use good judgment balancing art and science when visually communicating information using state-of-the-art visualization tools\n\nYou have engineered information out of massive and complex datasets, e.g., Spark.\n\nYou are self-motivated and curious with proven creative and critical thinking capabilities and a highly developed aim to improve how things work.\n\nYou have a high tolerance for ambiguity. You find a way through. You anticipate. You connect and synthesize.",
-  "preferredQualifications": "Advanced degree (Master's or PhD) in a quantitative field such as Mathematics, Statistics, Computer Science, Engineering, Economics, or Physics.\nDeep, hands-on experience designing and evaluating experiments beyond standard A/B tests, e.g., causal inference, quasi-experimental methods, or Bayesian approaches — when a clean randomized test isn't available.\nStrong product sense and a passion for building great in-app experiences. You've used data to shape apps, user journeys, and engagement, and care about translating analysis into friction-free, delightful outcomes for users.\nExperience working with consumer product data at massive scale, and comfortable with the engineering tradeoffs that come with it (sampling, latency, cost).\nA track record of mentoring or leading other data scientists/analysts, and raising the technical bar of a team.\n",
-  "description": "As a Senior Product Data Scientist on iCloud's data team, you'll turn complex product and behavioral data into a clear narrative that shapes how ASE builds iCloud+, Photos, Mail, Messages, FaceTime, Calendar, and Notes. You'll partner directly with product, engineering, and business leaders to define the metrics and experiments that measure our impact, then translate that analysis into insights senior leadership can act on. This is a high-visibility role for someone who's energized by ambiguity and wants their work to directly move product strategy.\n\nWe are looking for someone with a track record in identifying, executing, distilling and communicating technical projects to senior leadership, leading to better, more data-informed decision-making.\n"
  },
  {
   "title": "Staff Software Engineer - Apple Data Platform",
@@ -2848,21 +2848,6 @@
   "minimumQualifications": "Bachelor’s degree in Computer Science, Information Technology, or a related field.\nStrong experience in infrastructure operations, cloud platforms, capacity planning, or technical program leadership.\nExperience coordinating cross-team planning initiatives in complex, highly scaled infrastructure environments.\nAbility to translate complex infrastructure data and analytics into strategic insights for senior leadership.\nExcellent analytical, communication, and stakeholder management skills.",
   "preferredQualifications": "7–10+ years of experience in infrastructure operations, cloud platforms, capacity planning, or technical program leadership.\nStrong understanding of AI/ML concepts, compute infrastructure, cloud platforms, and large-scale distributed systems.\nSolid understanding of hybrid infrastructure environments spanning both physical data centers and cloud platforms.\nExperience with infrastructure planning, capacity governance, or infrastructure strategy functions.\nExperience working with infrastructure telemetry, observability platforms, or capacity analytics tools.\nExposure to AI-driven analytics or automated infrastructure planning systems.",
   "description": "As the orchestrator of cross-functional IS and systems, you will partner with engineering, operations, security, and finance leaders to oversee complex infrastructure programs. You will also bring the executive presence required to distill complex technical programs into clear, strategic updates for senior leadership and key stakeholders.\n"
- },
- {
-  "title": "Senior Data and Applied AI Engineer, Core Data & Intelligence",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200677823",
-  "postingDate": "2026年8月13日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200677823/senior-data-and-applied-ai-engineer-core-data-intelligence",
-  "minimumQualifications": "8+ years building efficient, large-scale data pipelines with Spark and other distributed data technologies (such as Hadoop, Presto, Flink or Druid).\nHighly proficient in at least one of Java, Python or Scala, with strong SQL skills.\nDeep expertise in data principles, data architecture and data modeling.\nSolid grasp of the data lifecycle, including lineage, governance, privacy, retention and anonymity.\nHands-on experience working with LLMs and developing AI agents.\nBachelor's degree in Computer Science or Engineering, or equivalent work experience in data engineering.",
-  "preferredQualifications": "Experience designing and building LLM-powered applications and intelligent agents at scale.\nExperience in a complex, matrixed organization on cross-functional or cross-business projects.\nStrong communication and collaboration skills, with the ability to lead discussions on technology strategy and approach.\nA track record of improving how an organization uses data.",
-  "description": "You will build large-scale data pipelines and backend services, and partner closely with teams across iCloud to turn business needs into data solutions, iterating quickly at every stage of the pipeline. You will have real ownership and influence over the data platform that powers iCloud analytics and drives decisions across our products."
  },
  {
   "title": "Site Reliability Engineer ",
