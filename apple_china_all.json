@@ -16,14 +16,14 @@
    }
   ],
   "positionId": "114438029",
-  "postingDate": "2026年11月30日",
+  "postingDate": "2026年12月01日",
   "postingTitle": "CN-Store Leader",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-11-30T09:36:16.008046590Z",
+  "postDateInGMT": "2026-12-01T17:08:50.529252434Z",
   "transformedPostingTitle": "cn-store-leader",
   "reqId": "PIPE-114438029",
   "managedPipelineRole": true,
@@ -56,14 +56,14 @@
    }
   ],
   "positionId": "114438255",
-  "postingDate": "2026年11月30日",
+  "postingDate": "2026年12月01日",
   "postingTitle": "CN-Senior Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-11-30T09:36:16.008055583Z",
+  "postDateInGMT": "2026-12-01T17:08:50.529260319Z",
   "transformedPostingTitle": "cn-senior-manager",
   "reqId": "PIPE-114438255",
   "managedPipelineRole": true,
@@ -96,14 +96,14 @@
    }
   ],
   "positionId": "114438027",
-  "postingDate": "2026年11月30日",
+  "postingDate": "2026年12月01日",
   "postingTitle": "CN-Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-11-30T09:36:16.008057035Z",
+  "postDateInGMT": "2026-12-01T17:08:50.529261607Z",
   "transformedPostingTitle": "cn-manager",
   "reqId": "PIPE-114438027",
   "managedPipelineRole": true,
@@ -136,14 +136,14 @@
    }
   ],
   "positionId": "114438030",
-  "postingDate": "2026年11月30日",
+  "postingDate": "2026年12月01日",
   "postingTitle": "CN-Specialist",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-11-30T09:36:16.008058283Z",
+  "postDateInGMT": "2026-12-01T17:08:50.529263183Z",
   "transformedPostingTitle": "cn-specialist",
   "reqId": "PIPE-114438030",
   "managedPipelineRole": true,
@@ -596,6 +596,46 @@
   "type": "PIPE",
   "homeOffice": false,
   "jobPositionId": "PIPE-200663743",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200697180-0351",
+  "jobSummary": "At Apple, software quality isn't one-size-fits-all. The International QA team ensures that our software platforms have best-in-class user experience and meet the requirements of every market we ship in. Our team is distributed across APAC and EMEA, keeping us close to the markets and customers we represent.\n\nWe're looking for a Software Integrity Engineer who will advance and scale compliance and regulatory testing for the China market using modern technologies, including AI. The focus for this role is making sure Apple's software meets China's regulatory requirements at launch and stays compliant as those requirements change.\n\nIf you care about getting the details right for customers in China, and want to build the tools and test systems that keep Apple compliant at scale, we'd love to hear from you.\n",
+  "locations": [
+   {
+    "postLocationId": "postLocation-BJS",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Beijing",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200697180",
+  "postingDate": "2026年12月01日",
+  "postingTitle": "Software Integrity Engineer, International QA",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-01T16:10:42.409Z",
+  "transformedPostingTitle": "software-integrity-engineer-international-qa",
+  "reqId": "200697180-0351",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Software and Services",
+   "teamID": "teamsAndSubTeams-SFTWR",
+   "teamCode": "SFTWR"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200697180",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -2041,7 +2081,7 @@
  },
  {
   "id": "200670629-0351",
-  "jobSummary": "If you are passionate about advancing video understanding, video generation, and photography intelligence, and are driven to pursue excellence, embrace challenges, collaborate with others, and learn new things along the way, Apple is the right place for you. We are looking for engineers who combine deep technical expertise, creativity, and systems thinking to push the boundaries of video intelligence.",
+  "jobSummary": "Join Apple's China Vision Lab to build the next generation of multimodal intelligence for video and photography. As an intern, you will work on models that understand, reason about, and help people capture their moments, from long-form video comprehension to intelligent photo capture and curation, with the potential to reach over a billion Apple devices.",
   "locations": [
    {
     "postLocationId": "postLocation-BJS",
@@ -2057,14 +2097,14 @@
   ],
   "positionId": "200670629",
   "postingDate": "2026年7月01日",
-  "postingTitle": "Computer Vision / Machine Learning Intern (Video Intelligence)",
+  "postingTitle": "CV/ML Intern (Video Reasoning & Photography Intelligence)",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
   "postDateInGMT": "2026-07-01T09:43:37.503Z",
-  "transformedPostingTitle": "computer-vision-machine-learning-intern-video-intelligence",
+  "transformedPostingTitle": "cv-ml-intern-video-reasoning-photography-intelligence",
   "reqId": "200670629-0351",
   "managedPipelineRole": false,
   "standardWeeklyHours": 40,
@@ -3037,6 +3077,166 @@
   "homeOffice": false,
   "jobPositionId": "PIPE-200628625",
   "isMultiLocation": true,
+  "postExternal": true
+ },
+ {
+  "id": "200696619-3715",
+  "jobSummary": "Apple is a place where extraordinary people gather to do their best work. Together we create products and experiences people once couldn’t have envisioned - and now can’t imagine living without. If you’re excited by the idea of making a real impact, and joining a team where we pride ourselves in being one of the most diverse and expansive companies in the world a career with Apple might be your dream job… Just be prepared to dream big!  \n\nSDS Apple Online Store Fraud Investigation team is a high-impact team of investigators whose goal is to improve Online Store Shopping Experience by mitigating the risk associated with Online purchases. Strong analytical skills and ability to always prioritise business need is a requirement.   \n\nThis regional team enhances the overall customer experience by efficiently and correctly analyzing purchases for fraudulent activity, connecting with customers to obtain additional information, and determining the appropriate next steps for the customer and Apple in a wide range of scenarios.   \n\nThe team is looking for someone to step in and make a difference. Previous fraud investigation experience would be an advantage.   \n\nThis role is located at the Apple corporate campus in Shanghai.\n",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200696619",
+  "postingDate": "2026年12月01日",
+  "postingTitle": "SDS ASO Fraud Investigator",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-01T07:03:42.533Z",
+  "transformedPostingTitle": "sds-aso-fraud-investigator",
+  "reqId": "200696619-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Corporate Functions",
+   "teamID": "teamsAndSubTeams-CORSV",
+   "teamCode": "CORSV"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200696619",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200688111-3715",
+  "jobSummary": "We build and operate the internal developer platform used by every engineering team in the Wallet, Payments and Commerce organization. The platform covers the full software development lifecycle, from scaffolding a new service through building and releasing it, provisioning the cloud infrastructure and data stores it depends on, deploying it across multiple regions, and giving teams the observability and operational tooling they need to run it in production.\n\nAs demand for these services grows, we are expanding the team that builds the platform beneath them. We work under strict privacy, security and compliance requirements, and we hold a high bar for engineering quality. The platform exists so teams can build and ship new products faster and more reliably than they could on their own.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200688111",
+  "postingDate": "2026年12月01日",
+  "postingTitle": "Senior Software Platform Engineer, Apple Pay",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-01T05:22:01.708Z",
+  "transformedPostingTitle": "senior-software-platform-engineer-apple-pay",
+  "reqId": "200688111-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Software and Services",
+   "teamID": "teamsAndSubTeams-SFTWR",
+   "teamCode": "SFTWR"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200688111",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200690318-3715",
+  "jobSummary": "The people here at Apple don't just build products - they build the kind of wonder that's revolutionized entire industries. It's the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry- leading environmental efforts. Join Apple, and help us leave the world better than we found it.  This position will give you the opportunity to bring our revolutionary products and amazing technology to the world by working closely with our global Apple teams to discover the root cause of product failures. You will be given every resource you need to push the boundaries of what is possible, to do the best work of your life.\n",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200690318",
+  "postingDate": "2026年12月01日",
+  "postingTitle": "Failure Analysis Engineer - Electrical Engineering",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-01T01:52:13.783Z",
+  "transformedPostingTitle": "failure-analysis-engineer-electrical-engineering",
+  "reqId": "200690318-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Hardware",
+   "teamID": "teamsAndSubTeams-HRDWR",
+   "teamCode": "HRDWR"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200690318",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200696483-3715",
+  "jobSummary": "Apple is a place where extraordinary people capture to do their best work. Just be ready to dream big!\n\nThe people here at Apple don’t just build products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it!\n\nImaging what you could do here. At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication to your job and there’s no telling what you could accomplish.\n",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200696483",
+  "postingDate": "2026年11月30日",
+  "postingTitle": "DFM Intern",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-11-30T15:31:17.312Z",
+  "transformedPostingTitle": "dfm-intern",
+  "reqId": "200696483-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Operations and Supply Chain",
+   "teamID": "teamsAndSubTeams-OPMFG",
+   "teamCode": "OPMFG"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200696483",
+  "isMultiLocation": false,
   "postExternal": true
  },
  {
@@ -18040,42 +18240,42 @@
   "postExternal": true
  },
  {
-  "id": "200401406-3715",
-  "jobSummary": "The people here at Apple don't just build products - they build the kind of wonder that's revolutionized entire industries. It's the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it.\n\nAs a Software Development Engineer at Apple, you will be responsible for assisting in the design, development, testing and support of all the workflow and data collection systems built and maintained by the Battery Data Systems team. This includes features and workflows in the MES system, integration with a variety of tools, local and abroad, that feed data into the MES and other data collection systems, and design and development of new applications as needed.",
+  "id": "200696584-3435",
+  "jobSummary": "Apple is a place where extraordinary people gather to do their best work. Just be ready to dream big. The people here at Apple don’t just build products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it. \n\nImaging what you could do here. At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication to your job and there’s no telling what you could accomplish. Our enclosure global supply management team is responsible for the sourcing, manufacturing development, execution and production of Apple's differentiated and unique mechanical enclosure parts. \n\nPart of Apple's core business is the creation and development of our world-class mechanical / industrial designs and as such, the management of the supply chains is required to be equally unique, innovative and specialized. Due to the importance of this discipline in the definition of Apple's brand, this business group must innovate not only our products, but also the very business processes by which we accomplish our objectives. The complicated balance between the need to achieve ground breaking mechanical developments and business execution creates challenges that drive processes that require a bridge from engineering risk to manufacturing capability to business needs. ",
   "locations": [
    {
-    "postLocationId": "postLocation-SGI",
+    "postLocationId": "postLocation-SHZ",
     "city": "",
     "stateProvince": "",
     "countryName": "China",
     "metro": "",
     "region": "",
-    "name": "Shanghai",
+    "name": "Shenzhen",
     "countryID": "iso-country-CHN",
     "level": 5
    }
   ],
-  "positionId": "200401406",
-  "postingDate": "2022年7月15日",
-  "postingTitle": "Software Development Engineer - Tool Integration",
+  "positionId": "200696584",
+  "postingDate": "2026年11月30日",
+  "postingTitle": "Enclosure Global Supply Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2022-07-15T10:18:09.806Z",
-  "transformedPostingTitle": "software-development-engineer-tool-integration",
-  "reqId": "200401406-3715",
+  "postDateInGMT": "2026-11-30T20:12:11.319Z",
+  "transformedPostingTitle": "enclosure-global-supply-manager",
+  "reqId": "200696584-3435",
   "managedPipelineRole": false,
   "standardWeeklyHours": 40,
   "team": {
-   "teamName": "Hardware",
-   "teamID": "teamsAndSubTeams-HRDWR",
-   "teamCode": "HRDWR"
+   "teamName": "Operations and Supply Chain",
+   "teamID": "teamsAndSubTeams-OPMFG",
+   "teamCode": "OPMFG"
   },
-  "type": "PIPE",
+  "type": "REQ",
   "homeOffice": false,
-  "jobPositionId": "PIPE-200401406",
+  "jobPositionId": "REQ-200696584",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -19241,7 +19441,7 @@
  },
  {
   "id": "200683731-3435",
-  "jobSummary": "Imagine what you could do here! At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. \n\nThe people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it! \n\nApple Manufacturing Design Engineers (MDE’s) are extraordinary engineers that provide end to end manufacturing and process solutions for key design features. This includes manufacturing process development and capability (includes incorporating all aspects of equipment, consumables, key parameters, process setup, and qualification), selection and/or design of manufacturing equipment, automation, and strategic R&D.",
+  "jobSummary": "Imagine what you could do here! At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. \n\nThe people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it! \n\nApple Manufacturing Design Engineers (MDE’s) are extraordinary engineers that provide end to end manufacturing and process solutions for key design features. This includes manufacturing process development and capability (includes incorporating all aspects of equipment, consumables, key parameters, process setup, and qualification), selection and/or design of manufacturing equipment, automation, and strategic R&D. This also demands scaling up NPI process in mass production with world class factory management skills and Lean manufacturing knowledge. ",
   "locations": [
    {
     "postLocationId": "postLocation-SHZ",
@@ -20436,6 +20636,46 @@
   "type": "PIPE",
   "homeOffice": false,
   "jobPositionId": "PIPE-200237136",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200696583-3916",
+  "jobSummary": "Apple is a place where extraordinary people gather to do their best work. Just be ready to dream big. The people here at Apple don’t just build products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it. \n\nImaging what you could do here. At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication to your job and there’s no telling what you could accomplish. Our enclosure global supply management team is responsible for the sourcing, manufacturing development, execution and production of Apple's differentiated and unique mechanical enclosure parts. \n\nPart of Apple's core business is the creation and development of our world-class mechanical / industrial designs and as such, the management of the supply chains is required to be equally unique, innovative and specialized. Due to the importance of this discipline in the definition of Apple's brand, this business group must innovate not only our products, but also the very business processes by which we accomplish our objectives. The complicated balance between the need to achieve ground breaking mechanical developments and business execution creates challenges that drive processes that require a bridge from engineering risk to manufacturing capability to business needs. ",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SUZ",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Suzhou",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200696583",
+  "postingDate": "2026年11月30日",
+  "postingTitle": "Enclosure Global Supply Manager",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-11-30T20:11:13.541Z",
+  "transformedPostingTitle": "enclosure-global-supply-manager",
+  "reqId": "200696583-3916",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Operations and Supply Chain",
+   "teamID": "teamsAndSubTeams-OPMFG",
+   "teamCode": "OPMFG"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200696583",
   "isMultiLocation": false,
   "postExternal": true
  },
