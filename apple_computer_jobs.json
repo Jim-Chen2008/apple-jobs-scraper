@@ -90,7 +90,67 @@
   "description": "In this role, you will drive next-generation iPhone hardware development from early concept through mass production. You’ll participate system integration for rigid and flexible boards, develop comprehensive test plans, and guide our contract manufacturing teams through engineering builds to ensure the highest quality."
  },
  {
-  "title": "Software Integrity Engineer, International QA",
+  "title": "Computer Vision / Machine Learning Intern (Video Reasoning & Photography Intelligence)",
+  "team": "Machine Learning and AI",
+  "teamCode": "MLAI",
+  "category": "core",
+  "positionId": "200697411",
+  "postingDate": "2026年12月02日",
+  "locations": [
+   "Beijing"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200697411/computer-vision-machine-learning-intern-video-reasoning-photography-intelligence",
+  "minimumQualifications": "Currently pursuing a Master's or PhD degree (exceptional Bachelor's students will be considered) in Computer Science, Electrical Engineering, or a related field\nAvailable for a full-time, on-site internship of at least 6 months in Beijing\nStrong foundation in computer vision and deep learning\nHands-on experience with PyTorch\nSolid programming skills in Python; C++ is a plus\nExperience with at least one of: multimodal LLMs / VLMs, video understanding, or image understanding and aesthetics",
+  "preferredQualifications": "Publications in top-tier conferences (e.g. CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, ACL, EMNLP, SIGGRAPH / SIGGRAPH Asia)\nResearch or industry experience in video LLMs or visual reasoning (e.g., chain-of-thought, RL-based reasoning such as GRPO)\nExperience with photography-related perception, such as aesthetics assessment, composition analysis, or image / video quality assessment\nFamiliarity with large-scale training or post-training (SFT, RLHF / RL) of multimodal models\nExperience with model compression or on-device inference (Core ML, MLX, or similar)\nTeam-oriented, results-oriented, and self-motivated, with strong communication skills\n",
+  "description": "The Video Reasoning & Photography Intelligence Intern will join the China Vision Lab under the Video Engineering organization, contributing to the development of computer vision and multimodal machine perception technologies across Apple's ecosystem.\n\nIn this role, you will research and develop machine learning models in areas such as video reasoning, multimodal video understanding, and photography intelligence. You will work on advanced algorithms and models that are optimized to run efficiently across a range of Apple products, including iPhone, iPad, Mac, and Apple Vision Pro.\n\nThis position offers a unique opportunity to bridge research and product. You will collaborate closely with researchers and engineers to prototype new ideas and help transfer them toward product."
+ },
+ {
+  "title": "Machine Learning Engineer Intern, Video Generation",
+  "team": "Machine Learning and AI",
+  "teamCode": "MLAI",
+  "category": "core",
+  "positionId": "200697433",
+  "postingDate": "2026年12月02日",
+  "locations": [
+   "Beijing"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200697433/machine-learning-engineer-intern-video-generation",
+  "minimumQualifications": "Currently enrolled in a Master's or PhD program in computer science, electrical engineering, or a related field.\nSolid foundation in deep learning and generative models (diffusion or flow matching).\nStrong Python and PyTorch skills, and experience training models on multi-GPU clusters.\nAvailable full-time for at least 6 months.",
+  "preferredQualifications": "First-author publications at top venues (CVPR, ICCV, ECCV, NeurIPS, ICLR, ICML, SIGGRAPH) in image or video generation.\nExperience with post-training methods for generative models, such as fine-tuning, reward modeling, or reinforcement learning.\nExperience with distillation, few-step generation, or model compression and acceleration.\nHands-on experience with large-scale training or open-source video generation models.",
+  "description": "What you will work on:\n- Post-training video generation models to improve quality, alignment, and controllability.\n- Building efficient, real-time video generation with compact models.\n- Model training, evaluation, and the data pipelines behind them."
+ },
+ {
+  "title": "Machine Learning Engineer - AI, Search & Knowledge Platform",
+  "team": "Machine Learning and AI",
+  "teamCode": "MLAI",
+  "category": "core",
+  "positionId": "200697202",
+  "postingDate": "2026年12月02日",
+  "locations": [
+   "Beijing"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200697202/machine-learning-engineer-ai-search-knowledge-platform",
+  "minimumQualifications": "Bachelor’s degree or above in Computer Science, Mathematics, Statistics, or a related technical field, or equivalent proven experience.\n5+ years of experience in machine learning, retrieval and ranking for search, recommendation, or ads systems.\nMastery of two of following languages: Python, Go, Java, C++\nExcellent knowledge and good practical skills in major machine learning algorithms",
+  "preferredQualifications": "Hands-on experience in RAG, including developing, evaluating and enhancing for both retrievers and generative LLMs.\nExcellent data analytical skills\nGood interpersonal skills and great team player\nStrong written and verbal communication skills\nApple is an Equal Opportunity Employer that is committed to inclusion and diversity. We also take affirmative action to offer employment and advancement opportunities to all applicants, including minorities, women, protected veterans, and individuals with disabilities. Apple will not discriminate or retaliate against applicants who inquire about, disclose, or discuss their compensation or that of other applicants.\n",
+  "description": "Design and build infrastructures to support features that empowers billions of Siri, Spotlight, and Safari users. Perform language processing, statistical analysis, and user intent analysis to support your hypothesis for how to improve product-outcomes. Leverage proprietary parallel data processing platform to process web scale data to deliver product features and improvements. Design & run/deploy various metrics and evaluations of features/improvements using a variety of tools like grading, logs processing, pre-launch and holdback A/Bs. Present results of analysis to team and leadership across Apple.\n"
+ },
+ {
+  "title": "Machine Learning Engineer — Foundation Models",
+  "team": "Machine Learning and AI",
+  "teamCode": "MLAI",
+  "category": "core",
+  "positionId": "200691163",
+  "postingDate": "2026年12月02日",
+  "locations": [
+   "Beijing"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200691163/machine-learning-engineer-foundation-models",
+  "minimumQualifications": "PhD, or equivalent practical experience, in Computer Science or a related technical field.\nDemonstrated expertise in machine learning research or engineering.\nHands-on experience working with deep learning toolkits such as JAX, TensorFlow, or PyTorch.\nStrong mathematical foundation in linear algebra and statistics.\nFluent in both English and Mandarin Chinese.\n\n",
+  "preferredQualifications": "Ability to formulate research problems, design experiments, and implement and communicate solutions.\nAbility to thrive in a diverse, collaborative environment.\nPublication record in relevant conferences (e.g., NeurIPS, ICML, ICLR, AAAI, CVPR, ICCV, ECCV, ACL, EMNLP).\nExperience in competitive programming (e.g., ICPC, NOI/IOI, or equivalent competitions).\n",
+  "description": "In this role, you will focus on pre-training, model architecture, scientific scaling of LLMs, and the associated infrastructure.\n\nDesign efficient model architectures tailored to product and business requirements.\nPropose research plans to advance our understanding of machine learning and execute them through implementation and experimentation, in collaboration with colleagues.\nOptimize relevant workflows and/or infrastructure to improve training efficiency and scale.\nCollaborate with broader teams across Apple.\n"
+ },
+ {
+  "title": "Software QA Engineer, International QA",
   "team": "Software and Services",
   "teamCode": "SFTWR",
   "category": "core",
@@ -99,10 +159,10 @@
   "locations": [
    "Beijing"
   ],
-  "link": "https://jobs.apple.com/zh-cn/details/200697180/software-integrity-engineer-international-qa",
-  "minimumQualifications": "Working proficiency with generative AI coding tools like Claude Code, Copilot, or Cursor to build test automation\nExperience developing and executing test plans for requirements-driven or compliance-driven testing, with a focus on building frameworks and tools that make that testing repeatable\nDetail-oriented, with a strong sense of ownership over accuracy, traceability and quality\nBusiness-level fluency in Mandarin Chinese and English â   able to read Chinese regulatory and policy documents, represent China-market context to global stakeholders, and collaborate with English-speaking engineering and QA teams worldwide\nStrong software engineering fundamentals and proven experience building automation frameworks in Python, Swift, Objective-C, or similar â   data structures, OOP, test scripting, and CI/CD pipelines\nComfortable working independently in a lean, distributed team across time zones\nBachelor's or Master's degree in Computer Science or equivalent experience. \n6 years of experience in software test engineering, SDET, compliance testing, automation engineering, or a related discipline.",
-  "preferredQualifications": "Deep expertise with generative AI coding tools\nWorking knowledge of China's regulatory landscape for consumer software, such as the Personal Information Protection Law (PIPL), Data Security Law, Cybersecurity Law, app filing and personal information collection rules, and generative AI and AI-generated content labeling rules\nExperience testing privacy, consent, data handling or content compliance in consumer apps or operating systems\nExperience evaluating and adopting new tools, languages, or automation frameworks to improve testing efficiency\nWorking knowledge of localization and internationalization testing (Chinese input methods, GB 18030 / CJK rendering, date/currency formatting)",
-  "description": "The International QA team is seeking an engineer who's excited to own compliance and regulatory quality in one of Apple's most important and fast-moving regulatory environments. You'll join our China-based QA team and work closely with QA members across APAC and EMEA, as well as engineering, privacy and regulatory partners, to turn regulatory requirements into clear test plans, automated checks and release-ready evidence. This is a hands-on role on a lean, distributed team. You'll test features directly on China SKU devices while building the automation frameworks that extend that coverage across releases and enable new methods of verification. Strong communication and cross-team relationships are a big part of how we work, and we're looking for someone who brings real passion for both the craft of testing and the rigor that regulatory work demands."
+  "link": "https://jobs.apple.com/zh-cn/details/200697180/software-qa-engineer-international-qa",
+  "minimumQualifications": "Experience developing and executing test plans for requirements-driven testing, with a focus on building frameworks and tools that make that testing repeatable\nDetail-oriented, with a strong sense of ownership over accuracy, traceability and quality\nBusiness-level fluency in Mandarin Chinese and English, able to read Chinese standards and policy documents, represent China-market context to global stakeholders, and collaborate with English-speaking engineering and QA teams worldwide\nComfortable working independently in a lean, distributed team across time zones\nBachelor's or Master's degree in Computer Science or equivalent experience. \n3–6 years of experience in software test engineering, SDET, automation engineering, or a related discipline.",
+  "preferredQualifications": "Working knowledge of China's requirements for consumer software, such as the Personal Information Protection Law (PIPL), Data Security Law, Cybersecurity Law, app filing and personal information collection rules, and generative AI and AI-generated content labeling rules\nExperience building automation frameworks in Python, Swift, Objective-C, or similar — data structures, OOP, test scripting, and CI/CD pipelines\nExperience testing privacy, consent, data handling or content requirements in consumer apps or operating systems\nExperience evaluating and adopting new tools, languages, or automation frameworks to improve testing efficiency\nWorking knowledge of localization and internationalization testing (Chinese input methods, GB 18030 / CJK rendering)\nWorking proficiency with generative AI coding tools like Claude Code, Copilot, or Cursor to build test automation",
+  "description": "The International QA team is seeking an engineer to take ownership of testing Apple software platforms for the China market. That means making sure that feature availability and behavior match China-specific requirements. You'll join our China-based QA team and work closely with QA members across APAC and EMEA, and with the engineering and privacy teams who own these features, to establish the expected behavior, turn it into clear test plans and automated checks, and run sign-offs across software releases. This is a hands-on role on a lean, distributed team. You'll test features directly on China SKU devices while building the automation frameworks that extend that coverage across releases and enable new methods of verification. Strong communication and cross-team relationships are a big part of how we work, and we're looking for someone who brings real passion for both the craft of testing and getting every detail right."
  },
  {
   "title": "Generative AI Intern - Camera Algorithms",
@@ -133,21 +193,6 @@
   "minimumQualifications": "Knowledge of BI concepts and Implementation experience on Cloud with databases like SnowFlake or Big Query\nProgramming experience with Python, Scala or Java\nHands-on experience in designing and development of cloud-based applications that include compute services, database services, APIs to design RESTful services, ETL, queues and notification services.\nExperience in developing highly optimized SQLs, procedures & semantic process for distributed data applications\nBachelor’s degree in Computer Science or equivalent experience",
   "preferredQualifications": "7 or more years of experience building enterprise-level data applications on distributed systems\nExperience in cloud data warehousing platforms like Snowflake is highly valued\nHands-on knowledge of Spark cluster-computing framework & Kubernetes or similar containerization technologies.\nExperience developing Big Data applications using Java, Spark, Kafka is a huge plus\nUnderstanding of fundamentals of object-oriented design, data structures, algorithm design, and problem solving\nCloud technology experience on platforms like AWS, Microsoft Azure, Google Cloud.\nData Visualization Tools: experience in software such as Streamlit, Superset, Tableau, Business Objects, and Looker.\nData Insights and KPIs: Working experience on generating and visualizing data insights, metrics, and KPIs. Usage of basic ML models in the space of anomaly detection, forecasting, GenAI.",
   "description": "We engineer high-quality, scalable and resilient distributed systems on cloud that power data exploration, analytics, reporting and production models. Our core systems are diverse and come with an unusual intersection of high data volumes with systems distributed across cloud and on-premise infrastructure.\n\nThis role will build solutions that integrate open source software with Apple’s internal ecosystem. You will drive development of new components and features from concept to release: design, build, test, and ship at a regular cadence. You will work closely with internal customers to understand their requirements and workflows, and propose new features and ecosystem changes to streamline their experience of using the solutions on our platform.\n\nThis is a challenging software engineering role, where a large part of an engineer's time is spent in writing code and designing/developing applications on cloud, with the remainder being spent on tuning and debugging codebase, supporting production applications and supporting our application end users. This role requires in-depth knowledge of innovative technologies and cloud data platform with the ability to independently learn new technologies and contribute to the success of various initiatives."
- },
- {
-  "title": "Machine Learning Engineer - AI, Search & Knowledge Platform",
-  "team": "Machine Learning and AI",
-  "teamCode": "MLAI",
-  "category": "core",
-  "positionId": "200693809",
-  "postingDate": "2026年11月09日",
-  "locations": [
-   "Beijing"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200693809/machine-learning-engineer-ai-search-knowledge-platform",
-  "minimumQualifications": "Bachelor’s degree or above in Computer Science, Mathematics, Statistics, or a related technical field, or equivalent proven experience.\n5+ years of experience in machine learning, retrieval and ranking for search, recommendation, or ads systems.\nMastery of two of following languages: Python, Go, Java, C++\nExcellent knowledge and good practical skills in major machine learning algorithms",
-  "preferredQualifications": "Hands-on experience in RAG, including developing, evaluating and enhancing for both retrievers and generative LLMs.\nExcellent data analytical skills\nGood interpersonal skills and great team player\nStrong written and verbal communication skills\nApple is an Equal Opportunity Employer that is committed to inclusion and diversity. We also take affirmative action to offer employment and advancement opportunities to all applicants, including minorities, women, protected veterans, and individuals with disabilities. Apple will not discriminate or retaliate against applicants who inquire about, disclose, or discuss their compensation or that of other applicants.\n",
-  "description": "Design and build infrastructures to support features that empowers billions of Siri, Spotlight, and Safari users. Perform language processing, statistical analysis, and user intent analysis to support your hypothesis for how to improve product-outcomes. Leverage proprietary parallel data processing platform to process web scale data to deliver product features and improvements. Design & run/deploy various metrics and evaluations of features/improvements using a variety of tools like grading, logs processing, pre-launch and holdback A/Bs. Present results of analysis to team and leadership across Apple.\n"
  },
  {
   "title": "Machine Learning and AI Safety Research Intern",
@@ -193,21 +238,6 @@
   "minimumQualifications": "Currently pursuing or recently completed a PhD or Master’s degree (or equivalent experience) in Machine Learning, Computer Science, Data Science, Statistics, Human-Computer Interaction, Natural Language Processing, or a related field.\nStrong foundation in one or more of the following areas:\nMachine Learning fundamentals, including Deep Learning, Reinforcement Learning, Unsupervised and Self-Supervised Learning, on-device ML and related areas.\nSpeech and Natural Language Processing, including Speech Recognition, Text-to-Speech, Conversational and Multimodal Interaction, Machine Translation, Information Retrieval, Knowledge Graphs, or Computational Linguistics.\nDemonstrated research ability through publications, preprints, or technical reports.\nStrong programming skills in Python, C/C++, CUDA, or other GPGPU programming environments.\nExperience with modern ML frameworks such as PyTorch or TensorFlow.\nExcellent written and verbal communication skills.\nPreference for a 5 to 6-month internship duration between Oct 1, 2026, and Sep 30, 2027.\n",
   "preferredQualifications": "Applied ML Expertise: Experience developing high-quality ML solutions with strong attention to scientific rigor, robustness, and user privacy.\nProduct Mindset: Passion for translating research into impactful, user-centric products.\nCollaborative and Creative: Ability to work effectively in cross-functional teams while contributing innovative ideas.\nAdaptability: Comfort working in a fast-paced environment, balancing research exploration with product-driven timelines.",
   "description": "As a Machine Learning Research Intern:\n1. you will:Conduct research and develop novel machine learning methods to address complex technical challenges that directly impact Apple products and Apple Intelligence features.\n2. Collaborate with cross-functional teams across research, engineering, and product to transfer and deploy AI/ML solutions\n3. Receive technical mentorship and guidance, and contribute to research artifacts such as technical reports, publications, and conference presentations."
- },
- {
-  "title": "Machine Learning Engineer — Foundation Models",
-  "team": "Machine Learning and AI",
-  "teamCode": "MLAI",
-  "category": "core",
-  "positionId": "200691161",
-  "postingDate": "2026年10月23日",
-  "locations": [
-   "Beijing"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200691161/machine-learning-engineer-foundation-models",
-  "minimumQualifications": "PhD, or equivalent practical experience, in Computer Science or a related technical field.\nDemonstrated expertise in machine learning research or engineering.\nHands-on experience working with deep learning toolkits such as JAX, TensorFlow, or PyTorch.\nStrong mathematical foundation in linear algebra and statistics.\nFluent in both English and Mandarin Chinese.\n\n",
-  "preferredQualifications": "Ability to formulate research problems, design experiments, and implement and communicate solutions.\nAbility to thrive in a diverse, collaborative environment.\nPublication record in relevant conferences (e.g., NeurIPS, ICML, ICLR, AAAI, CVPR, ICCV, ECCV, ACL, EMNLP).\nExperience in competitive programming (e.g., ICPC, NOI/IOI, or equivalent competitions).\n",
-  "description": "In this role, you will focus on pre-training, model architecture, scientific scaling of LLMs, and the associated infrastructure.\n\nDesign efficient model architectures tailored to product and business requirements.\nPropose research plans to advance our understanding of machine learning and execute them through implementation and experimentation, in collaboration with colleagues.\nOptimize relevant workflows and/or infrastructure to improve training efficiency and scale.\nCollaborate with broader teams across Apple.\n"
  },
  {
   "title": "Wireless Software & AI/ML Engineer Intern - Beijing",
@@ -553,6 +583,36 @@
   "minimumQualifications": "Bachelor’s or Master’s Degree in EE related majors\nMust have hands-on EE lab experience, be familiar with lab equipments like oscilloscope, power source, E-load, TDR etc., aware of EE lab activities such as board/system bring up or issue debug, and sensitive to circuit behaviors.\nProgramming or scripting skills (e.g., Python, Shell) to automate laboratory setups, program test instruments, parse engineering data, and streamline repetitive tasks.\nMust have a proven understanding of EE knowledge in at least one of below fields: power design, EMC, signal/power integrity, industry standard protocols (DP, USB, I2C/SPI, SDIO, SPMI etc.)\nOutstanding interpersonal skills in both English and Chinese.",
   "preferredQualifications": "Direct experience in high volume consumer electronics like smart phone, laptops, drones, wearable devices etc.\nFamiliarity with building and deploying web tools. Knowledge of databases (e.g., SQLite, PostgreSQL) and web frameworks (e.g., Django, Flask, React) is a strong plus.\nExperience leveraging AI tools and frameworks (e.g., LLMs, machine learning algorithms) to automate tasks, analyze engineering data, or enhance daily workflows.\nHighly proactive, with the ability to drive tasks independently and adapt quickly to fast-moving project schedules.\nStrong leadership and team collaboration spirit to drive test coverage enhancements and test method optimization.",
   "description": "You will take ownership of sophisticated characterization and debugging frameworks for Mac platforms. Operating on a global scale, your expertise will bridge the gap between initial hardware architecture and final mass production, directly optimizing the quality of Mac systems. Expect to work closely with diverse, cross-functional engineering teams, with potential travel required to support worldwide operations."
+ },
+ {
+  "title": "SRE Software Engineering Manager - ASE Compute",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200685602",
+  "postingDate": "2026年12月02日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200685602/sre-software-engineering-manager-ase-compute",
+  "minimumQualifications": "3+ years of engineering management experience leading infrastructure or SRE teams\nDeep experience operating large-scale, multi-tenant Kubernetes environments in production\nStrong systems background — comfortable troubleshooting across the full stack (network, OS, container runtime, application)\nExperience with configuration management at scale (Puppet, Ansible, or equivalent)\nTrack record of building high-performing teams through coaching, clear expectations, and psychological safety\nDemonstrated ability to drive cross-functional initiatives to completion\nStrong written and verbal communication skills\nEducation: Bachelor's Degree in Computer Science, an engineering-related field, or equivalent related experience",
+  "preferredQualifications": "Experience with third-party cloud platforms (AWS, GCP, or Azure)\nFamiliarity with bare-metal provisioning and lifecycle management at datacenter scale\nExperience with Java, Go, or Python services in production\nUnderstanding of cloud-native observability (Prometheus, Thanos, Splunk, or similar)\nCNCF Certified Kubernetes Administrator (CKA) or equivalent hands-on certification\nExperience running infrastructure as an internal managed service with defined SLAs",
+  "description": "\nApple's ASE Compute team builds and operates the private cloud infrastructure that powers Apple services at massive scale. Our platform delivers bare-metal Kubernetes clusters and virtualized environments to thousands of engineers across the company. We are looking for an SRE Manager to lead a team that keeps this infrastructure reliable, performant, and ready for the next order-of-magnitude growth.\n\nThis is a hands-on leadership role. You will set the technical direction for reliability and operational excellence while mentoring engineers, driving automation, and partnering closely with software and infrastructure teams to ship improvements that matter."
+ },
+ {
+  "title": "Senior Product Data Scientist, iCloud",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200682872",
+  "postingDate": "2026年12月02日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200682872/senior-product-data-scientist-icloud",
+  "minimumQualifications": "8+ years in a data analytics or data science role (6+ years in a data science role).\n\nYou have excellent verbal and written communication skills and experience communicating technical concepts to senior executive audiences in order to influence decisions with data.\n\nYou have proven experience in SQL and at least one programming language (e.g., Python, R) and are comfortable developing code in a team environment (e.g., git, notebooks, testing).\n\nYou think about data in terms of statistical distributions and have a big enough analytics toolbox to know how to find patterns in data, identify targets for performance, and identify sources of variance about those targets.\n\nYou use good judgment balancing art and science when visually communicating information using state-of-the-art visualization tools\n\nYou have engineered information out of massive and complex datasets, e.g., Spark.\n\nYou are self-motivated and curious with proven creative and critical thinking capabilities and a highly developed aim to improve how things work.\n\nYou have a high tolerance for ambiguity. You find a way through. You anticipate. You connect and synthesize.",
+  "preferredQualifications": "Advanced degree (Master's or PhD) in a quantitative field such as Mathematics, Statistics, Computer Science, Engineering, Economics, or Physics.\nDeep, hands-on experience designing and evaluating experiments beyond standard A/B tests, e.g., causal inference, quasi-experimental methods, or Bayesian approaches — when a clean randomized test isn't available.\nStrong product sense and a passion for building great in-app experiences. You've used data to shape apps, user journeys, and engagement, and care about translating analysis into friction-free, delightful outcomes for users.\nExperience working with consumer product data at massive scale, and comfortable with the engineering tradeoffs that come with it (sampling, latency, cost).\nA track record of mentoring or leading other data scientists/analysts, and raising the technical bar of a team.\n",
+  "description": "As a Senior Product Data Scientist on iCloud's data team, you'll turn complex product and behavioral data into a clear narrative that shapes how ASE builds iCloud+, Photos, Mail, Messages, FaceTime, Calendar, and Notes. You'll partner directly with product, engineering, and business leaders to define the metrics and experiments that measure our impact, then translate that analysis into insights senior leadership can act on. This is a high-visibility role for someone who's energized by ambiguity and wants their work to directly move product strategy.\n\nWe are looking for someone with a track record in identifying, executing, distilling and communicating technical projects to senior leadership, leading to better, more data-informed decision-making.\n"
  },
  {
   "title": "Senior Software Platform Engineer, Apple Pay",
@@ -3525,7 +3585,7 @@
   "description": "The role involves working with manufacturing teams and RD colleagues to design, validate and optimize hardware circuits and systems on home & beats products from first prototype build to mass production, requiring proactive multi-functional collaboration with other engineering groups such as other EE teams, FW, production test, ME teams etc. \nDefine and implement validation plans for HW Sub-system such as power, DC-DC, I2C, USB, SPI, DDR etc. Debug and tackle hardware and interfaces. Make our excellent products even better!\nA significant part of the job activities will take place at the manufacturing sites - international and domestic travel is likely."
  },
  {
-  "title": "Hardware Test Engineer - iPhone",
+  "title": "iPhone System Electrical Engineer",
   "team": "Hardware",
   "teamCode": "HRDWR",
   "category": "hw_sw",
@@ -3534,10 +3594,10 @@
   "locations": [
    "Shenzhen"
   ],
-  "link": "https://jobs.apple.com/zh-cn/details/200685012/hardware-test-engineer-iphone",
-  "minimumQualifications": "B.S. (or M.S.) in Electrical Engineering, Computer Science, or equivalent industry experience\nUnderstand basic HW designs including schematics, data sheet, inter-comm protocols\nGood coding skills in C/C++, Python, Shell, etc.\nExcellent communication skills in both English and Chinese\nUnderstand best practices for HW test setup, measurement and execution",
-  "preferredQualifications": "Strong fundamentals in electrical engineering, experienced in designing embedded microcontroller systems, analog instrumentation, DC power supplies etc.\nProficiency in data post-processing and visualization\nDirect experience in high-volume computers, mobile devices, or consumer electronics\nA naturally curious mind paired with both intuitive and rigorous problem-solving skills\nKnowledge of algorithms, machine learning, or artificial intelligence (AI) is a strong plus\nExperience with OS services, specifically in kernel or driver development and debugging; familiarity with BSD/Mach-like kernels is a plus\n3-5 years of relevant working experience",
-  "description": "As an iPhone Hardware Test Engineer, you will be responsible for the electrical and functional testing for iPhone main logic boards and form factors. Your role will involve designing and defining specifications for test hardware and software.\nApple's custom test solutions are sophisticated embedded systems that optimize for space efficiency, energy consumption, reliability, scalability, and cost. These systems integrate the latest embedded SOCs, custom analog and digital instruments, power systems, mechatronics, and real-time operating systems.\nThis position uniquely requires hardware and software expertise. For every new feature added to the iPhone, you will develop and implement new tests in collaboration with our third-party test vendor partners, system engineers, and factory teams. Your creativity in finding better ways to accomplish tasks is highly valued. You will work closely with the iPhone Hardware Engineering team to influence design for testability and develop innovative testing methods with minimal test access. You will be challenged to achieve more with fewer resources."
+  "link": "https://jobs.apple.com/zh-cn/details/200685012/iphone-system-electrical-engineer",
+  "minimumQualifications": "Bachelor's or Master's degree in Electrical Engineering, Computer Science, or a related field\nSolid EE fundamentals in battery-powered consumer electronics\nStrong coding skills in Lua and/or Python (familiarity with C/C++ or Shell scripting is a plus)\nKnowledge in hardware test setup, precision measurement, and issue troubleshooting\nExcellent communication skills in both English and Mandarin",
+  "preferredQualifications": "Strong EE fundamentals in analog/digital circuits and DC/DC power supplies\nDirect experience in high-volume manufacturing of mobile devices, computers, or consumer electronics\nProficiency in test data post-processing and visualization\nCurious mindset with both intuitive and rigorous problem-solving skills, and a proactive drive to take complex hardware/software issues to closure\nExperience or strong interest in applying AI models to build engineering productivity tools\nStrong technical presentation and written communication skills",
+  "description": "This role sits at the intersection of hardware and software, uniquely requiring expertise in both. For every new feature introduced in iPhone, you will design and implement board-level tests in collaboration with EE designers, third-party test vendors, and contract manufacturer (CM) teams. You will also work closely with system integration teams to influence Design for Testability (DFT) and pioneer innovative test methods with minimal test access. Creativity and continuous improvement are highly valued—including leveraging AI models to build internal tools that boost efficiency and accelerate test development and analysis workflows."
  },
  {
   "title": "Embedded Software Engineer",

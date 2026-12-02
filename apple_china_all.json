@@ -16,14 +16,14 @@
    }
   ],
   "positionId": "114438029",
-  "postingDate": "2026年12月01日",
+  "postingDate": "2026年12月02日",
   "postingTitle": "CN-Store Leader",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-01T17:08:50.529252434Z",
+  "postDateInGMT": "2026-12-02T22:31:31.377797528Z",
   "transformedPostingTitle": "cn-store-leader",
   "reqId": "PIPE-114438029",
   "managedPipelineRole": true,
@@ -56,14 +56,14 @@
    }
   ],
   "positionId": "114438255",
-  "postingDate": "2026年12月01日",
+  "postingDate": "2026年12月02日",
   "postingTitle": "CN-Senior Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-01T17:08:50.529260319Z",
+  "postDateInGMT": "2026-12-02T22:31:31.377804273Z",
   "transformedPostingTitle": "cn-senior-manager",
   "reqId": "PIPE-114438255",
   "managedPipelineRole": true,
@@ -96,14 +96,14 @@
    }
   ],
   "positionId": "114438027",
-  "postingDate": "2026年12月01日",
+  "postingDate": "2026年12月02日",
   "postingTitle": "CN-Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-01T17:08:50.529261607Z",
+  "postDateInGMT": "2026-12-02T22:31:31.377805848Z",
   "transformedPostingTitle": "cn-manager",
   "reqId": "PIPE-114438027",
   "managedPipelineRole": true,
@@ -136,14 +136,14 @@
    }
   ],
   "positionId": "114438030",
-  "postingDate": "2026年12月01日",
+  "postingDate": "2026年12月02日",
   "postingTitle": "CN-Specialist",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-01T17:08:50.529263183Z",
+  "postDateInGMT": "2026-12-02T22:31:31.377807563Z",
   "transformedPostingTitle": "cn-specialist",
   "reqId": "PIPE-114438030",
   "managedPipelineRole": true,
@@ -600,8 +600,168 @@
   "postExternal": true
  },
  {
+  "id": "200697411-0351",
+  "jobSummary": "Join Apple's China Vision Lab to build the next generation of multimodal intelligence for video and photography. As an intern, you will work on models that understand, reason about, and help people capture their moments, from long-form video comprehension to intelligent photo capture and curation, with the potential to reach over a billion Apple devices.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-BJS",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Beijing",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200697411",
+  "postingDate": "2026年12月02日",
+  "postingTitle": "Computer Vision / Machine Learning Intern (Video Reasoning & Photography Intelligence)",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-02T20:56:35.696Z",
+  "transformedPostingTitle": "computer-vision-machine-learning-intern-video-reasoning-photography-intelligence",
+  "reqId": "200697411-0351",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Machine Learning and AI",
+   "teamID": "teamsAndSubTeams-MLAI",
+   "teamCode": "MLAI"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200697411",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200697433-0351",
+  "jobSummary": "Join Apple's Video Engineering organization to help build the next generation of video generation models for Apple's products. Our team works on generative video end to end, from large-scale training and post-training to evaluation and efficient, real-time generation. We combine research with product engineering, turning state-of-the-art methods into models that meet the quality and speed real experiences demand. As an intern, you will own a focused project, work closely with researchers and engineers, and see your work shape what reaches customers.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-BJS",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Beijing",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200697433",
+  "postingDate": "2026年12月02日",
+  "postingTitle": "Machine Learning Engineer Intern, Video Generation",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-02T20:56:27.862Z",
+  "transformedPostingTitle": "machine-learning-engineer-intern-video-generation",
+  "reqId": "200697433-0351",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Machine Learning and AI",
+   "teamID": "teamsAndSubTeams-MLAI",
+   "teamCode": "MLAI"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200697433",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200697202-0351",
+  "jobSummary": "The Answers & Knowledge & Information team is creating groundbreaking technology for artificial intelligence, machine learning, and natural language processing! The features we create are redefining how hundreds of millions of people use their computers and mobile devices to search and find what they are looking for. \n\nSiri’s universal search engine powers search features across a variety of Apple products, including Siri, Spotlight, Safari, Messages and Lookup. As part of this group, you will be doing large scale machine learning and deep learning to improve Query Understanding and Ranking of Siri Search and developing fundamental building blocks needed for Artificial Intelligence. This involves developing sophisticated machine learning models, using word embeddings and deep learning to understand the quality of matches. It also includes online learning to react quickly to change and natural language processing to understand queries. Taking advantage of petabytes of data and signals from millions of users and combining information from multiple sources to provide the user with results that best satisfies their intent and information seeking needs.\n",
+  "locations": [
+   {
+    "postLocationId": "postLocation-BJS",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Beijing",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200697202",
+  "postingDate": "2026年12月02日",
+  "postingTitle": "Machine Learning Engineer - AI, Search & Knowledge Platform",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-02T16:38:49.421Z",
+  "transformedPostingTitle": "machine-learning-engineer-ai-search-knowledge-platform",
+  "reqId": "200697202-0351",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Machine Learning and AI",
+   "teamID": "teamsAndSubTeams-MLAI",
+   "teamCode": "MLAI"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200697202",
+  "isMultiLocation": true,
+  "postExternal": true
+ },
+ {
+  "id": "200691163-0351",
+  "jobSummary": "We are a group of engineers and researchers responsible for building foundation models at Apple. We build infrastructure, datasets, and models with fundamental general capabilities such as understanding and generating text, images, speech, video, and other modalities, and apply these models to Apple products.\n\nWe are looking for passionate engineers and researchers to work on ambitious, curiosity-driven, long-term research projects that will impact the future of Apple and our products. In this role, you will have the opportunity to work on innovative foundational research in machine learning. As a member of the team, you will be inspired by a wide range of challenging problems, collaborate with world-class machine learning engineers and researchers to shape next-generation Apple products, and publish your results in top-tier scientific venues.\n",
+  "locations": [
+   {
+    "postLocationId": "postLocation-BJS",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Beijing",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200691163",
+  "postingDate": "2026年12月02日",
+  "postingTitle": "Machine Learning Engineer — Foundation Models",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-02T05:53:11.051Z",
+  "transformedPostingTitle": "machine-learning-engineer-foundation-models",
+  "reqId": "200691163-0351",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Machine Learning and AI",
+   "teamID": "teamsAndSubTeams-MLAI",
+   "teamCode": "MLAI"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200691163",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
   "id": "200697180-0351",
-  "jobSummary": "At Apple, software quality isn't one-size-fits-all. The International QA team ensures that our software platforms have best-in-class user experience and meet the requirements of every market we ship in. Our team is distributed across APAC and EMEA, keeping us close to the markets and customers we represent.\n\nWe're looking for a Software Integrity Engineer who will advance and scale compliance and regulatory testing for the China market using modern technologies, including AI. The focus for this role is making sure Apple's software meets China's regulatory requirements at launch and stays compliant as those requirements change.\n\nIf you care about getting the details right for customers in China, and want to build the tools and test systems that keep Apple compliant at scale, we'd love to hear from you.\n",
+  "jobSummary": "At Apple, software quality isn't one-size-fits-all. The International QA team ensures that our software platforms have best-in-class user experience and meet the requirements of every market we ship in. Our team is distributed across APAC and EMEA, keeping us close to the markets and customers we represent.\n\nWe're looking for a Quality Engineer to take ownership of how Apple validates region-specific features and behaviors in China, including features with compliance requirements specific to the China market, and to scale that testing using modern technologies, including AI. You'll make sure that what ships behaves exactly as intended and required for customers in China, on every release.\n\nIf you enjoy turning detailed requirements into precise, well-documented tests, care about the details customers in China notice, and want to build the tools that make that testing scale, we'd love to hear from you.\n",
   "locations": [
    {
     "postLocationId": "postLocation-BJS",
@@ -617,14 +777,14 @@
   ],
   "positionId": "200697180",
   "postingDate": "2026年12月01日",
-  "postingTitle": "Software Integrity Engineer, International QA",
+  "postingTitle": "Software QA Engineer, International QA",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
   "postDateInGMT": "2026-12-01T16:10:42.409Z",
-  "transformedPostingTitle": "software-integrity-engineer-international-qa",
+  "transformedPostingTitle": "software-qa-engineer-international-qa",
   "reqId": "200697180-0351",
   "managedPipelineRole": false,
   "standardWeeklyHours": 40,
@@ -797,46 +957,6 @@
   "homeOffice": false,
   "jobPositionId": "REQ-200693626",
   "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200693809-0351",
-  "jobSummary": "The Answers & Knowledge & Information team is creating groundbreaking technology for artificial intelligence, machine learning, and natural language processing! The features we create are redefining how hundreds of millions of people use their computers and mobile devices to search and find what they are looking for. \n\nSiri’s universal search engine powers search features across a variety of Apple products, including Siri, Spotlight, Safari, Messages and Lookup. As part of this group, you will be doing large scale machine learning and deep learning to improve Query Understanding and Ranking of Siri Search and developing fundamental building blocks needed for Artificial Intelligence. This involves developing sophisticated machine learning models, using word embeddings and deep learning to understand the quality of matches. It also includes online learning to react quickly to change and natural language processing to understand queries. Taking advantage of petabytes of data and signals from millions of users and combining information from multiple sources to provide the user with results that best satisfies their intent and information seeking needs.\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-BJS",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Beijing",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200693809",
-  "postingDate": "2026年11月09日",
-  "postingTitle": "Machine Learning Engineer - AI, Search & Knowledge Platform",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-11-09T16:34:45.621Z",
-  "transformedPostingTitle": "machine-learning-engineer-ai-search-knowledge-platform",
-  "reqId": "200693809-0351",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Machine Learning and AI",
-   "teamID": "teamsAndSubTeams-MLAI",
-   "teamCode": "MLAI"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200693809",
-  "isMultiLocation": true,
   "postExternal": true
  },
  {
@@ -1036,46 +1156,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200691169",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200691161-0351",
-  "jobSummary": "We are a group of engineers and researchers responsible for building foundation models at Apple. We build infrastructure, datasets, and models with fundamental general capabilities such as understanding and generating text, images, speech, video, and other modalities, and apply these models to Apple products.\n\nWe are looking for passionate engineers and researchers to work on ambitious, curiosity-driven, long-term research projects that will impact the future of Apple and our products. In this role, you will have the opportunity to work on innovative foundational research in machine learning. As a member of the team, you will be inspired by a wide range of challenging problems, collaborate with world-class machine learning engineers and researchers to shape next-generation Apple products, and publish your results in top-tier scientific venues.\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-BJS",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Beijing",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200691161",
-  "postingDate": "2026年10月23日",
-  "postingTitle": "Machine Learning Engineer — Foundation Models",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-10-23T13:58:21.665Z",
-  "transformedPostingTitle": "machine-learning-engineer-foundation-models",
-  "reqId": "200691161-0351",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Machine Learning and AI",
-   "teamID": "teamsAndSubTeams-MLAI",
-   "teamCode": "MLAI"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200691161",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -3077,6 +3157,86 @@
   "homeOffice": false,
   "jobPositionId": "PIPE-200628625",
   "isMultiLocation": true,
+  "postExternal": true
+ },
+ {
+  "id": "200685602-3715",
+  "jobSummary": "People at Apple don't just build products, they craft the kind of experience that has revolutionized entire industries. The diverse collection of our people and their ideas inspire innovation in everything we do. Imagine what you could do here! Join Apple, and help us leave the world better than we found it.\n\nThe Apple Service Engineering (ASE) team builds and provides systems and infrastructure that power Apple's services (such as iCloud, Apple Music, Apple Intelligence, and Maps). We are the foundation on which Apple's software developers build the products that our customers love. Our services have to scale globally, stay highly available, and \"just work.\" If you love designing, engineering, and running systems and infrastructure that will help millions of customers, then this is the place for you!",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200685602",
+  "postingDate": "2026年12月02日",
+  "postingTitle": "SRE Software Engineering Manager - ASE Compute",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-02T13:35:09.126Z",
+  "transformedPostingTitle": "sre-software-engineering-manager-ase-compute",
+  "reqId": "200685602-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Software and Services",
+   "teamID": "teamsAndSubTeams-SFTWR",
+   "teamCode": "SFTWR"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200685602",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200682872-3715",
+  "jobSummary": "Would you like to drive the future of Apple’s products, applications, and platform while having the unique opportunity to impact some of the most far-reaching software in the world? The Apple Services Engineering (ASE) organization leads the development and innovation on Apple’s cloud-centric products and experiences for users all over the world, including iCloud+, Photos, Mail, Messages, FaceTime, Calendar, Notes, etc. We are the foundation on which Apple’s software developers build the products that our customers love. Our multi-disciplinary data team plays a fundamental role in this mission by partnering closely with product, engineering, and business teams to develop a culture of leveraging data to inform and craft our strategy.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200682872",
+  "postingDate": "2026年12月02日",
+  "postingTitle": "Senior Product Data Scientist, iCloud",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-02T08:13:39.351Z",
+  "transformedPostingTitle": "senior-product-data-scientist-icloud",
+  "reqId": "200682872-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Software and Services",
+   "teamID": "teamsAndSubTeams-SFTWR",
+   "teamCode": "SFTWR"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200682872",
+  "isMultiLocation": false,
   "postExternal": true
  },
  {
@@ -13560,46 +13720,6 @@
   "postExternal": true
  },
  {
-  "id": "200679110-3715",
-  "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nHere on the Apple Store Online team, we are responsible for Apple’s largest store. Our main goal is to deliver a magical, personal digital experience where customers can shop, buy and learn everything Apple, wherever they are. Each customer should feel like they are our only customer and our job is to set the bar for the experience they receive. To run such an extraordinary store, it takes extraordinary people, and we are looking for someone to help us do extraordinary things.\n\nThe Apple Retail team is seeking an exceptional Go-to-Market Commercial Manager to develop Greater China’s commercial strategy, driving transformative growth across Retail’s different route-to-market. You will play a pivotal role in exploring new initiatives, refining program and offer strategies, and supporting business performance through data-driven insights and market analysis.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200679110",
-  "postingDate": "2026年8月21日",
-  "postingTitle": "Greater China Retail Commercial Manager",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-21T01:13:49.251Z",
-  "transformedPostingTitle": "greater-china-retail-commercial-manager",
-  "reqId": "200679110-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Corporate Functions",
-   "teamID": "teamsAndSubTeams-CORSV",
-   "teamCode": "CORSV"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200679110",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200678940-3715",
   "jobSummary": "The Operations Engineer in Crypto Services team manages key technical infrastructure. An ideal candidate will have experience in Systems Administration. The Operations Engineer will monitor infrastructure and application services and drive incident management. The Ops engineer will work closely with SRE's, PKI Engineers, systems engineers, network engineers, database administrators and information security teams to effectively ensure availability and reliability. For this position, strict application security and high availability requirements must be balanced to achieve optimal solutions.",
   "locations": [
@@ -16640,46 +16760,6 @@
   "postExternal": true
  },
  {
-  "id": "200668562-3715",
-  "jobSummary": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do more than join something — you’ll add something.\n\n\n\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200668562",
-  "postingDate": "2026年6月21日",
-  "postingTitle": "Product Manager - APO BPR",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-06-21T13:03:19.481Z",
-  "transformedPostingTitle": "product-manager-apo-bpr",
-  "reqId": "200668562-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Operations and Supply Chain",
-   "teamID": "teamsAndSubTeams-OPMFG",
-   "teamCode": "OPMFG"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200668562",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200668745-3715",
   "jobSummary": "When was the last time you enjoyed a box as much as the product inside? At Apple, every customer interaction is an opportunity for surprise and delight! This philosophy extends beyond the product to its packaging, where every detail is thoughtfully considered.\n\nThe Packaging PD team is a diverse group of people responsible for the design and execution of structural packaging for all Apple products, from shippers to finished goods boxes. Our packaging delivers an outstanding customer experience while protecting products throughout the shipping environment and advancing Apple’s sustainability goals. We collaborate with a wide range of teams, including Industrial Design, Marketing, Environmental, Operations, and many others, during the design process.",
   "locations": [
@@ -19561,7 +19641,7 @@
  },
  {
   "id": "200685012-3435",
-  "jobSummary": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do more than join something — you’ll add something.\n\nWe are searching for self-driven, passionate test engineers who will be responsible for building and developing test systems for the next generation of iPhone, taking a lead role in the debugging of HW/SW issues. The candidate will play a meaningful role in the development of Apple products, collaborate with Apple internal cross-functional teams and contract manufacturers, taking a lead role in design, test and manufacturing with a very high bar of quality.",
+  "jobSummary": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do more than join something — you’ll add something.\n\nThe iPhone System EE team is looking for a motivated Hardware Engineer to lead electrical design,  validation, test development, and failure analysis for iPhone. In this role, you will collaborate with cross-functional Apple engineering teams and Contract Manufacturer (CM) EE teams to ensure our design and validation goals meet the highest quality bar—delivering a product that impacts millions of users worldwide.",
   "locations": [
    {
     "postLocationId": "postLocation-SHZ",
@@ -19577,14 +19657,14 @@
   ],
   "positionId": "200685012",
   "postingDate": "2026年9月22日",
-  "postingTitle": "Hardware Test Engineer - iPhone",
+  "postingTitle": "iPhone System Electrical Engineer",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
   "postDateInGMT": "2026-09-22T07:03:49.703Z",
-  "transformedPostingTitle": "hardware-test-engineer-iphone",
+  "transformedPostingTitle": "iphone-system-electrical-engineer",
   "reqId": "200685012-3435",
   "managedPipelineRole": false,
   "standardWeeklyHours": 40,
@@ -20817,14 +20897,14 @@
   ],
   "positionId": "200684989",
   "postingDate": "2026年9月29日",
-  "postingTitle": "NPI Operations Program Manager",
+  "postingTitle": "NPI OPM Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
   "postDateInGMT": "2026-09-29T01:36:19.397Z",
-  "transformedPostingTitle": "npi-operations-program-manager",
+  "transformedPostingTitle": "npi-opm-manager",
   "reqId": "200684989-3916",
   "managedPipelineRole": false,
   "standardWeeklyHours": 40,
@@ -21197,6 +21277,46 @@
   "homeOffice": false,
   "jobPositionId": "PIPE-200607093",
   "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200697413-3080",
+  "jobSummary": "Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nAs a Manager at an Apple Store, you lead, coach, and develop a team who delivers exceptional customer experiences. You prioritize actively participating in customer interactions with team members throughout the store to achieve performance goals and business priorities. \n\nA Manager is responsible for driving the performance of key goals within assigned areas of the store, in addition to company priorities. You work alongside and collaborate with others to execute strategy and deliver on Apple’s goals.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-R502",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "MixC Chengdu",
+    "countryID": "iso-country-CHN",
+    "level": 6
+   }
+  ],
+  "positionId": "200697413",
+  "postingDate": "2026年12月02日",
+  "postingTitle": "CN-Manager",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-02T09:20:50.226Z",
+  "transformedPostingTitle": "cn-manager",
+  "reqId": "200697413-3080",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Apple Retail",
+   "teamID": "teamsAndSubTeams-APPST",
+   "teamCode": "APPST"
+  },
+  "type": "PIPE",
+  "homeOffice": false,
+  "jobPositionId": "PIPE-200697413",
+  "isMultiLocation": true,
   "postExternal": true
  },
  {
