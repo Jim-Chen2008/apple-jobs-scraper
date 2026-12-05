@@ -3630,21 +3630,6 @@
   "description": "Product RF Design Engineers should have a broad-based knowledge in aspects RF architecture, design, integration and manufacturing. They have deep theoretical and practical knowledge in one or more areas of electromagnetic theory, RF and Wireless circuit design, communication theory, and product design trade-off. They use electromagnetic and system simulation, hands on prototyping, test and measurement to understand complex system and sub-system interactions, implications to product level design, and manufacturing trade-offs to enable mass production.\n"
  },
  {
-  "title": "Embedded Software Engineer",
-  "team": "Hardware",
-  "teamCode": "HRDWR",
-  "category": "hw_sw",
-  "positionId": "200644032",
-  "postingDate": "2026年9月08日",
-  "locations": [
-   "Shenzhen"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200644032/embedded-software-engineer",
-  "minimumQualifications": "BS or MS in Computer Engineering, Computer Science, Electrical Engineering or equivalent.\nExcellent communication skills, both verbally and written (In both Chinese and English).\n",
-  "preferredQualifications": "Proficiency in C/C++, some embedded software experience is preferred.\n﻿Understanding and experience with ARM platform and architecture/instruction set.\nExperience developing low level drivers\nExperience with debuggers such as gdb, lldb, etc. \nFamiliarity with scopes and logic analyzers. \nAble to comprehend hardware specs and schematics. \nFamiliarity with standard hardware protocols (USB, UART, SPI, I2C, PCIe, MIPI, HDMI, DDR)\nFamiliarity with some form of scripting (lua, python). ",
-  "description": "In this role you will implement software and drivers for common firmware interfaces, chipsets, communications protocols and various SoC IPs. You will also implement features to support hardware testing and diagnosis of unreleased Apple's handheld devices. This is a highly cross functional role and you'll work closely with various teams, like EE, Systems Engineering, Software Engineering, Hardware Testing, QA, Factory, Manufacturing and Operations. The environment is dynamic, fast-paced and requires a go-getter attitude. \n"
- },
- {
   "title": "iPad Hardware System EE",
   "team": "Hardware",
   "teamCode": "HRDWR",

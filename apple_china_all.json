@@ -16,14 +16,14 @@
    }
   ],
   "positionId": "114438029",
-  "postingDate": "2026年12月04日",
+  "postingDate": "2026年12月05日",
   "postingTitle": "CN-Store Leader",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-04T01:51:49.275602929Z",
+  "postDateInGMT": "2026-12-05T08:52:45.747001184Z",
   "transformedPostingTitle": "cn-store-leader",
   "reqId": "PIPE-114438029",
   "managedPipelineRole": true,
@@ -56,14 +56,14 @@
    }
   ],
   "positionId": "114438255",
-  "postingDate": "2026年12月04日",
+  "postingDate": "2026年12月05日",
   "postingTitle": "CN-Senior Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-04T01:51:49.275610690Z",
+  "postDateInGMT": "2026-12-05T08:52:45.747009332Z",
   "transformedPostingTitle": "cn-senior-manager",
   "reqId": "PIPE-114438255",
   "managedPipelineRole": true,
@@ -96,14 +96,14 @@
    }
   ],
   "positionId": "114438027",
-  "postingDate": "2026年12月04日",
+  "postingDate": "2026年12月05日",
   "postingTitle": "CN-Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-04T01:51:49.275611970Z",
+  "postDateInGMT": "2026-12-05T08:52:45.747010956Z",
   "transformedPostingTitle": "cn-manager",
   "reqId": "PIPE-114438027",
   "managedPipelineRole": true,
@@ -136,14 +136,14 @@
    }
   ],
   "positionId": "114438030",
-  "postingDate": "2026年12月04日",
+  "postingDate": "2026年12月05日",
   "postingTitle": "CN-Specialist",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-04T01:51:49.275613201Z",
+  "postDateInGMT": "2026-12-05T08:52:45.747012532Z",
   "transformedPostingTitle": "cn-specialist",
   "reqId": "PIPE-114438030",
   "managedPipelineRole": true,
@@ -3157,6 +3157,166 @@
   "homeOffice": false,
   "jobPositionId": "PIPE-200628625",
   "isMultiLocation": true,
+  "postExternal": true
+ },
+ {
+  "id": "200698057-3715",
+  "jobSummary": "Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nAs a Manager at an Apple Store, you lead, coach, and develop a team who delivers exceptional customer experiences. You prioritize actively participating in customer interactions with team members throughout the store to achieve performance goals and business priorities. \n\nA Manager is responsible for driving the performance of key goals within assigned areas of the store, in addition to company priorities. You work alongside and collaborate with others to execute strategy and deliver on Apple’s goals.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200698057",
+  "postingDate": "2026年12月05日",
+  "postingTitle": "CN-Manager",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-05T08:19:21.520Z",
+  "transformedPostingTitle": "cn-manager",
+  "reqId": "200698057-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Apple Retail",
+   "teamID": "teamsAndSubTeams-APPST",
+   "teamCode": "APPST"
+  },
+  "type": "PIPE",
+  "homeOffice": false,
+  "jobPositionId": "PIPE-200698057",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200697945-3715",
+  "jobSummary": "Do you have a passion to help others succeed? Do you genuinely believe that talent is the greatest asset of any company? As a member of Apple’s People group, you’ll help discover and develop our most important resource: our people! Together, we’ll search the world to build our collective of talented perfectionists, visionaries, and inventors. All the while, your efforts will maintain Apple as the most innovative company by striving to make us the most diverse — open to all people, all backgrounds, and all perspectives. And that’s just the beginning, because throughout Apple employees’ careers, you will continue to help professional growth and support them in work and life. Join the People team and help build and keep the extraordinary talent it takes to make extraordinary products!",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200697945",
+  "postingDate": "2026年12月04日",
+  "postingTitle": "People Business Partner",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-04T15:53:39.671Z",
+  "transformedPostingTitle": "people-business-partner",
+  "reqId": "200697945-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Corporate Functions",
+   "teamID": "teamsAndSubTeams-CORSV",
+   "teamCode": "CORSV"
+  },
+  "type": "PIPE",
+  "homeOffice": false,
+  "jobPositionId": "PIPE-200697945",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200697916-3715",
+  "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nHere on the Apple Store Online team, we are responsible for Apple’s largest store. Our main goal is to deliver a magical, personal digital experience where customers can shop, buy and learn everything Apple, wherever they are. Each customer should feel like they are our only customer and our job is to set the bar for the experience they receive. To run such an extraordinary store, it takes extraordinary people, and we are looking for someone to help us do extraordinary things.\n\nAt Apple, we believe that by focusing on even the smallest of details, we can make a significant impact on the customer experience. The Retail Executive Relations Team responds to critical customer issues from Apple’s Executive Team, Public Relations, Apple Legal, Governmental boards, Investor Relations, and other key stakeholders. Based in Shanghai, you will lead and mentor a high-performing team of regional case owners resolving our most sensitive escalations, while partnering with stakeholders across functional areas, organizations, and regions to support continuous improvement in process, people, and technology.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200697916",
+  "postingDate": "2026年12月04日",
+  "postingTitle": "APAC Retail Executive Relations Manager",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-04T10:13:33.462Z",
+  "transformedPostingTitle": "apac-retail-executive-relations-manager",
+  "reqId": "200697916-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Support and Service",
+   "teamID": "teamsAndSubTeams-CUST",
+   "teamCode": "CUST"
+  },
+  "type": "PIPE",
+  "homeOffice": false,
+  "jobPositionId": "PIPE-200697916",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200681650-3715",
+  "jobSummary": "Marketing Communications (Marcom) is the creatively led global team that oversees Apple’s consumer-facing marketing. We ensure the flawless development and execution of world-class communications across all media and platforms. Every day, hundreds of millions of Apple customers around the world interact with our products. We drive the strategy and creative work that deliver simple, engaging, and inspiring marketing experiences to both new and existing customers.\n\nThe Senior Brand Strategist is pivotal to identifying high-impact strategic opportunities and shaping how Apple articulates brand and product narratives across Greater China. This role bridges global brand ambition with local market realities, uncovering unaddressed consumer needs and setting the strategic foundation for truly integrated campaigns.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200681650",
+  "postingDate": "2026年12月04日",
+  "postingTitle": "Senior Brand Strategist",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-04T02:51:18.040Z",
+  "transformedPostingTitle": "senior-brand-strategist",
+  "reqId": "200681650-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Marketing",
+   "teamID": "teamsAndSubTeams-MKTG",
+   "teamCode": "MKTG"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200681650",
+  "isMultiLocation": false,
   "postExternal": true
  },
  {
@@ -10880,46 +11040,6 @@
   "postExternal": true
  },
  {
-  "id": "200682115-3715",
-  "jobSummary": "The people here at Apple don’t just build products—they craft the kind of wonder that has revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Bring passion and dedication to your job and there's no telling what you could accomplish.\n\nApple's Worldwide Communications team informs the world about our innovative products and services, and the values that drive everything we do. The team includes professionals with backgrounds in corporate communications strategy, journalism, media relations, buzz marketing, and event production. We’re looking for trailblazing, collaborative professionals from a variety of creative fields. If that’s you, then your next home may be here. Come and do the best and most exciting work of your career at Apple! \n\nThe Greater China team develops and manages world-class communication strategies to support Apple’s continued growth in this dynamic region. We are seeking a Product PR Lead to drive the strategy, planning, team management and development and, execute programs and initiatives flawlessly with impactful results, and collaborate with relevant business functions to drive for Apple’s business success  in the region. This role will drive the development and implementation of a cutting edge product storytelling strategy to proactively communicate Apple’s product advantages to targeted media, influencers and stakeholders.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200682115",
-  "postingDate": "2026年9月23日",
-  "postingTitle": "Product PR Lead",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-23T01:20:52.282Z",
-  "transformedPostingTitle": "product-pr-lead",
-  "reqId": "200682115-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Marketing",
-   "teamID": "teamsAndSubTeams-MKTG",
-   "teamCode": "MKTG"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200682115",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200684745-3715",
   "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nHere on the Apple Store Online team, we are responsible for Apple’s largest store. Our main goal is to deliver a magical, personal digital experience where customers can shop, buy and learn everything Apple, wherever they are. Each customer should feel like they are our only customer and our job is to set the bar for the experience they receive. To run such an extraordinary store, it takes extraordinary people, and we are looking for someone to help us do extraordinary things.\n\nAt Apple, we believe each customer interaction is an opportunity to delight, engage and inspire – and that by focusing on even the smallest of details, we can make a significant impact on the customer experience. The Retail Executive Relations Team is responsible for customer service recovery. The team responds to critical customer issues from Apple’s Executive Team, Public Relations, Apple Legal, Investor Relations, and other stakeholders. Representatives handle a wide range of complex problems, including the company’s most serious, sensitive, and visible customer satisfaction issues. Representatives will often liaise with business partners to identify and resolve improvement opportunities. Representatives exercise judgment and discretion to decide the appropriate course of action when needed.",
   "locations": [
@@ -11937,14 +12057,14 @@
   ],
   "positionId": "200681409",
   "postingDate": "2026年9月11日",
-  "postingTitle": "Advanced Manufacturing Engineer, Portable",
+  "postingTitle": "Advanced Manufacturing Engineer",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
   "postDateInGMT": "2026-09-11T20:06:21.898Z",
-  "transformedPostingTitle": "advanced-manufacturing-engineer-portable",
+  "transformedPostingTitle": "advanced-manufacturing-engineer",
   "reqId": "200681409-3715",
   "managedPipelineRole": false,
   "standardWeeklyHours": 40,
@@ -12236,46 +12356,6 @@
   "type": "PIPE",
   "homeOffice": false,
   "jobPositionId": "PIPE-200681903",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200681650-3715",
-  "jobSummary": "Marketing Communications (Marcom) is the creatively led global team that oversees Apple’s consumer-facing marketing. We ensure the flawless development and execution of world-class communications across all media and platforms. Every day, hundreds of millions of Apple customers around the world interact with our products. We drive the strategy and creative work that deliver simple, engaging, and inspiring marketing experiences to both new and existing customers.\n\nThe Senior Brand Strategist is pivotal to identifying high-impact strategic opportunities and shaping how Apple articulates brand and product narratives across Greater China. This role bridges global brand ambition with local market realities, uncovering unaddressed consumer needs and setting the strategic foundation for truly integrated campaigns.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200681650",
-  "postingDate": "2026年9月08日",
-  "postingTitle": "Senior Brand Strategist",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-08T07:22:07.082Z",
-  "transformedPostingTitle": "senior-brand-strategist",
-  "reqId": "200681650-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Marketing",
-   "teamID": "teamsAndSubTeams-MKTG",
-   "teamCode": "MKTG"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200681650",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -13996,7 +14076,7 @@
   "type": "PIPE",
   "homeOffice": false,
   "jobPositionId": "PIPE-200678605",
-  "isMultiLocation": false,
+  "isMultiLocation": true,
   "postExternal": true
  },
  {
@@ -19840,46 +19920,6 @@
   "postExternal": true
  },
  {
-  "id": "200644032-3435",
-  "jobSummary": "The System Firmware and Diagnostics team is looking for an enthusiastic embedded software engineer to join our team. You’ll have the opportunity to work on core technologies to make a major impact in the way that Apple develops, test and manufactures its products. Our environment encourages product innovation, rapid product iteration, collaboration and a liberating amount of autonomy\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SHZ",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shenzhen",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200644032",
-  "postingDate": "2026年9月08日",
-  "postingTitle": "Embedded Software Engineer",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-08T06:57:32.564Z",
-  "transformedPostingTitle": "embedded-software-engineer",
-  "reqId": "200644032-3435",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Hardware",
-   "teamID": "teamsAndSubTeams-HRDWR",
-   "teamCode": "HRDWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200644032",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200679405-3435",
   "jobSummary": "Imagine what you could do hereAt Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. The people here at Apple don't just build products - they create the kind of wonder that's revolutionized entire industries. It's the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. \n\nJoin Apple as an intern and help us leave the world better than we found it!We are looking for a SQE Intern (Supply Quality Engineer) to support quality activities from development through mass production. In this internship, as a display SQE intern, you will learn and collaborate with senior engineers to drive technical direction and deliver scalable, high-quality display solutions for award-winning Apple products.\n",
   "locations": [
@@ -20436,46 +20476,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200662478",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200662479-3435",
-  "jobSummary": "Imagine what you could do here! At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. We bring passion and dedication to your job and there's no telling what you could accomplish.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SHZ",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shenzhen",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200662479",
-  "postingDate": "2026年5月13日",
-  "postingTitle": "Manufacturing Design Engineer",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-05-13T06:00:14.949Z",
-  "transformedPostingTitle": "manufacturing-design-engineer",
-  "reqId": "200662479-3435",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Operations and Supply Chain",
-   "teamID": "teamsAndSubTeams-OPMFG",
-   "teamCode": "OPMFG"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200662479",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -21437,6 +21437,46 @@
   "homeOffice": false,
   "jobPositionId": "PIPE-200697413",
   "isMultiLocation": true,
+  "postExternal": true
+ },
+ {
+  "id": "200678921-7128",
+  "jobSummary": "Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nAs a Senior Manager, you’re responsible for creating a positive environment of customer interactions that effectively drive achievement of performance goals and business priorities. You help drive your store’s vision and purpose, develop other managers, and support the Store Leader with business strategies and critical decision making. While a Senior Manager leads specific parts of the experience, you also help identify, analyze, and solve complex problems in partnership with Store Leader.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-R802",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Xi’an-CN",
+    "countryID": "iso-country-CHN",
+    "level": 6
+   }
+  ],
+  "positionId": "200678921",
+  "postingDate": "2026年11月25日",
+  "postingTitle": "CN-Senior Manager",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-11-25T01:04:48.556Z",
+  "transformedPostingTitle": "cn-senior-manager",
+  "reqId": "200678921-7128",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Apple Retail",
+   "teamID": "teamsAndSubTeams-APPST",
+   "teamCode": "APPST"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200678921",
+  "isMultiLocation": false,
   "postExternal": true
  },
  {

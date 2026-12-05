@@ -1,20 +1,20 @@
 # Apple 中国区「计算机相关」岗位爬取与分析报告
 
 > 数据来源：https://jobs.apple.com/zh-cn/search?location=china-CHNC  
-> 抓取时间口径：2026-12-04  
-> 命中岗位数：**252** （从 549 条中国区在招岗位中筛选，已剔除销售/市场/职能/零售/制造质量工艺等非计算机类）
+> 抓取时间口径：2026-12-05  
+> 命中岗位数：**251** （从 550 条中国区在招岗位中筛选，已剔除销售/市场/职能/零售/制造质量工艺等非计算机类）
 
 ## 一、概览
 
-- 计算机相关岗位总数：**252**
+- 计算机相关岗位总数：**251**
   - 软件 / 机器学习 / AI（SFTWR + MLAI）：187
-  - 硬件系统 / 嵌入式 / 射频（HRDWR 软件相关）：51
+  - 硬件系统 / 嵌入式 / 射频（HRDWR 软件相关）：50
   - 在校实习（软件 / AI 方向）：8
   - 数据 / 算法（运营数据类）：6
 
 - 团队分布：
   - Software and Services：162
-  - Hardware：51
+  - Hardware：50
   - Machine Learning and AI：25
   - Students：8
   - Operations and Supply Chain：6
@@ -22,32 +22,32 @@
 - 工作城市（Top）：
   - Shanghai：194
   - Beijing：31
-  - Shenzhen：17
+  - Shenzhen：16
   - Shanghai Metro Area：4
   - Shenzhen Metro Area：2
   - Chengdu：2
   - Suzhou：2
 
-## 二、任职要求关键词频率（基于 252 个岗位的「最低要求+优先要求」文本）
+## 二、任职要求关键词频率（基于 251 个岗位的「最低要求+优先要求」文本）
 
 下表反映**跨岗位共性**——出现比例越高，越属于「通用要求」。
 
 | 要求维度 | 出现岗位数 | 占比 |
 |---|---:|---:|
-| 工作经验(年) | 246 | 97% |
+| 工作经验(年) | 245 | 97% |
 | 数据/大数据 | 180 | 71% |
-| 计算机科学 | 177 | 70% |
-| 沟通协作 | 177 | 70% |
-| 电子/电气工程 | 168 | 66% |
-| Python | 161 | 63% |
-| 领导力/管理 | 156 | 61% |
+| 计算机科学 | 176 | 70% |
+| 沟通协作 | 176 | 70% |
+| 电子/电气工程 | 167 | 66% |
+| Python | 160 | 63% |
+| 领导力/管理 | 156 | 62% |
 | 相关学位(本科/硕士) | 154 | 61% |
 | 云计算/分布式 | 142 | 56% |
-| C/C++ | 140 | 55% |
+| C/C++ | 139 | 55% |
 | Java | 94 | 37% |
-| SQL/数据库 | 93 | 36% |
-| 英语能力 | 86 | 34% |
-| 解决问题 | 73 | 28% |
+| SQL/数据库 | 93 | 37% |
+| 英语能力 | 85 | 33% |
+| 解决问题 | 73 | 29% |
 | 机器学习/深度学习 | 67 | 26% |
 | 软件工程 | 67 | 26% |
 | 安全 | 57 | 22% |
@@ -56,7 +56,7 @@
 | 前端/Web | 40 | 15% |
 | 算法 | 31 | 12% |
 | iOS/macOS | 27 | 10% |
-| 嵌入式/固件 | 24 | 9% |
+| 嵌入式/固件 | 23 | 9% |
 | Go | 22 | 8% |
 | 项目管理 | 17 | 6% |
 | Swift/Objective-C | 8 | 3% |
@@ -256,7 +256,7 @@
 | 185 | AIML - Machine Learning Engineer, Data & Machine Learning Innovation | Machine Learning and AI | Shanghai | 2025年7月03日 | [查看](https://jobs.apple.com/zh-cn/details/200595406/aiml-machine-learning-engineer-data-machine-learning-innovation) |
 | 186 | Computer Vision Algorithm Engineer | Machine Learning and AI | Shanghai | 2023年9月21日 | [查看](https://jobs.apple.com/zh-cn/details/200472645/computer-vision-algorithm-engineer) |
 | 187 | Embedded Software Engineer | Software and Services | Shenzhen | 2025年10月28日 | [查看](https://jobs.apple.com/zh-cn/details/200615795/embedded-software-engineer) |
-### 硬件系统 / 嵌入式 / 射频（HRDWR 软件相关）（51）
+### 硬件系统 / 嵌入式 / 射频（HRDWR 软件相关）（50）
 
 | # | 职位名称 | 团队 | 地点 | 发布日期 | 链接 |
 |---|---|---|---|---|---|
@@ -302,15 +302,14 @@
 | 40 | Home & Beats system EE | Hardware | Shenzhen | 2026年10月13日 | [查看](https://jobs.apple.com/zh-cn/details/200688687/home-beats-system-ee) |
 | 41 | iPhone System Electrical Engineer | Hardware | Shenzhen | 2026年9月22日 | [查看](https://jobs.apple.com/zh-cn/details/200685012/iphone-system-electrical-engineer) |
 | 42 | Product RF Design Engineer | Hardware | Shenzhen | 2026年9月14日 | [查看](https://jobs.apple.com/zh-cn/details/200682870/product-rf-design-engineer) |
-| 43 | Embedded Software Engineer | Hardware | Shenzhen | 2026年9月08日 | [查看](https://jobs.apple.com/zh-cn/details/200644032/embedded-software-engineer) |
-| 44 | iPad Hardware System EE | Hardware | Shenzhen | 2026年8月25日 | [查看](https://jobs.apple.com/zh-cn/details/200679839/ipad-hardware-system-ee) |
-| 45 | System EE-EE/HW Intern (Shenzhen) | Hardware | Shenzhen | 2026年7月21日 | [查看](https://jobs.apple.com/zh-cn/details/200494600/system-ee-ee-hw-intern-shenzhen) |
-| 46 | iPhone System Hardware Validation Engineer-Shenzhen | Hardware | Shenzhen | 2025年12月25日 | [查看](https://jobs.apple.com/zh-cn/details/200639223/iphone-system-hardware-validation-engineer-shenzhen) |
-| 47 | System QA Engineer Lead (Beats SQA) | Hardware | Shenzhen | 2025年8月13日 | [查看](https://jobs.apple.com/zh-cn/details/200616174/system-qa-engineer-lead-beats-sqa) |
-| 48 | Control Systems and Sensing Integration Engineer | Hardware | Shenzhen | 2024年4月29日 | [查看](https://jobs.apple.com/zh-cn/details/200548706/control-systems-and-sensing-integration-engineer) |
-| 49 | iPad Hardware Systems Integration Engineer | Hardware | Shenzhen | 2021年4月07日 | [查看](https://jobs.apple.com/zh-cn/details/200237136/ipad-hardware-systems-integration-engineer) |
-| 50 | Hardware System Integration Engineer - AirPods | Hardware | Suzhou | 2026年9月15日 | [查看](https://jobs.apple.com/zh-cn/details/200683452/hardware-system-integration-engineer-airpods) |
-| 51 | System EE - EE/HW Intern (Suzhou) | Hardware | Suzhou | 2026年7月21日 | [查看](https://jobs.apple.com/zh-cn/details/200494610/system-ee-ee-hw-intern-suzhou) |
+| 43 | iPad Hardware System EE | Hardware | Shenzhen | 2026年8月25日 | [查看](https://jobs.apple.com/zh-cn/details/200679839/ipad-hardware-system-ee) |
+| 44 | System EE-EE/HW Intern (Shenzhen) | Hardware | Shenzhen | 2026年7月21日 | [查看](https://jobs.apple.com/zh-cn/details/200494600/system-ee-ee-hw-intern-shenzhen) |
+| 45 | iPhone System Hardware Validation Engineer-Shenzhen | Hardware | Shenzhen | 2025年12月25日 | [查看](https://jobs.apple.com/zh-cn/details/200639223/iphone-system-hardware-validation-engineer-shenzhen) |
+| 46 | System QA Engineer Lead (Beats SQA) | Hardware | Shenzhen | 2025年8月13日 | [查看](https://jobs.apple.com/zh-cn/details/200616174/system-qa-engineer-lead-beats-sqa) |
+| 47 | Control Systems and Sensing Integration Engineer | Hardware | Shenzhen | 2024年4月29日 | [查看](https://jobs.apple.com/zh-cn/details/200548706/control-systems-and-sensing-integration-engineer) |
+| 48 | iPad Hardware Systems Integration Engineer | Hardware | Shenzhen | 2021年4月07日 | [查看](https://jobs.apple.com/zh-cn/details/200237136/ipad-hardware-systems-integration-engineer) |
+| 49 | Hardware System Integration Engineer - AirPods | Hardware | Suzhou | 2026年9月15日 | [查看](https://jobs.apple.com/zh-cn/details/200683452/hardware-system-integration-engineer-airpods) |
+| 50 | System EE - EE/HW Intern (Suzhou) | Hardware | Suzhou | 2026年7月21日 | [查看](https://jobs.apple.com/zh-cn/details/200494610/system-ee-ee-hw-intern-suzhou) |
 ### 数据 / 算法（运营数据类）（6）
 
 | # | 职位名称 | 团队 | 地点 | 发布日期 | 链接 |
@@ -338,7 +337,7 @@
 
 ### 4.1 共同要求（绝大多数岗位都具备）
 
-综合 252 份 JD，以下属于「计算机相关岗位的通用门槛」：
+综合 251 份 JD，以下属于「计算机相关岗位的通用门槛」：
 
 - **工作经验(年)**（约 97% 的岗位提及）
 - **数据/大数据**（约 71% 的岗位提及）
@@ -346,13 +345,13 @@
 - **沟通协作**（约 70% 的岗位提及）
 - **电子/电气工程**（约 66% 的岗位提及）
 - **Python**（约 63% 的岗位提及）
-- **领导力/管理**（约 61% 的岗位提及）
+- **领导力/管理**（约 62% 的岗位提及）
 - **相关学位(本科/硕士)**（约 61% 的岗位提及）
 - **云计算/分布式**（约 56% 的岗位提及）
 - **C/C++**（约 55% 的岗位提及）
 - **Java**（约 37% 的岗位提及）
-- **SQL/数据库**（约 36% 的岗位提及）
-- **英语能力**（约 34% 的岗位提及）
+- **SQL/数据库**（约 37% 的岗位提及）
+- **英语能力**（约 33% 的岗位提及）
 
 归纳起来，Apple 对中国区计算机岗位的「共同画像」是：
 - 具备**计算机科学 / 软件工程 / 电子工程**等相关专业的学士或更高学位；
