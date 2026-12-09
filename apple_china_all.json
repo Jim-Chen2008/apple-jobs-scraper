@@ -16,14 +16,14 @@
    }
   ],
   "positionId": "114438029",
-  "postingDate": "2026年12月08日",
+  "postingDate": "2026年12月09日",
   "postingTitle": "CN-Store Leader",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-08T11:44:14.277589359Z",
+  "postDateInGMT": "2026-12-09T12:28:00.481165806Z",
   "transformedPostingTitle": "cn-store-leader",
   "reqId": "PIPE-114438029",
   "managedPipelineRole": true,
@@ -56,14 +56,14 @@
    }
   ],
   "positionId": "114438255",
-  "postingDate": "2026年12月08日",
+  "postingDate": "2026年12月09日",
   "postingTitle": "CN-Senior Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-08T11:44:14.277598524Z",
+  "postDateInGMT": "2026-12-09T12:28:00.481174995Z",
   "transformedPostingTitle": "cn-senior-manager",
   "reqId": "PIPE-114438255",
   "managedPipelineRole": true,
@@ -96,14 +96,14 @@
    }
   ],
   "positionId": "114438027",
-  "postingDate": "2026年12月08日",
+  "postingDate": "2026年12月09日",
   "postingTitle": "CN-Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-08T11:44:14.277600214Z",
+  "postDateInGMT": "2026-12-09T12:28:00.481176743Z",
   "transformedPostingTitle": "cn-manager",
   "reqId": "PIPE-114438027",
   "managedPipelineRole": true,
@@ -136,14 +136,14 @@
    }
   ],
   "positionId": "114438030",
-  "postingDate": "2026年12月08日",
+  "postingDate": "2026年12月09日",
   "postingTitle": "CN-Specialist",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-08T11:44:14.277601437Z",
+  "postDateInGMT": "2026-12-09T12:28:00.481177761Z",
   "transformedPostingTitle": "cn-specialist",
   "reqId": "PIPE-114438030",
   "managedPipelineRole": true,
@@ -2840,6 +2840,86 @@
   "postExternal": true
  },
  {
+  "id": "200697653-1199",
+  "jobSummary": "Imaging what you could do here! At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.\nThe people here at Apple don’t just build products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it! ",
+  "locations": [
+   {
+    "postLocationId": "postLocation-CHD",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Chengdu",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200697653",
+  "postingDate": "2026年12月09日",
+  "postingTitle": "NPI Operations Program Manager",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-09T05:25:33.025Z",
+  "transformedPostingTitle": "npi-operations-program-manager",
+  "reqId": "200697653-1199",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Operations and Supply Chain",
+   "teamID": "teamsAndSubTeams-OPMFG",
+   "teamCode": "OPMFG"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200697653",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200681438-1199",
+  "jobSummary": "Imagine what you could do here! At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.\nWe are looking for a Product Design Engineer to join the Mac team. As a Macintosh Product Design Engineer you will be responsible for designing the next generation of Apple computers, both portable and desktop. You will drive the development of the product in a dynamic and fast-paced engineering environment by partnering with cross-functional groups such as industrial designers and product marketing, as well as a slew of hardware engineering teams. We have a firm dedication to fairness and diversity, recognizing that our culture is strengthened through the wealth of perspectives contributed by each employee; we seek to tap into this extraordinary resource and incorporate it into how we do business. Come join us and be empowered to do the best and most impactful work of your life.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-CHD",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Chengdu",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200681438",
+  "postingDate": "2026年12月09日",
+  "postingTitle": "Mac Product Design Engineer ",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-09T02:29:42.613Z",
+  "transformedPostingTitle": "mac-product-design-engineer",
+  "reqId": "200681438-1199",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Hardware",
+   "teamID": "teamsAndSubTeams-HRDWR",
+   "teamCode": "HRDWR"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200681438",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
   "id": "200581775-1199",
   "jobSummary": "Imagine what you could do here! At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. \n  \nWe are looking for a Product Design Engineer to join the Input/Mac team. You will drive the development of the product in a dynamic and fast-paced engineering environment by partnering with cross-functional groups such as industrial designers and product marketing, as well as a slew of hardware engineering teams. We have a firm dedication to fairness and diversity, recognizing that our culture is strengthened through the wealth of perspectives contributed by each employee; we seek to tap into this extraordinary resource and incorporate it into how we do business. Come join us and be empowered to do the best and most impactful work of your life.",
   "locations": [
@@ -3157,6 +3237,86 @@
   "homeOffice": false,
   "jobPositionId": "PIPE-200628625",
   "isMultiLocation": true,
+  "postExternal": true
+ },
+ {
+  "id": "200698668-3715",
+  "jobSummary": "AI & Data Platforms (AiDP) is IS&T's engine for AI-powered innovation. The team brings together data, application development, and machine learning — including generative AI — along with data services and customer success functions, to help IS&T build solutions more efficiently and streamline the adoption and embedding of generative AI across Apple.  \n\nWe are hiring an SRE to own reliability, performance, data freshness, and operational readiness for our production ETL platform. The platform supports data ingestion, transformation, and loading workflows across Kubernetes-based environments — including Airflow-based loader jobs and Spark-on-EKS jobs that load data into a Datalake/Lakehouse.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200698668",
+  "postingDate": "2026年12月09日",
+  "postingTitle": "Software Engineer, IS&T Ai & Data Platforms",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-09T05:31:37.190Z",
+  "transformedPostingTitle": "software-engineer-is-t-ai-data-platforms",
+  "reqId": "200698668-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Software and Services",
+   "teamID": "teamsAndSubTeams-SFTWR",
+   "teamCode": "SFTWR"
+  },
+  "type": "PIPE",
+  "homeOffice": false,
+  "jobPositionId": "PIPE-200698668",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200698383-3715",
+  "jobSummary": "Do you have a passion for invention and self-challenge? Do you thrive on pushing the limits of what’s considered feasible? As part of our Battery Engineering group, you’ll help craft creative battery solutions that deliver more energy in smaller spaces than ever before! You’ll work across subject areas to transform improved hardware elements into a single, integrated design.\n \nJoin us, and you’ll help us innovate new battery technologies that continually outperform the previous iterations. By collaborating with other product development groups across Apple, you’ll push the industry boundaries of what batteries can do and improve the product experience for our customers across the world.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200698383",
+  "postingDate": "2026年12月09日",
+  "postingTitle": "Battery Product Design Engineer - Intern",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-09T04:11:52.860Z",
+  "transformedPostingTitle": "battery-product-design-engineer-intern",
+  "reqId": "200698383-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Hardware",
+   "teamID": "teamsAndSubTeams-HRDWR",
+   "teamCode": "HRDWR"
+  },
+  "type": "PIPE",
+  "homeOffice": false,
+  "jobPositionId": "PIPE-200698383",
+  "isMultiLocation": false,
   "postExternal": true
  },
  {
@@ -18280,6 +18440,46 @@
   "postExternal": true
  },
  {
+  "id": "200697168-3435",
+  "jobSummary": "Apple is a place where extraordinary people gather to do their best work. Just be ready to dream big.  \n\nThe people here at Apple don’t just build products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it.  \n\nImaging what you could do here. At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication to your job and there’s no telling what you could accomplish.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SHZ",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shenzhen",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200697168",
+  "postingDate": "2026年12月09日",
+  "postingTitle": "Manufacturing Quality Engineer, Brittles",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-09T03:38:18.092Z",
+  "transformedPostingTitle": "manufacturing-quality-engineer-brittles",
+  "reqId": "200697168-3435",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Operations and Supply Chain",
+   "teamID": "teamsAndSubTeams-OPMFG",
+   "teamCode": "OPMFG"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200697168",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
   "id": "200662479-3435",
   "jobSummary": "Imagine what you could do here! At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. We bring passion and dedication to your job and there's no telling what you could accomplish.",
   "locations": [
@@ -19116,46 +19316,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200690321",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200688102-3435",
-  "jobSummary": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. The people here don’t just build products — they create the kind of wonder that’s revolutionized entire industries, driven by innovation and diverse perspectives. Join our operations team, and help us leave the world better than we found it.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SHZ",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shenzhen",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200688102",
-  "postingDate": "2026年10月26日",
-  "postingTitle": "CapEx Operations Program Manager",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-10-26T07:38:31.385Z",
-  "transformedPostingTitle": "capex-operations-program-manager",
-  "reqId": "200688102-3435",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Operations and Supply Chain",
-   "teamID": "teamsAndSubTeams-OPMFG",
-   "teamCode": "OPMFG"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200688102",
   "isMultiLocation": false,
   "postExternal": true
  },
