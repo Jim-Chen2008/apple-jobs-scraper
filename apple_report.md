@@ -1,26 +1,26 @@
 # Apple 中国区「计算机相关」岗位爬取与分析报告
 
 > 数据来源：https://jobs.apple.com/zh-cn/search?location=china-CHNC  
-> 抓取时间口径：2026-12-09  
-> 命中岗位数：**246** （从 550 条中国区在招岗位中筛选，已剔除销售/市场/职能/零售/制造质量工艺等非计算机类）
+> 抓取时间口径：2026-12-10  
+> 命中岗位数：**241** （从 545 条中国区在招岗位中筛选，已剔除销售/市场/职能/零售/制造质量工艺等非计算机类）
 
 ## 一、概览
 
-- 计算机相关岗位总数：**246**
-  - 软件 / 机器学习 / AI（SFTWR + MLAI）：182
+- 计算机相关岗位总数：**241**
+  - 软件 / 机器学习 / AI（SFTWR + MLAI）：177
   - 硬件系统 / 嵌入式 / 射频（HRDWR 软件相关）：50
-  - 在校实习（软件 / AI 方向）：8
-  - 数据 / 算法（运营数据类）：6
+  - 在校实习（软件 / AI 方向）：9
+  - 数据 / 算法（运营数据类）：5
 
 - 团队分布：
-  - Software and Services：157
+  - Software and Services：152
   - Hardware：50
   - Machine Learning and AI：25
-  - Students：8
-  - Operations and Supply Chain：6
+  - Students：9
+  - Operations and Supply Chain：5
 
 - 工作城市（Top）：
-  - Shanghai：189
+  - Shanghai：184
   - Beijing：31
   - Shenzhen：16
   - Shanghai Metro Area：4
@@ -28,44 +28,44 @@
   - Chengdu：2
   - Suzhou：2
 
-## 二、任职要求关键词频率（基于 246 个岗位的「最低要求+优先要求」文本）
+## 二、任职要求关键词频率（基于 241 个岗位的「最低要求+优先要求」文本）
 
 下表反映**跨岗位共性**——出现比例越高，越属于「通用要求」。
 
 | 要求维度 | 出现岗位数 | 占比 |
 |---|---:|---:|
-| 工作经验(年) | 240 | 97% |
-| 数据/大数据 | 176 | 71% |
-| 计算机科学 | 174 | 70% |
-| 沟通协作 | 173 | 70% |
-| 电子/电气工程 | 166 | 67% |
-| Python | 158 | 64% |
-| 领导力/管理 | 154 | 62% |
-| 相关学位(本科/硕士) | 153 | 62% |
-| 云计算/分布式 | 137 | 55% |
-| C/C++ | 135 | 54% |
-| Java | 90 | 36% |
-| SQL/数据库 | 90 | 36% |
+| 工作经验(年) | 235 | 97% |
+| 计算机科学 | 172 | 71% |
+| 数据/大数据 | 170 | 70% |
+| 沟通协作 | 170 | 70% |
+| 电子/电气工程 | 164 | 68% |
+| Python | 154 | 63% |
+| 相关学位(本科/硕士) | 151 | 62% |
+| 领导力/管理 | 151 | 62% |
+| 云计算/分布式 | 132 | 54% |
+| C/C++ | 131 | 54% |
+| Java | 86 | 35% |
+| SQL/数据库 | 86 | 35% |
 | 英语能力 | 84 | 34% |
-| 解决问题 | 71 | 28% |
-| 机器学习/深度学习 | 66 | 26% |
-| 软件工程 | 65 | 26% |
-| 安全 | 54 | 21% |
-| 测试/质量 | 44 | 17% |
+| 解决问题 | 70 | 29% |
+| 机器学习/深度学习 | 63 | 26% |
+| 软件工程 | 61 | 25% |
+| 安全 | 52 | 21% |
+| 测试/质量 | 43 | 17% |
 | 后端/服务 | 42 | 17% |
-| 前端/Web | 37 | 15% |
-| 算法 | 31 | 12% |
-| iOS/macOS | 27 | 10% |
+| 前端/Web | 35 | 14% |
+| 算法 | 28 | 11% |
+| iOS/macOS | 27 | 11% |
 | 嵌入式/固件 | 23 | 9% |
 | Go | 21 | 8% |
-| 项目管理 | 17 | 6% |
+| 项目管理 | 17 | 7% |
 | Swift/Objective-C | 8 | 3% |
 
 ## 三、全部岗位清单（名称 + 链接）
 
 > 按类别分组。链接指向 Apple 官方招聘页（含完整 JD）。
 
-### 软件 / 机器学习 / AI（SFTWR + MLAI）（182）
+### 软件 / 机器学习 / AI（SFTWR + MLAI）（177）
 
 | # | 职位名称 | 团队 | 地点 | 发布日期 | 链接 |
 |---|---|---|---|---|---|
@@ -171,7 +171,7 @@
 | 100 | Engineering Project Manager - SAP Operations and Service Management | Software and Services | Shanghai | 2026年9月24日 | [查看](https://jobs.apple.com/zh-cn/details/200685360/engineering-project-manager-sap-operations-and-service-management) |
 | 101 | SAP Basis Infra Engineer | Software and Services | Shanghai | 2026年9月23日 | [查看](https://jobs.apple.com/zh-cn/details/200685348/sap-basis-infra-engineer) |
 | 102 | Engineering Project Manager - SAP Operations and Service Management | Software and Services | Shanghai | 2026年9月23日 | [查看](https://jobs.apple.com/zh-cn/details/200685361/engineering-project-manager-sap-operations-and-service-management) |
-| 103 | Senior SAP HANA Database Performance Engineer  | Software and Services | Shanghai | 2026年9月23日 | [查看](https://jobs.apple.com/zh-cn/details/200685359/senior-sap-hana-database-performance-engineer) |
+| 103 | SAP Quality - Senior SAP HANA Database Performance Engineer  | Software and Services | Shanghai | 2026年9月23日 | [查看](https://jobs.apple.com/zh-cn/details/200685359/sap-quality-senior-sap-hana-database-performance-engineer) |
 | 104 | Software Engineer, (iOS Applications) | Software and Services | Shanghai | 2026年9月23日 | [查看](https://jobs.apple.com/zh-cn/details/200685357/software-engineer-ios-applications) |
 | 105 | Cloud Performance Engineer | Software and Services | Shanghai | 2026年9月23日 | [查看](https://jobs.apple.com/zh-cn/details/200685358/cloud-performance-engineer) |
 | 106 | Site Reliability Engineer, Enterprise Technology Services | Software and Services | Shanghai | 2026年9月18日 | [查看](https://jobs.apple.com/zh-cn/details/200684365/site-reliability-engineer-enterprise-technology-services) |
@@ -186,71 +186,66 @@
 | 115 | SRE Software Engineering Manager - ASE Compute | Software and Services | Shanghai | 2026年9月08日 | [查看](https://jobs.apple.com/zh-cn/details/200681908/sre-software-engineering-manager-ase-compute) |
 | 116 | Engineering Manager - ASE Data Services | Software and Services | Shanghai | 2026年9月08日 | [查看](https://jobs.apple.com/zh-cn/details/200681954/engineering-manager-ase-data-services) |
 | 117 | Senior SRE Software Engineer - Software Developer Platform | Software and Services | Shanghai | 2026年9月08日 | [查看](https://jobs.apple.com/zh-cn/details/200681914/senior-sre-software-engineer-software-developer-platform) |
-| 118 | Site Reliability Engineer, Enterprise Technology Services | Software and Services | Shanghai | 2026年9月01日 | [查看](https://jobs.apple.com/zh-cn/details/200680337/site-reliability-engineer-enterprise-technology-services) |
-| 119 | Site Reliability Engineer, Enterprise Technology Services | Software and Services | Shanghai | 2026年9月01日 | [查看](https://jobs.apple.com/zh-cn/details/200680338/site-reliability-engineer-enterprise-technology-services) |
-| 120 | Site Reliability Engineer, Enterprise Technology Services | Software and Services | Shanghai | 2026年8月31日 | [查看](https://jobs.apple.com/zh-cn/details/200679849/site-reliability-engineer-enterprise-technology-services) |
-| 121 | Site Reliability Engineer, Enterprise Technology Services | Software and Services | Shanghai | 2026年8月31日 | [查看](https://jobs.apple.com/zh-cn/details/200679850/site-reliability-engineer-enterprise-technology-services) |
-| 122 | Site Reliability Engineer, Enterprise Technology Services | Software and Services | Shanghai | 2026年8月31日 | [查看](https://jobs.apple.com/zh-cn/details/200680296/site-reliability-engineer-enterprise-technology-services) |
-| 123 | DevOps/SRE Engineer | Software and Services | Shanghai | 2026年8月31日 | [查看](https://jobs.apple.com/zh-cn/details/200677554/devops-sre-engineer) |
-| 124 | Engineer Manager - Traffic (ASE) | Software and Services | Shanghai | 2026年8月28日 | [查看](https://jobs.apple.com/zh-cn/details/200680572/engineer-manager-traffic-ase) |
-| 125 | Software Engineer - Traffic (ASE) | Software and Services | Shanghai | 2026年8月28日 | [查看](https://jobs.apple.com/zh-cn/details/200680564/software-engineer-traffic-ase) |
-| 126 | Senior Software Engineer - ASE Data Services | Software and Services | Shanghai | 2026年8月28日 | [查看](https://jobs.apple.com/zh-cn/details/200680322/senior-software-engineer-ase-data-services) |
-| 127 | Senior Engineering Program Manager, Cloud Services Infrastructure, Apple Services Engineering | Software and Services | Shanghai | 2026年8月28日 | [查看](https://jobs.apple.com/zh-cn/details/200680589/senior-engineering-program-manager-cloud-services-infrastructure-apple-services-engineering) |
-| 128 | EPM Manager, Cloud Infrastructure Engineering Program Management, Apple Services Engineering | Software and Services | Shanghai | 2026年8月28日 | [查看](https://jobs.apple.com/zh-cn/details/200680592/epm-manager-cloud-infrastructure-engineering-program-management-apple-services-engineering) |
-| 129 | Senior SRE Manager, iCloud | Software and Services | Shanghai | 2026年8月28日 | [查看](https://jobs.apple.com/zh-cn/details/200677857/senior-sre-manager-icloud) |
-| 130 | Site Reliability Engineer | Software and Services | Shanghai | 2026年8月25日 | [查看](https://jobs.apple.com/zh-cn/details/200678394/site-reliability-engineer) |
-| 131 | Data Services Engineer | Software and Services | Shanghai | 2026年8月25日 | [查看](https://jobs.apple.com/zh-cn/details/200679797/data-services-engineer) |
-| 132 | Software Engineer (Reliability Engineering), IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月24日 | [查看](https://jobs.apple.com/zh-cn/details/200678898/software-engineer-reliability-engineering-is-t-ai-data-platforms) |
-| 133 | Software Engineering Manager, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月24日 | [查看](https://jobs.apple.com/zh-cn/details/200678896/software-engineering-manager-is-t-ai-data-platforms) |
-| 134 | Software Engineer (Reliability Engineering), IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月24日 | [查看](https://jobs.apple.com/zh-cn/details/200678897/software-engineer-reliability-engineering-is-t-ai-data-platforms) |
-| 135 | Site Reliability Engineer, Enterprise Technology Services | Software and Services | Shanghai | 2026年8月24日 | [查看](https://jobs.apple.com/zh-cn/details/200679113/site-reliability-engineer-enterprise-technology-services) |
-| 136 | Site Reliability Engineer, Enterprise Technology Services | Software and Services | Shanghai | 2026年8月24日 | [查看](https://jobs.apple.com/zh-cn/details/200679116/site-reliability-engineer-enterprise-technology-services) |
-| 137 | Full-stack engineer - Apple Store Online, Rapid Application Development | Software and Services | Shanghai | 2026年8月21日 | [查看](https://jobs.apple.com/zh-cn/details/200679391/full-stack-engineer-apple-store-online-rapid-application-development) |
-| 138 | Operations Engineer  | Software and Services | Shanghai | 2026年8月20日 | [查看](https://jobs.apple.com/zh-cn/details/200678940/operations-engineer) |
-| 139 | Site Reliability Engineer | Software and Services | Shanghai | 2026年8月20日 | [查看](https://jobs.apple.com/zh-cn/details/200678626/site-reliability-engineer) |
-| 140 | Cloud Traffic Engineer | Software and Services | Shanghai | 2026年8月19日 | [查看](https://jobs.apple.com/zh-cn/details/200678631/cloud-traffic-engineer) |
-| 141 | Manager, TechOps / Site Reliability Engineering | Software and Services | Shanghai | 2026年8月19日 | [查看](https://jobs.apple.com/zh-cn/details/200677278/manager-techops-site-reliability-engineering) |
-| 142 | Software Engineer (Data Solutions), IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月18日 | [查看](https://jobs.apple.com/zh-cn/details/200678655/software-engineer-data-solutions-is-t-ai-data-platforms) |
-| 143 | Software Development Engineer, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月18日 | [查看](https://jobs.apple.com/zh-cn/details/200678642/software-development-engineer-is-t-ai-data-platforms) |
-| 144 | Store Apps Engineering DevOPs Engineer | Software and Services | Shanghai | 2026年8月18日 | [查看](https://jobs.apple.com/zh-cn/details/200677530/store-apps-engineering-devops-engineer) |
-| 145 | IS&T Retail Senior Manager, China | Software and Services | Shanghai | 2026年8月18日 | [查看](https://jobs.apple.com/zh-cn/details/200677312/is-t-retail-senior-manager-china) |
-| 146 | Java Backend Engineer | Software and Services | Shanghai | 2026年8月18日 | [查看](https://jobs.apple.com/zh-cn/details/200677292/java-backend-engineer) |
-| 147 | Store Apps Engineering DevOPs Engineer | Software and Services | Shanghai | 2026年8月18日 | [查看](https://jobs.apple.com/zh-cn/details/200677537/store-apps-engineering-devops-engineer) |
-| 148 | Quality Engineer | Software and Services | Shanghai | 2026年8月18日 | [查看](https://jobs.apple.com/zh-cn/details/200677293/quality-engineer) |
-| 149 | Engineering Project Manager | Software and Services | Shanghai | 2026年8月18日 | [查看](https://jobs.apple.com/zh-cn/details/200677297/engineering-project-manager) |
-| 150 | Service Reliability Engineer, Edge Services  | Software and Services | Shanghai | 2026年8月17日 | [查看](https://jobs.apple.com/zh-cn/details/200677850/service-reliability-engineer-edge-services) |
-| 151 | Engineering Project Manager | Software and Services | Shanghai | 2026年8月17日 | [查看](https://jobs.apple.com/zh-cn/details/200677286/engineering-project-manager) |
-| 152 | AIML Data Operations - Team Lead | Machine Learning and AI | Shanghai | 2026年8月17日 | [查看](https://jobs.apple.com/zh-cn/details/200593444/aiml-data-operations-team-lead) |
-| 153 | Store Apps Engineering DevOPs Engineer | Software and Services | Shanghai | 2026年8月17日 | [查看](https://jobs.apple.com/zh-cn/details/200676247/store-apps-engineering-devops-engineer) |
-| 154 | Engineering Project Manager - SAP Operations and Service Management | Software and Services | Shanghai | 2026年8月14日 | [查看](https://jobs.apple.com/zh-cn/details/200677812/engineering-project-manager-sap-operations-and-service-management) |
-| 155 | SAP BTP Full-Stack Engineer | Software and Services | Shanghai | 2026年8月14日 | [查看](https://jobs.apple.com/zh-cn/details/200677811/sap-btp-full-stack-engineer) |
-| 156 | Full Stack Software Engineer, Infrastructure Services  | Software and Services | Shanghai | 2026年8月14日 | [查看](https://jobs.apple.com/zh-cn/details/200677848/full-stack-software-engineer-infrastructure-services) |
-| 157 | Engineering Program Manager | Software and Services | Shanghai | 2026年8月14日 | [查看](https://jobs.apple.com/zh-cn/details/200677862/engineering-program-manager) |
-| 158 | 2027 Apple Internship - Information Systems and Technology | Software and Services | Shanghai | 2026年8月11日 | [查看](https://jobs.apple.com/zh-cn/details/200676942/2027-apple-internship-information-systems-and-technology) |
-| 159 | Software Engineer — Data Platforms, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月10日 | [查看](https://jobs.apple.com/zh-cn/details/200676274/software-engineer-data-platforms-is-t-ai-data-platforms) |
-| 160 | Software Engineer, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月10日 | [查看](https://jobs.apple.com/zh-cn/details/200676522/software-engineer-is-t-ai-data-platforms) |
-| 161 | Engineering Manager, Data Services, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月08日 | [查看](https://jobs.apple.com/zh-cn/details/200675978/engineering-manager-data-services-is-t-ai-data-platforms) |
-| 162 | Software Engineer, Data Services, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月08日 | [查看](https://jobs.apple.com/zh-cn/details/200675994/software-engineer-data-services-is-t-ai-data-platforms) |
-| 163 | Software Engineer, Data Services, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月08日 | [查看](https://jobs.apple.com/zh-cn/details/200675981/software-engineer-data-services-is-t-ai-data-platforms) |
-| 164 | Software Engineer, Data Services, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月08日 | [查看](https://jobs.apple.com/zh-cn/details/200675988/software-engineer-data-services-is-t-ai-data-platforms) |
-| 165 | Technical Operation Engineer | Software and Services | Shanghai | 2026年8月06日 | [查看](https://jobs.apple.com/zh-cn/details/200676249/technical-operation-engineer) |
-| 166 | Business Analytics Developer, People Analytics | Software and Services | Shanghai | 2026年8月05日 | [查看](https://jobs.apple.com/zh-cn/details/200675970/business-analytics-developer-people-analytics) |
-| 167 | Software Engineering Intern - AI Tools for Hardware Engineering PM | Software and Services | Shanghai | 2026年8月05日 | [查看](https://jobs.apple.com/zh-cn/details/200675600/software-engineering-intern-ai-tools-for-hardware-engineering-pm) |
-| 168 | Engineering Project Manager - SAP Operations and Service Management | Software and Services | Shanghai | 2026年8月05日 | [查看](https://jobs.apple.com/zh-cn/details/200675601/engineering-project-manager-sap-operations-and-service-management) |
-| 169 | SAP BTP Full-Stack Engineer | Software and Services | Shanghai | 2026年8月01日 | [查看](https://jobs.apple.com/zh-cn/details/200675157/sap-btp-full-stack-engineer) |
-| 170 | Senior Site Reliability Engineer - ASE / iCloud | Software and Services | Shanghai | 2026年7月29日 | [查看](https://jobs.apple.com/zh-cn/details/200674481/senior-site-reliability-engineer-ase-icloud) |
-| 171 | Voice Engineer | Software and Services | Shanghai | 2026年7月29日 | [查看](https://jobs.apple.com/zh-cn/details/200674535/voice-engineer) |
-| 172 | SAP Java Full Stack Developer | Software and Services | Shanghai | 2026年7月29日 | [查看](https://jobs.apple.com/zh-cn/details/200674498/sap-java-full-stack-developer) |
-| 173 | Backend Engineer - G&A Solutions Engineering | Software and Services | Shanghai | 2026年7月28日 | [查看](https://jobs.apple.com/zh-cn/details/200674312/backend-engineer-g-a-solutions-engineering) |
-| 174 | Senior ML Optimization Engineer, iCloud | Software and Services | Shanghai | 2026年7月28日 | [查看](https://jobs.apple.com/zh-cn/details/200674488/senior-ml-optimization-engineer-icloud) |
-| 175 | Software Engineer Intern(Core OS)-Shanghai | Software and Services | Shanghai | 2026年7月21日 | [查看](https://jobs.apple.com/zh-cn/details/200494844/software-engineer-intern-core-os-shanghai) |
-| 176 | Engineering Project Manager | Software and Services | Shanghai | 2026年6月05日 | [查看](https://jobs.apple.com/zh-cn/details/200666752/engineering-project-manager) |
-| 177 | Network Engineer | Software and Services | Shanghai | 2026年6月04日 | [查看](https://jobs.apple.com/zh-cn/details/200666736/network-engineer) |
-| 178 | Supply Chain Solutions Analyst | Software and Services | Shanghai | 2026年6月04日 | [查看](https://jobs.apple.com/zh-cn/details/200666544/supply-chain-solutions-analyst) |
-| 179 | AIML - Data Operations Senior Team Lead (Shanghai) | Machine Learning and AI | Shanghai | 2026年2月10日 | [查看](https://jobs.apple.com/zh-cn/details/200613762/aiml-data-operations-senior-team-lead-shanghai) |
-| 180 | AIML - Machine Learning Engineer, Data & Machine Learning Innovation | Machine Learning and AI | Shanghai | 2025年7月03日 | [查看](https://jobs.apple.com/zh-cn/details/200595406/aiml-machine-learning-engineer-data-machine-learning-innovation) |
-| 181 | Computer Vision Algorithm Engineer | Machine Learning and AI | Shanghai | 2023年9月21日 | [查看](https://jobs.apple.com/zh-cn/details/200472645/computer-vision-algorithm-engineer) |
-| 182 | Embedded Software Engineer | Software and Services | Shenzhen | 2025年10月28日 | [查看](https://jobs.apple.com/zh-cn/details/200615795/embedded-software-engineer) |
+| 118 | Site Reliability Engineer, Enterprise Technology Services | Software and Services | Shanghai | 2026年8月31日 | [查看](https://jobs.apple.com/zh-cn/details/200679850/site-reliability-engineer-enterprise-technology-services) |
+| 119 | Site Reliability Engineer, Enterprise Technology Services | Software and Services | Shanghai | 2026年8月31日 | [查看](https://jobs.apple.com/zh-cn/details/200680296/site-reliability-engineer-enterprise-technology-services) |
+| 120 | DevOps/SRE Engineer | Software and Services | Shanghai | 2026年8月31日 | [查看](https://jobs.apple.com/zh-cn/details/200677554/devops-sre-engineer) |
+| 121 | Engineer Manager - Traffic (ASE) | Software and Services | Shanghai | 2026年8月28日 | [查看](https://jobs.apple.com/zh-cn/details/200680572/engineer-manager-traffic-ase) |
+| 122 | Software Engineer - Traffic (ASE) | Software and Services | Shanghai | 2026年8月28日 | [查看](https://jobs.apple.com/zh-cn/details/200680564/software-engineer-traffic-ase) |
+| 123 | Senior Software Engineer - ASE Data Services | Software and Services | Shanghai | 2026年8月28日 | [查看](https://jobs.apple.com/zh-cn/details/200680322/senior-software-engineer-ase-data-services) |
+| 124 | Senior Engineering Program Manager, Cloud Services Infrastructure, Apple Services Engineering | Software and Services | Shanghai | 2026年8月28日 | [查看](https://jobs.apple.com/zh-cn/details/200680589/senior-engineering-program-manager-cloud-services-infrastructure-apple-services-engineering) |
+| 125 | EPM Manager, Cloud Infrastructure Engineering Program Management, Apple Services Engineering | Software and Services | Shanghai | 2026年8月28日 | [查看](https://jobs.apple.com/zh-cn/details/200680592/epm-manager-cloud-infrastructure-engineering-program-management-apple-services-engineering) |
+| 126 | Senior SRE Manager, iCloud | Software and Services | Shanghai | 2026年8月28日 | [查看](https://jobs.apple.com/zh-cn/details/200677857/senior-sre-manager-icloud) |
+| 127 | Site Reliability Engineer | Software and Services | Shanghai | 2026年8月25日 | [查看](https://jobs.apple.com/zh-cn/details/200678394/site-reliability-engineer) |
+| 128 | Data Services Engineer | Software and Services | Shanghai | 2026年8月25日 | [查看](https://jobs.apple.com/zh-cn/details/200679797/data-services-engineer) |
+| 129 | Software Engineer (Reliability Engineering), IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月24日 | [查看](https://jobs.apple.com/zh-cn/details/200678898/software-engineer-reliability-engineering-is-t-ai-data-platforms) |
+| 130 | Software Engineering Manager, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月24日 | [查看](https://jobs.apple.com/zh-cn/details/200678896/software-engineering-manager-is-t-ai-data-platforms) |
+| 131 | Software Engineer (Reliability Engineering), IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月24日 | [查看](https://jobs.apple.com/zh-cn/details/200678897/software-engineer-reliability-engineering-is-t-ai-data-platforms) |
+| 132 | Site Reliability Engineer, Enterprise Technology Services | Software and Services | Shanghai | 2026年8月24日 | [查看](https://jobs.apple.com/zh-cn/details/200679113/site-reliability-engineer-enterprise-technology-services) |
+| 133 | Full-stack engineer - Apple Store Online, Rapid Application Development | Software and Services | Shanghai | 2026年8月21日 | [查看](https://jobs.apple.com/zh-cn/details/200679391/full-stack-engineer-apple-store-online-rapid-application-development) |
+| 134 | Operations Engineer  | Software and Services | Shanghai | 2026年8月20日 | [查看](https://jobs.apple.com/zh-cn/details/200678940/operations-engineer) |
+| 135 | Cloud Traffic Engineer | Software and Services | Shanghai | 2026年8月19日 | [查看](https://jobs.apple.com/zh-cn/details/200678631/cloud-traffic-engineer) |
+| 136 | Manager, TechOps / Site Reliability Engineering | Software and Services | Shanghai | 2026年8月19日 | [查看](https://jobs.apple.com/zh-cn/details/200677278/manager-techops-site-reliability-engineering) |
+| 137 | Software Engineer (Data Solutions), IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月18日 | [查看](https://jobs.apple.com/zh-cn/details/200678655/software-engineer-data-solutions-is-t-ai-data-platforms) |
+| 138 | Software Development Engineer, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月18日 | [查看](https://jobs.apple.com/zh-cn/details/200678642/software-development-engineer-is-t-ai-data-platforms) |
+| 139 | Store Apps Engineering DevOPs Engineer | Software and Services | Shanghai | 2026年8月18日 | [查看](https://jobs.apple.com/zh-cn/details/200677530/store-apps-engineering-devops-engineer) |
+| 140 | IS&T Retail Senior Manager, China | Software and Services | Shanghai | 2026年8月18日 | [查看](https://jobs.apple.com/zh-cn/details/200677312/is-t-retail-senior-manager-china) |
+| 141 | Java Backend Engineer | Software and Services | Shanghai | 2026年8月18日 | [查看](https://jobs.apple.com/zh-cn/details/200677292/java-backend-engineer) |
+| 142 | Store Apps Engineering DevOPs Engineer | Software and Services | Shanghai | 2026年8月18日 | [查看](https://jobs.apple.com/zh-cn/details/200677537/store-apps-engineering-devops-engineer) |
+| 143 | Quality Engineer | Software and Services | Shanghai | 2026年8月18日 | [查看](https://jobs.apple.com/zh-cn/details/200677293/quality-engineer) |
+| 144 | Engineering Project Manager | Software and Services | Shanghai | 2026年8月18日 | [查看](https://jobs.apple.com/zh-cn/details/200677297/engineering-project-manager) |
+| 145 | Service Reliability Engineer, Edge Services  | Software and Services | Shanghai | 2026年8月17日 | [查看](https://jobs.apple.com/zh-cn/details/200677850/service-reliability-engineer-edge-services) |
+| 146 | Engineering Project Manager | Software and Services | Shanghai | 2026年8月17日 | [查看](https://jobs.apple.com/zh-cn/details/200677286/engineering-project-manager) |
+| 147 | AIML Data Operations - Team Lead | Machine Learning and AI | Shanghai | 2026年8月17日 | [查看](https://jobs.apple.com/zh-cn/details/200593444/aiml-data-operations-team-lead) |
+| 148 | Store Apps Engineering DevOPs Engineer | Software and Services | Shanghai | 2026年8月17日 | [查看](https://jobs.apple.com/zh-cn/details/200676247/store-apps-engineering-devops-engineer) |
+| 149 | Engineering Project Manager - SAP Operations and Service Management | Software and Services | Shanghai | 2026年8月14日 | [查看](https://jobs.apple.com/zh-cn/details/200677812/engineering-project-manager-sap-operations-and-service-management) |
+| 150 | SAP BTP Full-Stack Engineer | Software and Services | Shanghai | 2026年8月14日 | [查看](https://jobs.apple.com/zh-cn/details/200677811/sap-btp-full-stack-engineer) |
+| 151 | Full Stack Software Engineer, Infrastructure Services  | Software and Services | Shanghai | 2026年8月14日 | [查看](https://jobs.apple.com/zh-cn/details/200677848/full-stack-software-engineer-infrastructure-services) |
+| 152 | Engineering Program Manager | Software and Services | Shanghai | 2026年8月14日 | [查看](https://jobs.apple.com/zh-cn/details/200677862/engineering-program-manager) |
+| 153 | 2027 Apple Internship - Information Systems and Technology | Software and Services | Shanghai | 2026年8月11日 | [查看](https://jobs.apple.com/zh-cn/details/200676942/2027-apple-internship-information-systems-and-technology) |
+| 154 | Software Engineer — Data Platforms, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月10日 | [查看](https://jobs.apple.com/zh-cn/details/200676274/software-engineer-data-platforms-is-t-ai-data-platforms) |
+| 155 | Software Engineer, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月10日 | [查看](https://jobs.apple.com/zh-cn/details/200676522/software-engineer-is-t-ai-data-platforms) |
+| 156 | Engineering Manager, Data Services, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月08日 | [查看](https://jobs.apple.com/zh-cn/details/200675978/engineering-manager-data-services-is-t-ai-data-platforms) |
+| 157 | Software Engineer, Data Services, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月08日 | [查看](https://jobs.apple.com/zh-cn/details/200675994/software-engineer-data-services-is-t-ai-data-platforms) |
+| 158 | Software Engineer, Data Services, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月08日 | [查看](https://jobs.apple.com/zh-cn/details/200675981/software-engineer-data-services-is-t-ai-data-platforms) |
+| 159 | Software Engineer, Data Services, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年8月08日 | [查看](https://jobs.apple.com/zh-cn/details/200675988/software-engineer-data-services-is-t-ai-data-platforms) |
+| 160 | Technical Operation Engineer | Software and Services | Shanghai | 2026年8月06日 | [查看](https://jobs.apple.com/zh-cn/details/200676249/technical-operation-engineer) |
+| 161 | Business Analytics Developer, People Analytics | Software and Services | Shanghai | 2026年8月05日 | [查看](https://jobs.apple.com/zh-cn/details/200675970/business-analytics-developer-people-analytics) |
+| 162 | Software Engineering Intern - AI Tools for Hardware Engineering PM | Software and Services | Shanghai | 2026年8月05日 | [查看](https://jobs.apple.com/zh-cn/details/200675600/software-engineering-intern-ai-tools-for-hardware-engineering-pm) |
+| 163 | Engineering Project Manager - SAP Operations and Service Management | Software and Services | Shanghai | 2026年8月05日 | [查看](https://jobs.apple.com/zh-cn/details/200675601/engineering-project-manager-sap-operations-and-service-management) |
+| 164 | SAP BTP Full-Stack Engineer | Software and Services | Shanghai | 2026年8月01日 | [查看](https://jobs.apple.com/zh-cn/details/200675157/sap-btp-full-stack-engineer) |
+| 165 | Senior Site Reliability Engineer - ASE / iCloud | Software and Services | Shanghai | 2026年7月29日 | [查看](https://jobs.apple.com/zh-cn/details/200674481/senior-site-reliability-engineer-ase-icloud) |
+| 166 | Voice Engineer | Software and Services | Shanghai | 2026年7月29日 | [查看](https://jobs.apple.com/zh-cn/details/200674535/voice-engineer) |
+| 167 | SAP Java Full Stack Developer | Software and Services | Shanghai | 2026年7月29日 | [查看](https://jobs.apple.com/zh-cn/details/200674498/sap-java-full-stack-developer) |
+| 168 | Backend Engineer - G&A Solutions Engineering | Software and Services | Shanghai | 2026年7月28日 | [查看](https://jobs.apple.com/zh-cn/details/200674312/backend-engineer-g-a-solutions-engineering) |
+| 169 | Senior ML Optimization Engineer, iCloud | Software and Services | Shanghai | 2026年7月28日 | [查看](https://jobs.apple.com/zh-cn/details/200674488/senior-ml-optimization-engineer-icloud) |
+| 170 | Software Engineer Intern(Core OS)-Shanghai | Software and Services | Shanghai | 2026年7月21日 | [查看](https://jobs.apple.com/zh-cn/details/200494844/software-engineer-intern-core-os-shanghai) |
+| 171 | Engineering Project Manager | Software and Services | Shanghai | 2026年6月05日 | [查看](https://jobs.apple.com/zh-cn/details/200666752/engineering-project-manager) |
+| 172 | Network Engineer | Software and Services | Shanghai | 2026年6月04日 | [查看](https://jobs.apple.com/zh-cn/details/200666736/network-engineer) |
+| 173 | Supply Chain Solutions Analyst | Software and Services | Shanghai | 2026年6月04日 | [查看](https://jobs.apple.com/zh-cn/details/200666544/supply-chain-solutions-analyst) |
+| 174 | AIML - Data Operations Senior Team Lead (Shanghai) | Machine Learning and AI | Shanghai | 2026年2月10日 | [查看](https://jobs.apple.com/zh-cn/details/200613762/aiml-data-operations-senior-team-lead-shanghai) |
+| 175 | AIML - Machine Learning Engineer, Data & Machine Learning Innovation | Machine Learning and AI | Shanghai | 2025年7月03日 | [查看](https://jobs.apple.com/zh-cn/details/200595406/aiml-machine-learning-engineer-data-machine-learning-innovation) |
+| 176 | Computer Vision Algorithm Engineer | Machine Learning and AI | Shanghai | 2023年9月21日 | [查看](https://jobs.apple.com/zh-cn/details/200472645/computer-vision-algorithm-engineer) |
+| 177 | Embedded Software Engineer | Software and Services | Shenzhen | 2025年10月28日 | [查看](https://jobs.apple.com/zh-cn/details/200615795/embedded-software-engineer) |
 ### 硬件系统 / 嵌入式 / 射频（HRDWR 软件相关）（50）
 
 | # | 职位名称 | 团队 | 地点 | 发布日期 | 链接 |
@@ -305,47 +300,47 @@
 | 48 | iPad Hardware Systems Integration Engineer | Hardware | Shenzhen | 2021年4月07日 | [查看](https://jobs.apple.com/zh-cn/details/200237136/ipad-hardware-systems-integration-engineer) |
 | 49 | Hardware System Integration Engineer - AirPods | Hardware | Suzhou | 2026年9月15日 | [查看](https://jobs.apple.com/zh-cn/details/200683452/hardware-system-integration-engineer-airpods) |
 | 50 | System EE - EE/HW Intern (Suzhou) | Hardware | Suzhou | 2026年7月21日 | [查看](https://jobs.apple.com/zh-cn/details/200494610/system-ee-ee-hw-intern-suzhou) |
-### 数据 / 算法（运营数据类）（6）
+### 数据 / 算法（运营数据类）（5）
 
 | # | 职位名称 | 团队 | 地点 | 发布日期 | 链接 |
 |---|---|---|---|---|---|
 | 1 | AI Engineer (Supply Demand Management) | Operations and Supply Chain | Shanghai | 2026年11月16日 | [查看](https://jobs.apple.com/zh-cn/details/200691531/ai-engineer-supply-demand-management) |
 | 2 | AI Product Manager - APO BPR | Operations and Supply Chain | Shanghai | 2026年11月04日 | [查看](https://jobs.apple.com/zh-cn/details/200692418/ai-product-manager-apo-bpr) |
 | 3 | Operations Program Manager - Operations & AI Innovation | Operations and Supply Chain | Shanghai | 2026年10月27日 | [查看](https://jobs.apple.com/zh-cn/details/200690348/operations-program-manager-operations-ai-innovation) |
-| 4 | AI Product Manager - APO BPR | Operations and Supply Chain | Shanghai | 2026年8月04日 | [查看](https://jobs.apple.com/zh-cn/details/200674770/ai-product-manager-apo-bpr) |
-| 5 | Subject Matter Expert - Data Science, Intern | Operations and Supply Chain | Shenzhen | 2026年10月29日 | [查看](https://jobs.apple.com/zh-cn/details/200689651/subject-matter-expert-data-science-intern) |
-| 6 | Operations Program Manager-Data/Python | Operations and Supply Chain | Shenzhen | 2026年10月27日 | [查看](https://jobs.apple.com/zh-cn/details/200667956/operations-program-manager-data-python) |
-### 在校实习（软件 / AI 方向）（8）
+| 4 | Subject Matter Expert - Data Science, Intern | Operations and Supply Chain | Shenzhen | 2026年10月29日 | [查看](https://jobs.apple.com/zh-cn/details/200689651/subject-matter-expert-data-science-intern) |
+| 5 | Operations Program Manager-Data/Python | Operations and Supply Chain | Shenzhen | 2026年10月27日 | [查看](https://jobs.apple.com/zh-cn/details/200667956/operations-program-manager-data-python) |
+### 在校实习（软件 / AI 方向）（9）
 
 | # | 职位名称 | 团队 | 地点 | 发布日期 | 链接 |
 |---|---|---|---|---|---|
 | 1 | Wireless Software & AI/ML Engineer Intern - Beijing | Students | Beijing | 2026年10月16日 | [查看](https://jobs.apple.com/zh-cn/details/200688346/wireless-software-ai-ml-engineer-intern-beijing) |
-| 2 | Software Engineering Intern (Full-Stack & AI Integration) - Shanghai | Students | Shanghai | 2026年11月18日 | [查看](https://jobs.apple.com/zh-cn/details/200695373/software-engineering-intern-full-stack-ai-integration-shanghai) |
-| 3 | RFHW Systems Engineer Intern - Shanghai or Shenzhen | Students | Shanghai | 2026年11月10日 | [查看](https://jobs.apple.com/zh-cn/details/200694023/rfhw-systems-engineer-intern-shanghai-or-shenzhen) |
-| 4 | Apple Applied AI & Software Engineering Intern (Finance GBS) - Shanghai | Students | Shanghai | 2026年11月06日 | [查看](https://jobs.apple.com/zh-cn/details/200691508/apple-applied-ai-software-engineering-intern-finance-gbs-shanghai) |
-| 5 | Software Engineer Intern (Full-Stack & AI Agents) - Shanghai | Students | Shanghai | 2026年11月04日 | [查看](https://jobs.apple.com/zh-cn/details/200690042/software-engineer-intern-full-stack-ai-agents-shanghai) |
-| 6 | Engineering Intern (AI/ML & Automation) for Hardware - Shanghai | Students | Shanghai | 2026年10月27日 | [查看](https://jobs.apple.com/zh-cn/details/200688974/engineering-intern-ai-ml-automation-for-hardware-shanghai) |
-| 7 | Software Engineering Intern – AI Tools for Hardware Engineering | Students | Shanghai | 2026年10月16日 | [查看](https://jobs.apple.com/zh-cn/details/200688946/software-engineering-intern-ai-tools-for-hardware-engineering) |
-| 8 | AI & Project Operations Intern – Managing Director Office, Greater China | Students | Shanghai | 2026年10月09日 | [查看](https://jobs.apple.com/zh-cn/details/200682902/ai-project-operations-intern-managing-director-office-greater-china) |
+| 2 | RF Hardware Engineer Intern (Multi-Radio Coexistence) - Shanghai or Shenzhen | Students | Shanghai | 2026年12月09日 | [查看](https://jobs.apple.com/zh-cn/details/200696498/rf-hardware-engineer-intern-multi-radio-coexistence-shanghai-or-shenzhen) |
+| 3 | Software Engineering Intern (Full-Stack & AI Integration) - Shanghai | Students | Shanghai | 2026年11月18日 | [查看](https://jobs.apple.com/zh-cn/details/200695373/software-engineering-intern-full-stack-ai-integration-shanghai) |
+| 4 | RFHW Systems Engineer Intern - Shanghai or Shenzhen | Students | Shanghai | 2026年11月10日 | [查看](https://jobs.apple.com/zh-cn/details/200694023/rfhw-systems-engineer-intern-shanghai-or-shenzhen) |
+| 5 | Apple Applied AI & Software Engineering Intern (Finance GBS) - Shanghai | Students | Shanghai | 2026年11月06日 | [查看](https://jobs.apple.com/zh-cn/details/200691508/apple-applied-ai-software-engineering-intern-finance-gbs-shanghai) |
+| 6 | Software Engineer Intern (Full-Stack & AI Agents) - Shanghai | Students | Shanghai | 2026年11月04日 | [查看](https://jobs.apple.com/zh-cn/details/200690042/software-engineer-intern-full-stack-ai-agents-shanghai) |
+| 7 | Engineering Intern (AI/ML & Automation) for Hardware - Shanghai | Students | Shanghai | 2026年10月27日 | [查看](https://jobs.apple.com/zh-cn/details/200688974/engineering-intern-ai-ml-automation-for-hardware-shanghai) |
+| 8 | Software Engineering Intern – AI Tools for Hardware Engineering | Students | Shanghai | 2026年10月16日 | [查看](https://jobs.apple.com/zh-cn/details/200688946/software-engineering-intern-ai-tools-for-hardware-engineering) |
+| 9 | AI & Project Operations Intern – Managing Director Office, Greater China | Students | Shanghai | 2026年10月09日 | [查看](https://jobs.apple.com/zh-cn/details/200682902/ai-project-operations-intern-managing-director-office-greater-china) |
 
 ## 四、共同要求 vs 特殊要求
 
 ### 4.1 共同要求（绝大多数岗位都具备）
 
-综合 246 份 JD，以下属于「计算机相关岗位的通用门槛」：
+综合 241 份 JD，以下属于「计算机相关岗位的通用门槛」：
 
 - **工作经验(年)**（约 97% 的岗位提及）
-- **数据/大数据**（约 71% 的岗位提及）
-- **计算机科学**（约 70% 的岗位提及）
+- **计算机科学**（约 71% 的岗位提及）
+- **数据/大数据**（约 70% 的岗位提及）
 - **沟通协作**（约 70% 的岗位提及）
-- **电子/电气工程**（约 67% 的岗位提及）
-- **Python**（约 64% 的岗位提及）
-- **领导力/管理**（约 62% 的岗位提及）
+- **电子/电气工程**（约 68% 的岗位提及）
+- **Python**（约 63% 的岗位提及）
 - **相关学位(本科/硕士)**（约 62% 的岗位提及）
-- **云计算/分布式**（约 55% 的岗位提及）
+- **领导力/管理**（约 62% 的岗位提及）
+- **云计算/分布式**（约 54% 的岗位提及）
 - **C/C++**（约 54% 的岗位提及）
-- **Java**（约 36% 的岗位提及）
-- **SQL/数据库**（约 36% 的岗位提及）
+- **Java**（约 35% 的岗位提及）
+- **SQL/数据库**（约 35% 的岗位提及）
 - **英语能力**（约 34% 的岗位提及）
 
 归纳起来，Apple 对中国区计算机岗位的「共同画像」是：

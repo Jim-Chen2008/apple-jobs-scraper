@@ -16,14 +16,14 @@
    }
   ],
   "positionId": "114438029",
-  "postingDate": "2026年12月09日",
+  "postingDate": "2026年12月10日",
   "postingTitle": "CN-Store Leader",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-09T12:28:00.481165806Z",
+  "postDateInGMT": "2026-12-10T15:10:04.550211452Z",
   "transformedPostingTitle": "cn-store-leader",
   "reqId": "PIPE-114438029",
   "managedPipelineRole": true,
@@ -56,14 +56,14 @@
    }
   ],
   "positionId": "114438255",
-  "postingDate": "2026年12月09日",
+  "postingDate": "2026年12月10日",
   "postingTitle": "CN-Senior Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-09T12:28:00.481174995Z",
+  "postDateInGMT": "2026-12-10T15:10:04.550220806Z",
   "transformedPostingTitle": "cn-senior-manager",
   "reqId": "PIPE-114438255",
   "managedPipelineRole": true,
@@ -96,14 +96,14 @@
    }
   ],
   "positionId": "114438027",
-  "postingDate": "2026年12月09日",
+  "postingDate": "2026年12月10日",
   "postingTitle": "CN-Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-09T12:28:00.481176743Z",
+  "postDateInGMT": "2026-12-10T15:10:04.550222381Z",
   "transformedPostingTitle": "cn-manager",
   "reqId": "PIPE-114438027",
   "managedPipelineRole": true,
@@ -136,14 +136,14 @@
    }
   ],
   "positionId": "114438030",
-  "postingDate": "2026年12月09日",
+  "postingDate": "2026年12月10日",
   "postingTitle": "CN-Specialist",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-09T12:28:00.481177761Z",
+  "postDateInGMT": "2026-12-10T15:10:04.550225138Z",
   "transformedPostingTitle": "cn-specialist",
   "reqId": "PIPE-114438030",
   "managedPipelineRole": true,
@@ -956,46 +956,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200694682",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200693626-0351",
-  "jobSummary": "Imagine what you could do here. At Apple, new ideas have a way of becoming phenomenal products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Do you love thinking analytically? Are you passionate about applying financial acumen to navigate complex commercial challenges? \n\nAt Apple, customer obsession and uncompromising craftsmanship are not reserved solely for consumer hardware, they define our enterprise applications. The Carrier Channel Sales team at the Apple Beijing Office commands national commercial strategy and field execution across major telecommunication operators. Even the most sophisticated machine learning model or comprehensive data pipeline fails to generate impact if frontline commercial directors and account managers cannot interpret or interact with it seamlessly.\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-BJS",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Beijing",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200693626",
-  "postingDate": "2026年11月11日",
-  "postingTitle": "AI Business Automation Specialist – Carrier Sales Channel",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-11-11T05:55:53.831Z",
-  "transformedPostingTitle": "ai-business-automation-specialist-carrier-sales-channel",
-  "reqId": "200693626-0351",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Sales and Business Development",
-   "teamID": "teamsAndSubTeams-SLDEV",
-   "teamCode": "SLDEV"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200693626",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -3240,6 +3200,286 @@
   "postExternal": true
  },
  {
+  "id": "200698432-3715",
+  "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nHere on the Apple Store Online team, we are responsible for Apple’s largest store. Our main goal is to deliver a magical, personal digital experience where customers can shop, buy and learn everything Apple, wherever they are. Each customer should feel like they are our only customer and our job is to set the bar for the experience they receive. To run such an extraordinary store, it takes extraordinary people, and we are looking for someone to help us do extraordinary things.\n\nApple is looking for an experienced Product Manager to join the Apple Store Online Product Team to lead some of Apple Retail’s most significant growth initiatives. This team is responsible for building seamless, personalized, and innovative digital commerce experiences and capabilities for all our online customers. \n\nThis is a technical role that links between business, design, and engineering to bring to life incredible products for our customers.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200698432",
+  "postingDate": "2026年12月10日",
+  "postingTitle": "Product Manager, Apple Store Online",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-10T09:40:24.993Z",
+  "transformedPostingTitle": "product-manager-apple-store-online",
+  "reqId": "200698432-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Sales and Business Development",
+   "teamID": "teamsAndSubTeams-SLDEV",
+   "teamCode": "SLDEV"
+  },
+  "type": "PIPE",
+  "homeOffice": false,
+  "jobPositionId": "PIPE-200698432",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200697681-3715",
+  "jobSummary": "The Senior Brand Manager, China Lead will be responsible for shaping and executing Beats by Dre's brand marketing strategy in China, strengthening our position as a leading audio brand and cultural icon.\n\nWorking closely with the Head of Marketing and global teams, this role will translate global brand priorities into locally relevant, innovative and impactful marketing initiatives that build brand desirability, deepen consumer engagement and drive business growth.\n\nThe ideal candidate will have a strong understanding of youth culture in China, with a particular passion for music, sport, fashion and entertainment. They will bring a combination of strategic thinking, creative ambition and commercial awareness, alongside the ability to build strong relationships with internal stakeholders, external partners and cultural influencers.\n\nThis is an opportunity to shape how Beats shows up in one of our most important international markets, delivering culturally relevant, best-in-class marketing that connects with consumers and drives measurable impact.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200697681",
+  "postingDate": "2026年12月10日",
+  "postingTitle": "Beats Senior Brand Manager (China Lead), Marketing ",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-10T08:03:02.400Z",
+  "transformedPostingTitle": "beats-senior-brand-manager-china-lead-marketing",
+  "reqId": "200697681-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Marketing",
+   "teamID": "teamsAndSubTeams-MKTG",
+   "teamCode": "MKTG"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200697681",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200691537-3715",
+  "jobSummary": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do more than join something—you’ll add something.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200691537",
+  "postingDate": "2026年12月10日",
+  "postingTitle": "APO Logistics Manager",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-10T05:15:51.733Z",
+  "transformedPostingTitle": "apo-logistics-manager",
+  "reqId": "200691537-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Operations and Supply Chain",
+   "teamID": "teamsAndSubTeams-OPMFG",
+   "teamCode": "OPMFG"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200691537",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200660944-3715",
+  "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work. Join Apple, and help us leave the world better than we found it!\n\nThe WW Apple Retail Engagement, Marketing & Merchandising (REMM) team defines, makes and delivers programs, campaigns, initiatives and experiences that help Apple Retail’s customers and teams discover, be inspired by, learn about and go further with Apple’s products and services, and does so in a manner that is true to our values.\n\nThe Program Manager for Studio Operations serves as the operational backbone for the REMM APAC Content Studio in Shanghai. Partnering directly with the Studio Lead, they build and run the operational engine that protects creative focus, governs our partner ecosystem, and co-owns the studio's financial health. By championing AI-enabled workflows, single-door traffic management, and proactive capacity balancing, this role creates the conditions for the team to turn strategy into predictable, high-craft delivery at scale.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200660944",
+  "postingDate": "2026年12月10日",
+  "postingTitle": "Program Manager — Content Studio Operations",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-10T01:53:21.893Z",
+  "transformedPostingTitle": "program-manager-content-studio-operations",
+  "reqId": "200660944-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Corporate Functions",
+   "teamID": "teamsAndSubTeams-CORSV",
+   "teamCode": "CORSV"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200660944",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200696498-3715",
+  "jobSummary": "At Apple, we work every single day to craft products that enrich people’s lives. Do you love working on challenges that no one has solved yet? As a member of our dynamic group, you will have the unique and rewarding opportunity to shape upcoming products that will delight and inspire millions of Apple’s customers every day! \n\nOur RF Systems Engineering team is looking for a passionate, self-motivated intern to support overall system performance of multi-radio coexistence for various wireless technologies (e.g., Cellular, Wi-Fi, Bluetooth, GPS, NFC, Thread, and UWB).\n",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200696498",
+  "postingDate": "2026年12月09日",
+  "postingTitle": "RF Hardware Engineer Intern (Multi-Radio Coexistence) - Shanghai or Shenzhen",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-09T16:11:37.646Z",
+  "transformedPostingTitle": "rf-hardware-engineer-intern-multi-radio-coexistence-shanghai-or-shenzhen",
+  "reqId": "200696498-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Students",
+   "teamID": "teamsAndSubTeams-STDNT",
+   "teamCode": "STDNT"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200696498",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200697041-3715",
+  "jobSummary": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do more than join something — you’ll add something.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200697041",
+  "postingDate": "2026年12月09日",
+  "postingTitle": "Materials Program Manager",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-09T15:26:28.832Z",
+  "transformedPostingTitle": "materials-program-manager",
+  "reqId": "200697041-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Operations and Supply Chain",
+   "teamID": "teamsAndSubTeams-OPMFG",
+   "teamCode": "OPMFG"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200697041",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200698403-3715",
+  "jobSummary": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do more than join something — you’ll add something.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200698403",
+  "postingDate": "2026年12月09日",
+  "postingTitle": "Materials Program Manager",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-09T15:26:26.060Z",
+  "transformedPostingTitle": "materials-program-manager",
+  "reqId": "200698403-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Operations and Supply Chain",
+   "teamID": "teamsAndSubTeams-OPMFG",
+   "teamCode": "OPMFG"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200698403",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
   "id": "200698668-3715",
   "jobSummary": "AI & Data Platforms (AiDP) is IS&T's engine for AI-powered innovation. The team brings together data, application development, and machine learning — including generative AI — along with data services and customer success functions, to help IS&T build solutions more efficiently and streamline the adoption and embedding of generative AI across Apple.  \n\nWe are hiring an SRE to own reliability, performance, data freshness, and operational readiness for our production ETL platform. The platform supports data ingestion, transformation, and loading workflows across Kubernetes-based environments — including Airflow-based loader jobs and Spark-on-EKS jobs that load data into a Datalake/Lakehouse.",
   "locations": [
@@ -4920,46 +5160,6 @@
   "postExternal": true
  },
  {
-  "id": "200695646-3715",
-  "jobSummary": "Apple is a place where extraordinary people gather to do their best work. Just be ready to dream big. The people here at Apple don’t just build products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it. \n\nApple’s innovative Reliability Engineering team is looking for talents join us working with MacBook development groups.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200695646",
-  "postingDate": "2026年11月18日",
-  "postingTitle": "Reliability Engineer",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-11-18T20:44:08.702Z",
-  "transformedPostingTitle": "reliability-engineer",
-  "reqId": "200695646-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Hardware",
-   "teamID": "teamsAndSubTeams-HRDWR",
-   "teamCode": "HRDWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200695646",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200695647-3715",
   "jobSummary": "The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. Apple's Hardware Test Engineering (HWTE) group is looking for a passionate, highly collaborative PLC Automation Engineer. In this role, you will be at the heart of our automated test and calibration systems, architecting the control logic that ensures the flawless mass production of Apple's most innovative products. You will not only design complex machine logic but also own core automation frameworks, establish safety standards, and drive the integration of our equipment into Apple’s next-generation smart factory ecosystems.",
   "locations": [
@@ -6476,46 +6676,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200693338",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200688432-3715",
-  "jobSummary": "The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it. \n\nWe are seeking an experienced Platform Specialist to join our Apple Ads (Leisure), Greater China team to help developers with promotions and discovery across Apple Services in overseas markets. We hope you have strong communications and interpersonal skills, customer-focused demeanor and team spirit. We also hope you are proactive and resourceful. The ability to work independently to meet revenue and business objectives as well as a proven track record of meeting or exceeding revenue targets in performance advertising in the mobile and export app developer space are highly appreciated.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200688432",
-  "postingDate": "2026年11月04日",
-  "postingTitle": "Platform Specialist, Leisure - Export, Apple Ads Partner Development, Greater China",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-11-04T10:24:15.631Z",
-  "transformedPostingTitle": "platform-specialist-leisure-export-apple-ads-partner-development-greater-china",
-  "reqId": "200688432-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Sales and Business Development",
-   "teamID": "teamsAndSubTeams-SLDEV",
-   "teamCode": "SLDEV"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200688432",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -11177,14 +11337,14 @@
   ],
   "positionId": "200685359",
   "postingDate": "2026年9月23日",
-  "postingTitle": "Senior SAP HANA Database Performance Engineer ",
+  "postingTitle": "SAP Quality - Senior SAP HANA Database Performance Engineer ",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
   "postDateInGMT": "2026-09-23T15:29:34.092Z",
-  "transformedPostingTitle": "senior-sap-hana-database-performance-engineer",
+  "transformedPostingTitle": "sap-quality-senior-sap-hana-database-performance-engineer",
   "reqId": "200685359-3715",
   "managedPipelineRole": false,
   "standardWeeklyHours": 40,
@@ -13080,86 +13240,6 @@
   "postExternal": true
  },
  {
-  "id": "200680337-3715",
-  "jobSummary": "Working at Apple offers the chance to do your best work and be part of something truly remarkable. Imagine the possibilities of what you could do here. At Apple, innovative ideas swiftly transform into phenomenal platforms services and customer experiences.  Bring passion and dedication to your role and the sky’s the limit.\n\nThe Emerging Technology Services team productizes upcoming software and champions it within the Apple community.  We’re a dynamic team blending SRE DevOps and Operational Intelligence. Our creations become technology pillars supporting Apple across various domains. From eCommerce to reporting systems, we ensure seamless communication between disparate systems at unprecedented scale and speed.  Our support extends to Load Balancers, perimeter security , integrations and API gateways, facilitating platform adoption.\n\nThe SRE Engineer position is part of a horizontal Platform Engineering Ops group dedicated to a diverse range of technologies and applications, including highly scalable distributed applications.  This role demands strategic engineering and data science skills alongside hands on technical work.  The candidate will delve into the security domain, participate in building machine learning pipelines, develop anomaly detection models, explore crypto strategies for privacy and apply data science skills to vast datasets.\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200680337",
-  "postingDate": "2026年9月01日",
-  "postingTitle": "Site Reliability Engineer, Enterprise Technology Services",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-01T21:39:34.923Z",
-  "transformedPostingTitle": "site-reliability-engineer-enterprise-technology-services",
-  "reqId": "200680337-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200680337",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200680338-3715",
-  "jobSummary": "Working at Apple offers the chance to do your best work and be part of something truly remarkable. Imagine the possibilities of what you could do here. At Apple, innovative ideas swiftly transform into phenomenal platforms services and customer experiences.  Bring passion and dedication to your role and the sky’s the limit.\n\nThe Emerging Technology Services team productizes upcoming software and champions it within the Apple community.  We’re a dynamic team blending SRE DevOps and Operational Intelligence. Our creations become technology pillars supporting Apple across various domains. From eCommerce to reporting systems, we ensure seamless communication between disparate systems at unprecedented scale and speed.  Our support extends to Load Balancers, perimeter security , integrations and API gateways, facilitating platform adoption.\n\nThe SRE Engineer position is part of a horizontal Platform Engineering Ops group dedicated to a diverse range of technologies and applications, including highly scalable distributed applications.  This role demands strategic engineering and data science skills alongside hands on technical work.  The candidate will delve into the security domain, participate in building machine learning pipelines, develop anomaly detection models, explore crypto strategies for privacy and apply data science skills to vast datasets.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200680338",
-  "postingDate": "2026年9月01日",
-  "postingTitle": "Site Reliability Engineer, Enterprise Technology Services",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-01T21:39:29.011Z",
-  "transformedPostingTitle": "site-reliability-engineer-enterprise-technology-services",
-  "reqId": "200680338-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200680338",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200608974-3715",
   "jobSummary": "Marketing Communications (Marcom) is the creatively-led global team that oversees Apple’s consumer facing marketing. We ensure the flawless development and execution of world-class communications across all medias and platforms. Every day, hundreds of millions of Apple customers around the world interact with our products. We drive the strategy and creative work that provide both new and existing customers with simple, engaging and inspiring marketing experiences.\n\nThe Greater China team develops and manages world-class marketing communication efforts that support Apple’s rapid growth in this region. This includes all consumer-facing communications across Localization, Advertising, Social, Retail, Partner, Interactive & Digital platforms, as well as support for Video & Motion Graphics.\n\nAs the Creative Director - Experience Design, you will lead the strategy and design for all of our interactive and omnichannel experiences in China. You will support a cross-disciplinary team of experts across Experience Design, Interactive Visual Design, and Writing. Your day-to-day will involve close collaboration with Interactive Creative Directors and Design teams to define the end-to-end customer journey, seamlessly connecting digital platforms to in-store experiences for Apple and our partners.\n",
   "locations": [
@@ -13196,46 +13276,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200608974",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200679849-3715",
-  "jobSummary": "Working at Apple offers the chance to do your best work and be part of something truly remarkable. Imagine the possibilities of what you could do here. At Apple, innovative ideas swiftly transform into phenomenal platforms services and customer experiences.  Bring passion and dedication to your role and the sky’s the limit.\n\nThe Emerging Technology Services team productizes upcoming software and champions it within the Apple community.  We’re a dynamic team blending SRE DevOps and Operational Intelligence. Our creations become technology pillars supporting Apple across various domains. From eCommerce to reporting systems, we ensure seamless communication between disparate systems at unprecedented scale and speed.  Our support extends to Load Balancers, perimeter security , integrations and API gateways, facilitating platform adoption.\n\nThe SRE Engineer position is part of a horizontal Platform Engineering Ops group dedicated to a diverse range of technologies and applications, including highly scalable distributed applications.  This role demands strategic engineering and data science skills alongside hands on technical work.  The candidate will delve into the security domain, participate in building machine learning pipelines, develop anomaly detection models, explore crypto strategies for privacy and apply data science skills to vast datasets.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200679849",
-  "postingDate": "2026年8月31日",
-  "postingTitle": "Site Reliability Engineer, Enterprise Technology Services",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-31T17:04:44.086Z",
-  "transformedPostingTitle": "site-reliability-engineer-enterprise-technology-services",
-  "reqId": "200679849-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200679849",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -13680,46 +13720,6 @@
   "postExternal": true
  },
  {
-  "id": "200679152-3715",
-  "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nThe WW Apple Retail Engagement, Marketing & Merchandising (REMM) team defines, makes and delivers programs, campaigns, initiatives and experiences that help Apple Retail’s customers and teams discover, be inspired by, learn about and go further with Apple’s products and services, and does so in a manner that is true to our values.\n\nJoin Apple Retail's Customer Insights team as a Program Manager and be a driving force behind our customer feedback survey program operations. In this pivotal role, you will be responsible for our NetPromoter Program survey infrastructure, leading innovative projects and developing system solutions, collaborating closely with technical and business partners, to keep our surveys in sync with the business as it evolves and ensure smooth daily operations. Your work supporting data and reporting systems will amplify the voice of the customer to thousands of team members and leaders, so that they can deeply understand customer journeys, measure the impact of critical business changes, and identify opportunities for improvement.\n\nWe're looking for a candidate who blends exceptional project management skills with strong technical acumen in systems architecture, a talent for creative problem-solving, and passion for Apple's customers and teams. They thrive on leading complex cross-functional initiatives, adeptly influencing stakeholders at all levels, and aligning diverse technical and business teams to achieve impactful results.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200679152",
-  "postingDate": "2026年8月25日",
-  "postingTitle": "Program Manager, Retail Customer Experience Survey System",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-25T04:31:20.260Z",
-  "transformedPostingTitle": "program-manager-retail-customer-experience-survey-system",
-  "reqId": "200679152-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Corporate Functions",
-   "teamID": "teamsAndSubTeams-CORSV",
-   "teamCode": "CORSV"
-  },
-  "type": "PIPE",
-  "homeOffice": false,
-  "jobPositionId": "PIPE-200679152",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200679797-3715",
   "jobSummary": "The people here at Apple don’t just build products — we craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that supports the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it.\n\nAre you interested in building high-performance, highly scalable and available database systems that support Apple’s current and future growth?  Are you seeking an environment where you can drive innovation? If so, please read ahead!\n",
   "locations": [
@@ -13960,86 +13960,6 @@
   "postExternal": true
  },
  {
-  "id": "200679116-3715",
-  "jobSummary": "Imagine what we could do together. At Apple, new ideas have a way of becoming excellent products, services, and customer experiences very quickly. Bring passion and dedication to your job and there’s no telling what you could accomplish! The people here at Apple don’t just build products - they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts.\nAt ETS Team, we take pride in developing groundbreaking, world-changing platforms and services. Our ETS applications play a crucial role in supporting the Apple ecosystem by offering identity management, factory and device support, infrastructure support, platform support, and collaboration tools. Whether you're logging into Apple, making a purchase, or enabling Apple devices, our applications are there every step of the way, ensuring a flawless and secure experience.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200679116",
-  "postingDate": "2026年8月24日",
-  "postingTitle": "Site Reliability Engineer, Enterprise Technology Services",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-24T19:10:33.482Z",
-  "transformedPostingTitle": "site-reliability-engineer-enterprise-technology-services",
-  "reqId": "200679116-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200679116",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200679584-3715",
-  "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nHere on the Apple Store Online team, we are responsible for Apple’s largest store. Our main goal is to deliver a magical, personal digital experience where customers can shop, buy and learn everything Apple, wherever they are. Each customer should feel like they are our only customer and our job is to set the bar for the experience they receive. To run such an extraordinary store, it takes extraordinary people, and we are looking for someone to help us do extraordinary things.\n\nThe ASO Greater China Commercial Management team is responsible to drive business growth of Apple products, programs and segments across all Retail routes-to-market. Our team develops deep commercial understanding, strategic plans, and go-to-market strategy for GC markets.\n\nThe Program Manager leads the commercial programs, including compliance project in the Geo. You will play a pivotal role in managing through programs strategy, building roadmap, enabling new capabilities and driving commercial performance.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200679584",
-  "postingDate": "2026年8月24日",
-  "postingTitle": "Commercial Project Manager",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-24T07:30:26.395Z",
-  "transformedPostingTitle": "commercial-project-manager",
-  "reqId": "200679584-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Corporate Functions",
-   "teamID": "teamsAndSubTeams-CORSV",
-   "teamCode": "CORSV"
-  },
-  "type": "PIPE",
-  "homeOffice": false,
-  "jobPositionId": "PIPE-200679584",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200679391-3715",
   "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nHere on the Apple Store Online team, we are responsible for Apple’s largest store. Our main goal is to deliver a magical, personal digital experience where customers can shop, buy and learn everything Apple, wherever they are. Each customer should feel like they are our only customer and our job is to set the bar for the experience they receive. To run such an extraordinary store, it takes extraordinary people, and we are looking for someone to help us do extraordinary things.\n\nThe Rapid Application Development (RAD) team within the Apple Store Online (ASO) is passionate about building world-class applications to help automate, streamline, and add value to the work of all the teams supporting our ASO experience and customers.  Here, you will employ your creativity to create ingenious solutions from conception to development to testing to go-live.  This is more than a job; it’s a chance to leave your mark on the customer experience whether it be on the online store or in contacts to Retail Customer Care!",
   "locations": [
@@ -14116,46 +14036,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200678940",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200678626-3715",
-  "jobSummary": "Joint Mobile Engineering Team (JMET) is a security engineering team that provides critical services for Apple across every product line. From manufacturing to customer-facing operations, the team's services span the entire lifecycle of most Apple hardware. The team designs, implements, and supports services that improve customer safety and privacy through security services tightly coupled with hardware — including server-side solutions that activate Apple devices worldwide and support Apple's efforts in eSIM. The team works closely with cross-functional teams across Apple, as well as carriers and other third parties. Many of the team's services are referenced in the iOS Security Guide or discussed publicly online.\n\nAs a Site Reliability Engineer, you will participate in initiatives that are important to the success of upcoming product launches and security initiatives. You will also work with large cross-functional teams to align expectations and validate the work you're doing.\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200678626",
-  "postingDate": "2026年8月20日",
-  "postingTitle": "Site Reliability Engineer",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-20T17:44:27.831Z",
-  "transformedPostingTitle": "site-reliability-engineer",
-  "reqId": "200678626-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200678626",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -15836,46 +15716,6 @@
   "type": "PIPE",
   "homeOffice": false,
   "jobPositionId": "PIPE-200675601",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200674770-3715",
-  "jobSummary": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do more than join something — you’ll add something.\n\n\n\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200674770",
-  "postingDate": "2026年8月04日",
-  "postingTitle": "AI Product Manager - APO BPR",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-04T08:55:27.087Z",
-  "transformedPostingTitle": "ai-product-manager-apo-bpr",
-  "reqId": "200674770-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Operations and Supply Chain",
-   "teamID": "teamsAndSubTeams-OPMFG",
-   "teamCode": "OPMFG"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200674770",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -21437,46 +21277,6 @@
   "homeOffice": false,
   "jobPositionId": "PIPE-200697413",
   "isMultiLocation": true,
-  "postExternal": true
- },
- {
-  "id": "200678921-7128",
-  "jobSummary": "Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nAs a Senior Manager, you’re responsible for creating a positive environment of customer interactions that effectively drive achievement of performance goals and business priorities. You help drive your store’s vision and purpose, develop other managers, and support the Store Leader with business strategies and critical decision making. While a Senior Manager leads specific parts of the experience, you also help identify, analyze, and solve complex problems in partnership with Store Leader.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-R802",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Xi’an-CN",
-    "countryID": "iso-country-CHN",
-    "level": 6
-   }
-  ],
-  "positionId": "200678921",
-  "postingDate": "2026年11月25日",
-  "postingTitle": "CN-Senior Manager",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-11-25T01:04:48.556Z",
-  "transformedPostingTitle": "cn-senior-manager",
-  "reqId": "200678921-7128",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Apple Retail",
-   "teamID": "teamsAndSubTeams-APPST",
-   "teamCode": "APPST"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200678921",
-  "isMultiLocation": false,
   "postExternal": true
  },
  {

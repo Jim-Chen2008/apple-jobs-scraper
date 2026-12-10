@@ -585,6 +585,21 @@
   "description": "You will take ownership of sophisticated characterization and debugging frameworks for Mac platforms. Operating on a global scale, your expertise will bridge the gap between initial hardware architecture and final mass production, directly optimizing the quality of Mac systems. Expect to work closely with diverse, cross-functional engineering teams, with potential travel required to support worldwide operations."
  },
  {
+  "title": "RF Hardware Engineer Intern (Multi-Radio Coexistence) - Shanghai or Shenzhen",
+  "team": "Students",
+  "teamCode": "STDNT",
+  "category": "intern",
+  "positionId": "200696498",
+  "postingDate": "2026年12月09日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200696498/rf-hardware-engineer-intern-multi-radio-coexistence-shanghai-or-shenzhen",
+  "minimumQualifications": "Good understanding of RF fundamentals, including transceiver, front-end, harmonics/IMD, impedance, antenna isolation.\nKnowledge of spectrum analyzer, network analyzer and signal generator.\nStrong written and verbal English communication skills for effective collaboration.\nAvailable for 4-6 months full-time internship. \nPursuing a Master’s degree in Electrical Engineering or Wireless Communications, demonstrated through university coursework or projects.\nHands-on experience with AI tools to automate workflows.\n",
+  "preferredQualifications": "Familiarity with standard RF lab equipment (e.g., spectrum analyzers, network analyzers, signal generators, power meter) for lab testing and characterization.\nHands-on exposure to or coursework in Cellular, Wi-Fi, Bluetooth, GPS, NFC, Thread, and UWB.\n",
+  "description": "The RF Hardware Engineer Intern will support multi-radio coexistence performance characterization on platform and system level across Apple’s product lineup(iPhone, iPad, Mac, Apple Watch, etc.). As part of a world-class RF Systems engineering team, you'll work alongside experienced engineers, participate in technical execution both at Apple premises and manufacturing sites, enhance engineering workflow via artificial intelligence(AI) and automation that makes a measurable difference to the team's daily productivity.\n"
+ },
+ {
   "title": "Software Engineer, IS&T Ai & Data Platforms",
   "team": "Software and Services",
   "teamCode": "SFTWR",
@@ -2055,7 +2070,7 @@
   "description": "As an SAP Engineering Project Manager, you will lead the design, implementation, and integration of robust enterprise solutions that support Apple’s global supply chain and operations. You will collaborate with cross-functional stakeholders and external partners to translate complex business requirements into scalable, secure technical specifications on the SAP platform. Your efforts will ensure high-performing, end-to-end process integrations across a highly integrated global landscape."
  },
  {
-  "title": "Senior SAP HANA Database Performance Engineer ",
+  "title": "SAP Quality - Senior SAP HANA Database Performance Engineer ",
   "team": "Software and Services",
   "teamCode": "SFTWR",
   "category": "core",
@@ -2064,7 +2079,7 @@
   "locations": [
    "Shanghai"
   ],
-  "link": "https://jobs.apple.com/zh-cn/details/200685359/senior-sap-hana-database-performance-engineer",
+  "link": "https://jobs.apple.com/zh-cn/details/200685359/sap-quality-senior-sap-hana-database-performance-engineer",
   "minimumQualifications": "8+ years in database or performance engineering, with demonstrated ownership of SAP HANA performance in production. \nDeep hands-on SAP HANA expertise: column store internals, delta merge, partitioning, compression, memory management, and the execution model. \nProven SQL tuning skill with evidence. You can walk through a plan you changed, the measurement that justified it, and the before and after result in CPU, elapsed time, and records processed. \nPractical command of the diagnostic toolset: PlanViz, expensive statements trace, SQL plan cache, HANA system monitoring views, thread and memory views, ST05, SAT and STAD. \nExperience separating database causes from application, network, and infrastructure causes, and defending that separation with data. \nLinux and infrastructure diagnosis at the database layer: CPU, memory, NUMA, I/O and storage latency, network throughput. \nExperience with HANA high availability and disaster recovery, including System Replication and failover testing. \nExperience owning 24x7 production database incidents, including on-call and written root cause analysis. \nScripting ability in Python, shell, or an equivalent language for automating measurement and analysis. \nProfessional working proficiency in English and Mandarin. \nBachelor's degree in Computer Science, Engineering, Mathematics, or a related field, or equivalent practical experience. ",
   "preferredQualifications": "S/4HANA performance experience: CDS view and AMDP tuning, code pushdown patterns, and custom code remediation. \nExperience running HANA on Alibaba Cloud, including instance sizing, storage and network characteristics, and cross-zone HA patterns. \nExperience with HANA Cloud in addition to HANA 2.0 on-premise. \nOracle performance tuning experience, or experience with an ECC to S/4HANA migration and comparative baselining. \nData volume management, archiving, and near-line storage experience at large scale. \nExperience applying AI and ML tooling to database performance analysis and regression detection. \nSAP HANA certification, and working knowledge of Agile or Scrum delivery. \n",
   "description": "Own HANA database performance for the systems in scope: SQL tuning, execution plan analysis, and remediation of expensive statements in production. \nDiagnose database internals — column store behavior, delta merge, partitioning, compression, join engine versus calculation engine execution, plan cache behavior, and statement routing. \nOwn scale-out behavior where applicable: table placement and distribution, table redistribution, client-side and statement routing, and the cost of cross-node joins and internode network traffic. \nAnalyze resource behavior under load: memory allocation and growth, CPU and thread contention, NUMA effects, savepoint and persistence behavior, storage latency and throughput. \nOwn workload and capacity management: workload classes and admission control, concurrency limits, growth and sizing forecasts, and the evidence behind them. \nLead the database-side diagnosis of production performance incidents. Drive root cause analysis from symptom through system views and plan analysis to a measured fix, and write it up. \nDesign and validate HA/DR behavior, including HANA System Replication, failover and takeover testing, and the performance characteristics of the replication path. \nReview database-facing changes before they ship: CDS views, AMDP procedures, ABAP SQL, indexing and partitioning changes, and data volume and archiving strategy. Own the database performance perspective in architecture and design reviews. \nOwn database housekeeping that drives performance: delta merge and mergedog tuning, savepoint cadence, version garbage collection, statistics refresh, and column-store load and unload behavior. \nBuild repeatable measurement: baselines, regression detection on expensive statements, and automated collection of plan and resource evidence so problems are caught before customers see them. \nPartner with the BTP performance engineer, ABAP developers, Basis, and functional teams to separate database causes from application causes and to land fixes in the right layer. "
@@ -2314,51 +2329,6 @@
   "team": "Software and Services",
   "teamCode": "SFTWR",
   "category": "core",
-  "positionId": "200680337",
-  "postingDate": "2026年9月01日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200680337/site-reliability-engineer-enterprise-technology-services",
-  "minimumQualifications": "7+ years of software engineering experience\nHands on experience with at least one object oriented language, ideally Java or JEE\nFamiliarity with automation tools like Ansible and Terraform\nStrong programming and scripting skills in Python, Bash and Lua\nProficiency in relational and non-relational database fundamentals, including hands-on PL/SQL experience\n",
-  "preferredQualifications": "Strong analytical skills are essential for troubleshooting Java and JVM technologies runtime configurations.\nFamiliarity with modern web services architectures and cloud platforms like AWS, GCP, Azure and distributed storage systems such as ScaleIO and Amazon S3 is crucial.\nExperience with monitoring and logging tools including Prometheus, Splunk, Grafana and CloudWatch is valuable.\nUnderstanding of CI/CD, release engineering and DevOps principles is important.\nA good grasp of various machine learning algorithms and patterns is beneficial.\nKnowledge of cryptographic algorithms is also important.\nIn-depth experience in writing, understanding and reverse engineering regular expressions to detect patterns is highly desirable.\nA strong understanding of TLS, mTLS and industry-standard secure communications protocols is essential.\nResearching and understanding vulnerabilities and threats from open forums and translating them into system design and implementation to detect and prevent them is a key skill.",
-  "description": "We’re seeking a Senior SRE Engineer to design build and scale a modern DevOps and SRE ecosystem from the ground up.  This role demands deep hands on experience, strong architectural thinking and the ability to establish GitOps driven cloud native CI/CD platforms using cutting-edge technologies.  The ideal candidate will serve as a foundational engineer and technical leader defining standards and reliability practices throughout the organization.\n\nYou should have a passion for programming and a solid conceptual understanding of the operating environment including JVM operating systems file systems and network protocols.  Technical expertise strong communication skills and teamwork are essential as this role involves collaborating with both technical and non-technical groups within Apple and externally with our supply chain partners."
- },
- {
-  "title": "Site Reliability Engineer, Enterprise Technology Services",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200680338",
-  "postingDate": "2026年9月01日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200680338/site-reliability-engineer-enterprise-technology-services",
-  "minimumQualifications": "7+ years of software engineering experience\nHands on experience with at least one object oriented language, ideally Java or JEE\nFamiliarity with automation tools like Ansible and Terraform\nStrong programming and scripting skills in Python, Bash and Lua\nProficiency in relational and non-relational database fundamentals, including hands-on PL/SQL experience",
-  "preferredQualifications": "Strong analytical skills are essential for troubleshooting Java and JVM technologies runtime configurations.\nFamiliarity with modern web services architectures and cloud platforms like AWS, GCP, Azure and distributed storage systems such as ScaleIO and Amazon S3 is crucial.\nExperience with monitoring and logging tools including Prometheus, Splunk, Grafana and CloudWatch is valuable.\nUnderstanding of CI/CD, release engineering and DevOps principles is important.\nA good grasp of various machine learning algorithms and patterns is beneficial.\nKnowledge of cryptographic algorithms is also important.\nIn-depth experience in writing, understanding and reverse engineering regular expressions to detect patterns is highly desirable.\nA strong understanding of TLS, mTLS and industry-standard secure communications protocols is essential.\n- Researching and understanding vulnerabilities and threats from open forums and translating them into system design and implementation to detect and prevent them is a key skill.",
-  "description": "We’re seeking a Senior SRE Engineer to design build and scale a modern DevOps and SRE ecosystem from the ground up.  This role demands deep hands on experience, strong architectural thinking and the ability to establish GitOps driven cloud native CI/CD platforms using cutting-edge technologies.  The ideal candidate will serve as a foundational engineer and technical leader defining standards and reliability practices throughout the organization.\n\nYou should have a passion for programming and a solid conceptual understanding of the operating environment including JVM operating systems file systems and network protocols.  Technical expertise strong communication skills and teamwork are essential as this role involves collaborating with both technical and non-technical groups within Apple and externally with our supply chain partners.\n"
- },
- {
-  "title": "Site Reliability Engineer, Enterprise Technology Services",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200679849",
-  "postingDate": "2026年8月31日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200679849/site-reliability-engineer-enterprise-technology-services",
-  "minimumQualifications": "7+ years of software engineering experience\nHands on experience with at least one object oriented language, ideally Java or JEE\nFamiliarity with automation tools like Ansible and Terraform\nStrong programming and scripting skills in Python, Bash and Lua\nProficiency in relational and non-relational database fundamentals, including hands-on PL/SQL experience",
-  "preferredQualifications": "Strong analytical skills are essential for troubleshooting Java and JVM technologies runtime configurations.\nFamiliarity with modern web services architectures and cloud platforms like AWS, GCP, Azure and distributed storage systems such as ScaleIO and Amazon S3 is crucial.\nExperience with monitoring and logging tools including Prometheus, Splunk, Grafana and CloudWatch is valuable.\nUnderstanding of CI/CD, release engineering and DevOps principles is important.\nA good grasp of various machine learning algorithms and patterns is beneficial.\nKnowledge of cryptographic algorithms is also important.\nIn-depth experience in writing, understanding and reverse engineering regular expressions to detect patterns is highly desirable.\nA strong understanding of TLS, mTLS and industry-standard secure communications protocols is essential.\nResearching and understanding vulnerabilities and threats from open forums and translating them into system design and implementation to detect and prevent them is a key skill.",
-  "description": "We’re seeking a Senior SRE Engineer to design build and scale a modern DevOps and SRE ecosystem from the ground up.  This role demands deep hands on experience, strong architectural thinking and the ability to establish GitOps driven cloud native CI/CD platforms using cutting-edge technologies.  The ideal candidate will serve as a foundational engineer and technical leader defining standards and reliability practices throughout the organization.\n\nYou should have a passion for programming and a solid conceptual understanding of the operating environment including JVM operating systems file systems and network protocols.  Technical expertise strong communication skills and teamwork are essential as this role involves collaborating with both technical and non-technical groups within Apple and externally with our supply chain partners."
- },
- {
-  "title": "Site Reliability Engineer, Enterprise Technology Services",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
   "positionId": "200679850",
   "postingDate": "2026年8月31日",
   "locations": [
@@ -2580,21 +2550,6 @@
   "description": "As Site Reliability and Operations Engineer (SRE), you’ll be part of the action—working closely with application teams to automate operations, optimize infrastructure, and solve issues in an exciting, fast-paced environment. You’ll play a vital role in ensuring that our systems are reliable, scalable, and high-performing.\nThis role is designed for driven individuals who:\nHave a passion for designing and building reliable systems with delivering quality in a dynamic, high-energy workplace\nStrong sense of ownership and integrity demonstrated through clear communication and collaboration and can stay calm under pressure.\nLove learning new technologies and thrive in solving sophisticated challenges.\nAre independent, motivated, and excited to take on ambitious projects.\nWe are seeking dedicated Site Reliability Engineers (SREs) to join our ETS Platform team."
  },
  {
-  "title": "Site Reliability Engineer, Enterprise Technology Services",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200679116",
-  "postingDate": "2026年8月24日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200679116/site-reliability-engineer-enterprise-technology-services",
-  "minimumQualifications": "3+ years of experience in Site Reliability Engineering, DevOps, Software Engineering, or a related field\nStrong foundation in programming language (Java) or scripting (Python / Bash / LUA)\nHands on experience in one or more databases (Relational / NoSQL like Oracle, MongoDB)\nEducation: Bachelor’s or Master’s degree in Computer Science or a related field (equivalent practical experience)",
-  "preferredQualifications": "Hands on experience with monitoring and logging tools (e.g., Prometheus, Splunk, Grafana, CloudWatch)\nProficient in Linux, Networking concepts (TLS/SSL, DNS, Load Balancers, etc..) and troubleshooting skills in large scale environments\nSource control management such as Git / Understanding of CI/CD, Release Engineering and DevOps\nUnderstanding of security standards, policies, and cryptography\nExperience with Incident / Problem management and RCA\nStrong Network, Load Balancing (Nginx, Envoy, NetScaler) experience is a huge plus\nGood solid understanding using Kubernetes concepts such as networking, Storage, Secrets, Deployments & Containerization.\nHands-on experience with AliCloud, AWS, or GCP is preferred.\nStrong analytical skills",
-  "description": "As Site Reliability and Operations Engineer (SRE), you’ll be part of the action—working closely with application teams to automate operations, optimize infrastructure, and solve issues in an exciting, fast-paced environment. You’ll play a vital role in ensuring that our systems are reliable, scalable, and high-performing.\nThis role is designed for driven individuals who:\nLove learning new technologies and thrive in solving sophisticated challenges.\nAre independent, motivated, and excited to take on ambitious projects.\nExcel at collaborating with engineering teams and can stay calm under pressure.\nHave a passion for delivering quality, reliable solutions in a dynamic, high-energy workplace\nWe are seeking dedicated Site Reliability Engineers (SREs) at all levels of experience, from junior to senior, to join our teams."
- },
- {
   "title": "Full-stack engineer - Apple Store Online, Rapid Application Development",
   "team": "Software and Services",
   "teamCode": "SFTWR",
@@ -2623,21 +2578,6 @@
   "minimumQualifications": "5+ years of expertise with Linux (any distro, but especially RHEL),  including experience with OS patching and upgrade cycles. Standard UNIX utilities and programs\nStrong understanding of SRE principles and goals, coupled with prior on-call experience, including leading incident command and management efforts.\nProficiency with configuration management tools (e.g., Puppet, Chef, Ansible) and scripting languages (e.g., Bash, Python).\nExperience with monitoring tools (e.g., Icinga/Nagios) and log aggregation platforms (e.g., Splunk, OpenSearch) , and building dashboards/alerts\nA proven track record of practical problem-solving, coupled with excellent communication and documentation skills, particularly in conveying complex technical information to diverse audiences.\n",
   "preferredQualifications": "Experience with distributed teams or managing operations across multiple time zones.\nWorking knowledge of cloud platforms (AWS/GCP/AliCloud) and container technologies (Podman, Docker, Kubernetes).\nA deep understanding of security and compliance best practices, especially within a cryptographic or PKI environment.\nExperience supporting Java applications and/or managing critical hardware like Hardware Security Modules (HSMs).\nFlexibility to travel for work\n",
   "description": "The successful candidate will participate in troubleshooting issues following established procedures, documenting problems, managing incidents and owning the issue from the initial contact to resolution. Additionally the engineer will be responsible for critical compliance tasks,  system patching and upgrades, and building out observability tooling to support the team's operations."
- },
- {
-  "title": "Site Reliability Engineer",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200678626",
-  "postingDate": "2026年8月20日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200678626/site-reliability-engineer",
-  "minimumQualifications": "Bachelor's degree in Computer Science, a related field, or equivalent practical experience.\n3+ years of experience in a Site Reliability Engineering, DevOps, or production operations role\nExperience automating infrastructure tasks using one or more programming or scripting languages.\nUnix or Linux administration and performance tuning skills, 0 ~ 3 years of leading services in a large-scale *nix environment.\nExperience with hybrid infrastructure management across on-prem and cloud environments (e.g., AliCloud): compute, networking, storage, and data stores such as Oracle, Cassandra, MongoDB, and Postgres.\nExperience applying security practices: access controls, patching, TLS/SSL, and identifying threats at the application and network level.\nExperience troubleshooting distributed systems failures and driving incidents through to resolution.\nCandidate should have working experience using Kubernetes concepts such as Networking, Storage, Secrets, Deployments, and containers.\nProficiency in English and Mandarin.",
-  "preferredQualifications": "Experience with observability and alerting tools (e.g., metrics, tracing, and dashboarding platforms)\nExperience applying SRE principles — error budgets, SLAs, SLOs, and SLIs — to measure and improve service reliability.\nExperience with container orchestration platforms, including deployments, networking, storage, and secrets management.\nFoundational knowledge of release engineering: CI/CD pipelines, version control, and deployment methodologies.\nFoundational knowledge of distributed systems concepts: scalability, fault tolerance, and trade-offs under load.\nAbility to communicate clearly across cross-functional and global teams, adjusting technical detail for different audiences.\nAbility to work independently and take initiative in ambiguous or fast-changing situations.",
-  "description": "This role is responsible for the reliability, monitoring, and operational health of production data center services. It includes triaging and resolving incidents, building automation to reduce manual work, and partnering with engineering teams to improve system resilience as services scale."
  },
  {
   "title": "Cloud Traffic Engineer",
@@ -3118,21 +3058,6 @@
   "minimumQualifications": "Bachelor’s or Master’s degree in Computer Science, Technology, or equivalent practical experience in supply chain management.\nExperience serving in SAP techno-functional roles or technical project leadership positions (typically 12+ years of experience).\nExperience with hands-on system configuration in SAP Logistics modules (such as MM, SD, LE, WM, EWM, TMS, EM, SM, or APO/gATP/aATP).\nExperience designing and delivering SAP techno-functional solutions in Service Management, Supply Chain Management, or Operations domains for B2B or consumer-facing environments.\nExperience customizing, developing customization frameworks, and building end-to-end integrations within SAP Core and S/4HANA environments.\nExperience managing complex, end-to-end global enterprise projects, including leading technical workshops, establishing partner integrations, and coordinating worldwide system cutovers.\nExperience building and deploying integrations and applications utilizing SAP Business Technology Platform (BTP), SAPUI5, and data integration technologies (such as iDocs, EDI, APIs, XML, BAPI, RFC, ODATA, or SOAP/REST).\nExperience conducting code walkthroughs and debugging in ABAP and Java.\nExperience applying performance engineering principles to optimize system throughput, response times, and performance testing.\nExperience analyzing and implementing security and encryption requirements for PII/PIC data handling.",
   "preferredQualifications": "Experience designing and utilizing test automation frameworks and tools to streamline regression and performance testing.\nExperience with Warehouse Management Systems (WMS) operations and diverse industry platforms (such as Manhattan, Blue Yonder, or proprietary in-house builds).\nExperience developing custom solutions using Python, Java, JavaScript, or the Cloud Application Programming (CAP) framework on SAP BTP.\nExperience identifying and implementing Generative AI use cases and applications within an enterprise SAP ecosystem.\nExperience leading technical scalability discussions, capacity planning, and risk mitigation for high-volume operational events.\nExperience fostering collaboration across business, engineering, and partner organizations to align on shared technical roadmaps.",
   "description": "As an SAP Engineering Project Manager, you will lead the design, implementation, and integration of robust enterprise solutions that support Apple’s global supply chain and operations. You will collaborate with cross-functional stakeholders and external partners to translate complex business requirements into scalable, secure technical specifications on the SAP platform. Your efforts will ensure high-performing, end-to-end process integrations across a highly integrated global landscape."
- },
- {
-  "title": "AI Product Manager - APO BPR",
-  "team": "Operations and Supply Chain",
-  "teamCode": "OPMFG",
-  "category": "data",
-  "positionId": "200674770",
-  "postingDate": "2026年8月04日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200674770/ai-product-manager-apo-bpr",
-  "minimumQualifications": "Bachelor’s degree in Supply Chain, Operations, Information Systems, Engineering, or a related field.\n5+ years of experience in Business Analysis, Product Management, Product Operations, Supply Chain Transformation, or related roles.\n\nAI Competency\nGenerative AI fundamentals \nLarge Language Models \nAI Agents and Agentic Workflows\nPrompt Engineering concepts and best practices\nRetrieval-Augmented Generation\nTool Calling, Model Context Protocol, and agent orchestration concepts\nAgent skills\nAI evaluation and quality measurement\nHands-on experience applying Generative AI solutions to solve business problems, improve operational efficiency, or enhance decision-making processes is highly desirable.",
-  "preferredQualifications": "Solid understanding of product development and implementation lifecycles.\nExceptional analytical and problem-solving capabilities.\nDemonstrated experience driving digital product initiatives.\nExperience working in a global and cross-functional environment.\nOutstanding communication, organization, and stakeholder management skills.\nSelf-motivated, driven individual who is comfortable working in a fast-paced environment\nProven experience driving large-scale business transformation, process optimization, and digitalization initiatives within Supply Chain Operations.\nStrong domain expertise across one or more supply chain functions, including Planning, Procurement, Logistics, and Manufacturing Operations.\nDemonstrated ability to analyze complex business challenges, identify improvement opportunities, and translate them into scalable business and technology solutions.\nProven ability to influence decision-making and build alignment across all levels of the organization without direct authority.\nExperience leveraging data and insights to support business decisions and measure outcomes.\n\n",
-  "description": "In this highly visible role within the APO Business Process Engineering team, you will be the primary owner of the digital transformation strategic initiatives critical to delivering our APO 2030 goals, and the champion of AI-enabled innovation across Apple Procurement and Operations organizations. \n\nYou will partner closely with global Supply Chain Operations, Planning, Procurement, Engineering, Product Design and Development teams to identify business challenges, redesign operational processes, and deliver technology solutions that drive efficiency, enhance decision-making, and elevate business outcomes. "
  },
  {
   "title": "SAP BTP Full-Stack Engineer",
