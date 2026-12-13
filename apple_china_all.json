@@ -16,14 +16,14 @@
    }
   ],
   "positionId": "114438029",
-  "postingDate": "2026年12月12日",
+  "postingDate": "2026年12月13日",
   "postingTitle": "CN-Store Leader",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-12T15:27:40.019146991Z",
+  "postDateInGMT": "2026-12-13T14:15:35.176489639Z",
   "transformedPostingTitle": "cn-store-leader",
   "reqId": "PIPE-114438029",
   "managedPipelineRole": true,
@@ -56,14 +56,14 @@
    }
   ],
   "positionId": "114438255",
-  "postingDate": "2026年12月12日",
+  "postingDate": "2026年12月13日",
   "postingTitle": "CN-Senior Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-12T15:27:40.019154802Z",
+  "postDateInGMT": "2026-12-13T14:15:35.176498632Z",
   "transformedPostingTitle": "cn-senior-manager",
   "reqId": "PIPE-114438255",
   "managedPipelineRole": true,
@@ -96,14 +96,14 @@
    }
   ],
   "positionId": "114438027",
-  "postingDate": "2026年12月12日",
+  "postingDate": "2026年12月13日",
   "postingTitle": "CN-Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-12T15:27:40.019156221Z",
+  "postDateInGMT": "2026-12-13T14:15:35.176500256Z",
   "transformedPostingTitle": "cn-manager",
   "reqId": "PIPE-114438027",
   "managedPipelineRole": true,
@@ -136,14 +136,14 @@
    }
   ],
   "positionId": "114438030",
-  "postingDate": "2026年12月12日",
+  "postingDate": "2026年12月13日",
   "postingTitle": "CN-Specialist",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-12T15:27:40.019157772Z",
+  "postDateInGMT": "2026-12-13T14:15:35.176501741Z",
   "transformedPostingTitle": "cn-specialist",
   "reqId": "PIPE-114438030",
   "managedPipelineRole": true,
@@ -12960,46 +12960,6 @@
   "postExternal": true
  },
  {
-  "id": "200681130-3715",
-  "jobSummary": "Marketing Communications (Marcom)  is the creatively-led global team that oversees Apple’s consumer facing marketing. We ensure the flawless development and execution of world-class communications across all media and platforms. Every day, hundreds of millions of Apple customers around the world interact with our products. We drive the strategy and creative work that provide both new and existing customers with simple, engaging and inspiring marketing experiences.\n\nThe Brand team drives integrated campaigns and product launches across cross-functional teams. We are the voice and protectors of the Apple brand. We’re natural collaborators and connectors, bringing all teams together in pursuit of the best work.\n\nWe are looking for a seasoned, highly capable Brand Manager to oversee the direction and integration of marketing campaigns, as well as the strategic marketing efforts required to drive local market opportunities and challenges for your assigned product lines.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200681130",
-  "postingDate": "2026年9月08日",
-  "postingTitle": "Brand Manager",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-08T00:20:16.546Z",
-  "transformedPostingTitle": "brand-manager",
-  "reqId": "200681130-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Marketing",
-   "teamID": "teamsAndSubTeams-MKTG",
-   "teamCode": "MKTG"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200681130",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200681931-3715",
   "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.  \n\nHere on the Apple Retail Machine Learning Team, we are responsible for applied machine learning solutions across on Apple’s Online and Retail stores. Our main goal is to deliver a magical, personal experience where customers can shop, buy and learn everything Apple, wherever they are. Each customer should feel like they are our only customer and our job is to set the bar for the experience they receive. To offer such an extraordinary experience, it takes extraordinary people, and we are looking for someone to help us do extraordinary things.  \n\nWe are looking for a passionate, highly motivated, and hands-on applied Senior Machine Learning Engineering leader. You will lead the way on our Online Retail Decision Automation team by researching and developing the next generation of algorithms used to drive the Apple experience! This role spans central areas of our Apple Online Store and our Retail Store including developing models for product search, recommendation systems (e.g. ranking, page generation), personalization (e.g. evidence, messaging, marketing), Generative AI and optimizing Apple-wide systems & infrastructure, financial fraud and abuse detection. As a leader of the fast-paced team, you will have the outstanding and great opportunity to be part of a new projects and craft upcoming products that will delight and encourage millions of Appleʼs customers every day.\n",
   "locations": [
@@ -21197,46 +21157,6 @@
   "homeOffice": false,
   "jobPositionId": "PIPE-200607093",
   "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200697413-3080",
-  "jobSummary": "Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nAs a Manager at an Apple Store, you lead, coach, and develop a team who delivers exceptional customer experiences. You prioritize actively participating in customer interactions with team members throughout the store to achieve performance goals and business priorities.\n\nA Manager is responsible for driving the performance of key goals within assigned areas of the store, in addition to company priorities. You work alongside and collaborate with others to execute strategy and deliver on Apple’s goals. You drive employee engagement and own the day-to-day experience of team members.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-R502",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "MixC Chengdu",
-    "countryID": "iso-country-CHN",
-    "level": 6
-   }
-  ],
-  "positionId": "200697413",
-  "postingDate": "2026年12月02日",
-  "postingTitle": "CN-Manager",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-12-02T09:20:50.226Z",
-  "transformedPostingTitle": "cn-manager",
-  "reqId": "200697413-3080",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Apple Retail",
-   "teamID": "teamsAndSubTeams-APPST",
-   "teamCode": "APPST"
-  },
-  "type": "PIPE",
-  "homeOffice": false,
-  "jobPositionId": "PIPE-200697413",
-  "isMultiLocation": true,
   "postExternal": true
  },
  {
