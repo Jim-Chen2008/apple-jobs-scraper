@@ -16,14 +16,14 @@
    }
   ],
   "positionId": "114438029",
-  "postingDate": "2026年12月13日",
+  "postingDate": "2026年12月14日",
   "postingTitle": "CN-Store Leader",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-13T14:15:35.176489639Z",
+  "postDateInGMT": "2026-12-14T15:23:42.629727929Z",
   "transformedPostingTitle": "cn-store-leader",
   "reqId": "PIPE-114438029",
   "managedPipelineRole": true,
@@ -56,14 +56,14 @@
    }
   ],
   "positionId": "114438255",
-  "postingDate": "2026年12月13日",
+  "postingDate": "2026年12月14日",
   "postingTitle": "CN-Senior Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-13T14:15:35.176498632Z",
+  "postDateInGMT": "2026-12-14T15:23:42.629737266Z",
   "transformedPostingTitle": "cn-senior-manager",
   "reqId": "PIPE-114438255",
   "managedPipelineRole": true,
@@ -96,14 +96,14 @@
    }
   ],
   "positionId": "114438027",
-  "postingDate": "2026年12月13日",
+  "postingDate": "2026年12月14日",
   "postingTitle": "CN-Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-13T14:15:35.176500256Z",
+  "postDateInGMT": "2026-12-14T15:23:42.629739170Z",
   "transformedPostingTitle": "cn-manager",
   "reqId": "PIPE-114438027",
   "managedPipelineRole": true,
@@ -136,14 +136,14 @@
    }
   ],
   "positionId": "114438030",
-  "postingDate": "2026年12月13日",
+  "postingDate": "2026年12月14日",
   "postingTitle": "CN-Specialist",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-13T14:15:35.176501741Z",
+  "postDateInGMT": "2026-12-14T15:23:42.629741098Z",
   "transformedPostingTitle": "cn-specialist",
   "reqId": "PIPE-114438030",
   "managedPipelineRole": true,
@@ -3200,6 +3200,246 @@
   "postExternal": true
  },
  {
+  "id": "200677312-3715",
+  "jobSummary": "Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world? Join Apple’s Information Systems and Technology (IS&T) organization.  IS&T is the engine behind everything Apple does for customers and for the people who build for them. It’s Apple’s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions, and keeping the technology that defines modern life running flawlessly, IS&T makes the impossible feel effortless.\n\nDo you love building solutions to handle global complexity and immense scale? Imagine what you could do here.\n\nRetail and Marcom Engineering, an IS&T team, builds and operates the systems and experiences that connect Apple's products with its customers. The team owns the technology behind both Apple's online and physical stores and drives the interactive marketing experiences and tools that keep creative operations moving. Together, those functions deliver the technology behind every product story Apple tells and every purchase a customer makes.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200677312",
+  "postingDate": "2026年12月14日",
+  "postingTitle": "IS&T Retail Senior Manager, China",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-14T09:49:50.642Z",
+  "transformedPostingTitle": "is-t-retail-senior-manager-china",
+  "reqId": "200677312-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Software and Services",
+   "teamID": "teamsAndSubTeams-SFTWR",
+   "teamCode": "SFTWR"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200677312",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200688133-3715",
+  "jobSummary": "Here at Apple, we build products that revolutionize entire industries. It's the diversity of our people and their ideas that encourage the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple and help us leave the world better than we found it. \n\nIn this position, you will have an opportunity to join the Apple Pay Performance Engineering team that fosters a culture of curiosity, innovation and continuous improvement. Working alongside dedicated engineers, you will be delivering blazing-fast products with a flawless user experience to hundreds of millions of customers around the world.\n",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200688133",
+  "postingDate": "2026年12月14日",
+  "postingTitle": "Software Performance Engineer, Wallet Payments & Commerce",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-14T09:45:03.069Z",
+  "transformedPostingTitle": "software-performance-engineer-wallet-payments-commerce",
+  "reqId": "200688133-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Software and Services",
+   "teamID": "teamsAndSubTeams-SFTWR",
+   "teamCode": "SFTWR"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200688133",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200608974-3715",
+  "jobSummary": "Marketing Communications (Marcom) is the creatively-led global team that oversees Apple’s consumer facing marketing. We ensure the flawless development and execution of world-class communications across all medias and platforms. Every day, hundreds of millions of Apple customers around the world interact with our products. We drive the strategy and creative work that provide both new and existing customers with simple, engaging and inspiring marketing experiences.\n\nThe Greater China team develops and manages world-class marketing communication efforts that support Apple’s rapid growth in this region. This includes all consumer-facing communications across Localization, Advertising, Social, Retail, Partner, Interactive & Digital platforms, as well as support for Video & Motion Graphics.\n\nAs the Creative Director - Experience Design, you will lead the strategy and design for all of our interactive and omnichannel experiences in China. You will support a cross-disciplinary team of experts across Experience Design, Interactive Visual Design, and Writing. Your day-to-day will involve close collaboration with Interactive Creative Directors and Design teams to define the end-to-end customer journey, seamlessly connecting digital platforms to in-store experiences for Apple and our partners.\n",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200608974",
+  "postingDate": "2026年12月14日",
+  "postingTitle": "Creative Director - Experience Design (XD)",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-14T09:33:45.198Z",
+  "transformedPostingTitle": "creative-director-experience-design-xd",
+  "reqId": "200608974-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Marketing",
+   "teamID": "teamsAndSubTeams-MKTG",
+   "teamCode": "MKTG"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200608974",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200661276-3715",
+  "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nThe WW Apple Retail Engagement, Marketing & Merchandising (REMM) team defines, makes and delivers programs, campaigns, initiatives and experiences that help Apple Retail’s customers and teams discover, be inspired by, learn about and go further with Apple’s products and services, and does so in a manner that is true to our values.\n\n\nAre you a social-first Art Director who leads with sharp ideas and knows how to bring them to life fast? Do you thrive in a collaborative studio setting and love a creative challenge?\n\nWe are looking for a conceptual, hands-on Art Director to shape how Apple Retail shows up across social platforms in China—turning cultural moments, product stories, and retail energy into work that feels native to the feed and unmistakably Apple.\n\nThis role works directly with the core creative team inside the REMM Retail Content Studio in China to create content for the China market.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200661276",
+  "postingDate": "2026年12月14日",
+  "postingTitle": "Art Director - REMM Content Studio",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-14T02:36:51.402Z",
+  "transformedPostingTitle": "art-director-remm-content-studio",
+  "reqId": "200661276-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Corporate Functions",
+   "teamID": "teamsAndSubTeams-CORSV",
+   "teamCode": "CORSV"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200661276",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200688440-3715",
+  "jobSummary": "At Apple, we believe in the power of technology to enrich people’s lives. Everything we build is designed—first and foremost—with helping people in mind. We believe advertising is no different, and that its value should come from how it benefits customers, not what it extracts from them. Our Ad Platforms team applies that belief by delivering ads that contribute, helping people discover content, supporting creators, and protecting and respecting everyone’s privacy.\n\nOur technology powers ads in the App Store, Apple News, Stocks, and Apple TV. We help developers and marketers of all sizes drive discovery of their apps across the App Store. Our display ads in Apple News and Stocks aid advertisers in promoting their products alongside trusted content in a brand-safe environment, while supporting publishers and journalists. We help advertisers connect with captivated audiences with our sponsorship integrations and experiences in live sports on Apple TV. Everything we do is with the unwavering commitment to privacy you expect from Apple. Because when advertising is done right, it benefits everyone.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200688440",
+  "postingDate": "2026年12月14日",
+  "postingTitle": "Client Strategist (Export)",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-14T01:52:51.020Z",
+  "transformedPostingTitle": "client-strategist-export",
+  "reqId": "200688440-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Sales and Business Development",
+   "teamID": "teamsAndSubTeams-SLDEV",
+   "teamCode": "SLDEV"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200688440",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200688432-3715",
+  "jobSummary": "At Apple, we believe in the power of technology to enrich people’s lives. Everything we build is designed—first and foremost—with helping people in mind. We believe advertising is no different, and that its value should come from how it benefits customers, not what it extracts from them. Our Ad Platforms team applies that belief by delivering ads that contribute, helping people discover content, supporting creators, and protecting and respecting everyone’s privacy.\n\nOur technology powers ads in the App Store, Apple News, Stocks, and Apple TV. We help developers and marketers of all sizes drive discovery of their apps across the App Store. Our display ads in Apple News and Stocks aid advertisers in promoting their products alongside trusted content in a brand-safe environment, while supporting publishers and journalists. We help advertisers connect with captivated audiences with our sponsorship integrations and experiences in live sports on Apple TV. Everything we do is with the unwavering commitment to privacy you expect from Apple. Because when advertising is done right, it benefits everyone.\n",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200688432",
+  "postingDate": "2026年12月14日",
+  "postingTitle": "Client Strategist (Domestic)",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-14T01:49:49.200Z",
+  "transformedPostingTitle": "client-strategist-domestic",
+  "reqId": "200688432-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Sales and Business Development",
+   "teamID": "teamsAndSubTeams-SLDEV",
+   "teamCode": "SLDEV"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200688432",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
   "id": "200699248-3715",
   "jobSummary": "At Apple, we believe in the power of technology to enrich people's lives. Everything we build is designed to empower people, including our advertising platform. We deliver ads in a way that benefits both customers and advertisers — helping people discover content, supporting creators, and protecting and respecting everyone’s privacy. Our technology makes advertising possible on the App Store, Apple News, Stocks, and Apple TV. We help developers and marketers of all sizes drive app discovery, promote products alongside trusted content, and connect with captivated audiences in live sports on Apple TV. With our unwavering commitment to privacy, we strive to create advertising solutions that benefit everyone. Apple’s Advertising Platforms Partnerships Team is looking for an experienced Technical Integrations Specialist to help establish industry-leading support and innovation across our News and Search Ads platforms.",
   "locations": [
@@ -3800,46 +4040,6 @@
   "postExternal": true
  },
  {
-  "id": "200688133-3715",
-  "jobSummary": "Here at Apple, we build products that revolutionize entire industries. It's the diversity of our people and their ideas that encourage the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple and help us leave the world better than we found it. \n\nIn this position, you will have an opportunity to join the Apple Pay Performance Engineering team that fosters a culture of curiosity, innovation and continuous improvement. Working alongside dedicated engineers, you will be delivering blazing-fast products with a flawless user experience to hundreds of millions of customers around the world.\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200688133",
-  "postingDate": "2026年12月08日",
-  "postingTitle": "Software Performance Engineer, Wallet Payments & Commerce",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-12-08T00:00:00.000Z",
-  "transformedPostingTitle": "software-performance-engineer-wallet-payments-commerce",
-  "reqId": "200688133-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200688133",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200697178-3715",
   "jobSummary": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do more than join something — you’ll add something.\n\n\n\n",
   "locations": [
@@ -3997,6 +4197,46 @@
   "homeOffice": false,
   "jobPositionId": "REQ-200697405",
   "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200687686-3715",
+  "jobSummary": "Passion works here. \nApple is a place where extraordinary people gather to do their best work. Our community is made up of every kind of individual: artists and designers, engineers and scientists, thinkers and doers. Together we create things and experiences people once couldn’t have imagined — and now can’t imagine living without. So if you’re excited by the idea of making a real impact, a career with Apple might be your dream job. Just be ready to dream big.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200687686",
+  "postingDate": "2026年12月07日",
+  "postingTitle": " Product Design Engineer - iPhone (Mechanical)",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-07T01:17:13.411Z",
+  "transformedPostingTitle": "product-design-engineer-iphone-mechanical",
+  "reqId": "200687686-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Hardware",
+   "teamID": "teamsAndSubTeams-HRDWR",
+   "teamCode": "HRDWR"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200687686",
+  "isMultiLocation": true,
   "postExternal": true
  },
  {
@@ -5880,46 +6120,6 @@
   "postExternal": true
  },
  {
-  "id": "200675992-3715",
-  "jobSummary": "AI & Data Platforms (AiDP) is IS&T's engine for AI-powered innovation. The team brings together data, application development, and machine learning — including generative AI — along with data services and customer success functions, to help IS&T build solutions more efficiently and streamline the adoption and embedding of generative AI across Apple.\n\nApple's AI & Data Platform (AiDP) Data Services organization is seeking a motivated database systems engineer to join our Data Services SRE team, focused on our transactional database fleet. Engineers on this team develop and contribute to platform tooling that manages relational and distributed-SQL/document engines powering some of Apple's most critical internet services at massive scale. In AiDP, your work will benefit hundreds of millions of users.\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200675992",
-  "postingDate": "2026年11月11日",
-  "postingTitle": "Software Engineer, Data Services, IS&T Ai & Data Platforms",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-11-11T02:46:05.996Z",
-  "transformedPostingTitle": "software-engineer-data-services-is-t-ai-data-platforms",
-  "reqId": "200675992-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200675992",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200693657-3715",
   "jobSummary": "Imagine what you could do here. At Apple, innovative ideas have a way of quickly becoming extraordinary products, services, and customer experiences. This is where individual creativities and experiences gather together that leads to great work. Bring passion and dedication to your job and there's no telling what you could accomplish.  \n\nThe people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it!  \n\n",
   "locations": [
@@ -7277,46 +7477,6 @@
   "homeOffice": false,
   "jobPositionId": "REQ-200692402",
   "isMultiLocation": true,
-  "postExternal": true
- },
- {
-  "id": "200677835-3715",
-  "jobSummary": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Do you wish to be challenged to think creatively? The people here at Apple don’t just craft products - they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple and help us leave the world better than we found it! In this role you will focus on developing and sustaining solutions through communication and coordination with Apple Data Center teams and Business Groups to help deliver a solid infrastructure and services to meet global business objectives. We seek a self-starter, visionary team player with strong infrastructure cabling capabilities to drive standards as well as innovative methodologies to achieve these objectives who likes to travel to locations worldwide.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200677835",
-  "postingDate": "2026年10月30日",
-  "postingTitle": " Data Center Engineer ",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-10-30T01:39:11.738Z",
-  "transformedPostingTitle": "data-center-engineer",
-  "reqId": "200677835-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200677835",
-  "isMultiLocation": false,
   "postExternal": true
  },
  {
@@ -13240,46 +13400,6 @@
   "postExternal": true
  },
  {
-  "id": "200608974-3715",
-  "jobSummary": "Marketing Communications (Marcom) is the creatively-led global team that oversees Apple’s consumer facing marketing. We ensure the flawless development and execution of world-class communications across all medias and platforms. Every day, hundreds of millions of Apple customers around the world interact with our products. We drive the strategy and creative work that provide both new and existing customers with simple, engaging and inspiring marketing experiences.\n\nThe Greater China team develops and manages world-class marketing communication efforts that support Apple’s rapid growth in this region. This includes all consumer-facing communications across Localization, Advertising, Social, Retail, Partner, Interactive & Digital platforms, as well as support for Video & Motion Graphics.\n\nAs the Creative Director - Experience Design, you will lead the strategy and design for all of our interactive and omnichannel experiences in China. You will support a cross-disciplinary team of experts across Experience Design, Interactive Visual Design, and Writing. Your day-to-day will involve close collaboration with Interactive Creative Directors and Design teams to define the end-to-end customer journey, seamlessly connecting digital platforms to in-store experiences for Apple and our partners.\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200608974",
-  "postingDate": "2026年9月01日",
-  "postingTitle": "Creative Director - Experience Design (XD)",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-01T08:52:41.821Z",
-  "transformedPostingTitle": "creative-director-experience-design-xd",
-  "reqId": "200608974-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Marketing",
-   "teamID": "teamsAndSubTeams-MKTG",
-   "teamCode": "MKTG"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200608974",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200679850-3715",
   "jobSummary": "Working at Apple offers the chance to do your best work and be part of something truly remarkable. Imagine the possibilities of what you could do here. At Apple, innovative ideas swiftly transform into phenomenal platforms services and customer experiences.  Bring passion and dedication to your role and the sky’s the limit.\n\nThe Emerging Technology Services team productizes upcoming software and champions it within the Apple community.  We’re a dynamic team blending SRE DevOps and Operational Intelligence. Our creations become technology pillars supporting Apple across various domains. From eCommerce to reporting systems, we ensure seamless communication between disparate systems at unprecedented scale and speed.  Our support extends to Load Balancers, perimeter security , integrations and API gateways, facilitating platform adoption.\n\nThe SRE Engineer position is part of a horizontal Platform Engineering Ops group dedicated to a diverse range of technologies and applications, including highly scalable distributed applications.  This role demands strategic engineering and data science skills alongside hands on technical work.  The candidate will delve into the security domain, participate in building machine learning pipelines, develop anomaly detection models, explore crypto strategies for privacy and apply data science skills to vast datasets.",
   "locations": [
@@ -14320,46 +14440,6 @@
   "postExternal": true
  },
  {
-  "id": "200677551-3715",
-  "jobSummary": "Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world? Join Apple’s Information Systems and Technology (IS&T) organization. IS&T is the engine behind everything Apple does for customers and for the people who build for them. It’s Apple’s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions, and keeping the technology that defines modern life running flawlessly, IS&T makes the impossible feel effortless.  Do you love building solutions to handle global complexity and immense scale? Imagine what you could do here.  Retail and Marcom Engineering, an IS&T team, builds and operates the systems and experiences that connect Apple's products with its customers. The team owns the technology behind both Apple's online and physical stores and drives the interactive marketing experiences and tools that keep creative operations moving. Together, those functions deliver the technology behind every product story Apple tells and every purchase a customer makes.\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200677551",
-  "postingDate": "2026年8月18日",
-  "postingTitle": "Store Apps Engineering DevOPs Engineer",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-18T10:04:14.489Z",
-  "transformedPostingTitle": "store-apps-engineering-devops-engineer",
-  "reqId": "200677551-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Corporate Functions",
-   "teamID": "teamsAndSubTeams-CORSV",
-   "teamCode": "CORSV"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200677551",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200678628-3715",
   "jobSummary": "Apple is a place where extraordinary people gather to do their best work. Together we create products and experiences people once couldn’t have imagined — and now can’t imagine living without. If you’re excited by the idea of making a real impact, a career with Apple might be your dream job… Just be prepared to dream big. Teamwork is important at Apple, and every day you will connect with and be supported by your peers and colleagues at one of the most diverse and inclusive companies in the world. As an individual, you will contribute to our continued success and play a key role within your job function.\n\nAbout the Team: Finance Integrated Solutions (FIS) drives Finance technology solutions, enabling Apple’s growth and expansion of products and services — championing compliance, cross-functional alignment, and on-time delivery with quality and integrity. We are a global team driving the Finance track for cross-functional initiatives. From GEO expansion, new products, and services to compliance, we bring together Program Managers, Test Leads, Instructional Designers, and Change Leads to move work forward for Finance.",
   "locations": [
@@ -14396,46 +14476,6 @@
   "type": "PIPE",
   "homeOffice": false,
   "jobPositionId": "PIPE-200678628",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200677312-3715",
-  "jobSummary": "Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world? Join Apple’s Information Systems and Technology (IS&T) organization.  IS&T is the engine behind everything Apple does for customers and for the people who build for them. It’s Apple’s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions, and keeping the technology that defines modern life running flawlessly, IS&T makes the impossible feel effortless.\n\nDo you love building solutions to handle global complexity and immense scale? Imagine what you could do here.\n\nRetail and Marcom Engineering, an IS&T team, builds and operates the systems and experiences that connect Apple's products with its customers. The team owns the technology behind both Apple's online and physical stores and drives the interactive marketing experiences and tools that keep creative operations moving. Together, those functions deliver the technology behind every product story Apple tells and every purchase a customer makes.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200677312",
-  "postingDate": "2026年8月18日",
-  "postingTitle": "IS&T Retail Senior Manager, China",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-18T09:14:14.574Z",
-  "transformedPostingTitle": "is-t-retail-senior-manager-china",
-  "reqId": "200677312-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200677312",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -14996,46 +15036,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200677848",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200677862-3715",
-  "jobSummary": "Imagine what you could do here. At Apple, new ideas have a way of quickly becoming great products, services, and customer experiences. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do more than join something — you’ll add something.\n\nWe are looking for a highly organized and detail-oriented Engineering Project Manager (EPM) to join our infrastructure services team. In this role, you will focus on driving cross-functional IS and Apple internal systems to ensure successful project delivery and system compliance.\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200677862",
-  "postingDate": "2026年8月14日",
-  "postingTitle": "Engineering Program Manager",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-14T15:43:44.193Z",
-  "transformedPostingTitle": "engineering-program-manager",
-  "reqId": "200677862-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200677862",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -17680,46 +17680,6 @@
   "postExternal": true
  },
  {
-  "id": "200656246-3715",
-  "jobSummary": "Imagine what you could do here. At Apple, new ideas have a way of becoming great products, services, and customer experiences very quickly. Bring passion and dedication to your job, and there's no telling what you could accomplish.\n\nDo you love taking on big challenges without precedent? Do you possess a deep knowledge of the legal field and a passion for innovation? As a part of our Legal group, you’ll help uphold Apple’s high ethical and corporate standards. Working for a company that invents entire categories and industries means you’ll be challenged to creatively apply your deep legal expertise to rare and often unexplored aspects of the law. Together with our team, you’ll provide the critical support needed worldwide for all Apple products and businesses.\n\nAt Apple, we are dedicated to making the best products on the planet. We have a fantastic new opportunity for a talented lawyer to join our team of diverse, creative, and hardworking people. \n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200656246",
-  "postingDate": "2026年4月10日",
-  "postingTitle": "Senior Managing Counsel, Corporate Law",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-04-10T09:52:19.948Z",
-  "transformedPostingTitle": "senior-managing-counsel-corporate-law",
-  "reqId": "200656246-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Corporate Functions",
-   "teamID": "teamsAndSubTeams-CORSV",
-   "teamCode": "CORSV"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200656246",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200654992-3715",
   "jobSummary": "At Apple, new ideas have a way of quickly becoming extraordinary products, services and customer experiences. Sound is an essential and compelling facet of the customer experience and Apple has assembled a world-class Acoustics team that enables our customers to experience music with delight, communicate with clarity and appreciate our products without disturbance from noise. In Apple Acoustics we work with obsessive attention to detail, directly contributing to products that ship to millions of people around the world. \n\nOur China Acoustics team plays key a role in implementing the extraordinary acoustic designs in Apple products by working closely with US team to review designs, DFMs and ramp production. This means continuous multi-functional collaboration with a wide variety of teams ranging from transducer design and audio tunings, to system hardware, software, mechanical engineering, quality and reliability. We are looking for Acoustic engineer who is self motivated and enjoys collaboration to help us advance audio performance in Apple’s next generation products. In this role you will help us optimize and execute the transducer module designs/architectures with our manufacturing partners.",
   "locations": [
@@ -18356,46 +18316,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200697185",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200687686-3435",
-  "jobSummary": "Passion works here. \nApple is a place where extraordinary people gather to do their best work. Our community is made up of every kind of individual: artists and designers, engineers and scientists, thinkers and doers. Together we create things and experiences people once couldn’t have imagined — and now can’t imagine living without. So if you’re excited by the idea of making a real impact, a career with Apple might be your dream job. Just be ready to dream big.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SHZ",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shenzhen",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200687686",
-  "postingDate": "2026年12月07日",
-  "postingTitle": " Product Design Engineer - iPhone (Mechanical)",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-12-07T01:17:13.411Z",
-  "transformedPostingTitle": "product-design-engineer-iphone-mechanical",
-  "reqId": "200687686-3435",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Hardware",
-   "teamID": "teamsAndSubTeams-HRDWR",
-   "teamCode": "HRDWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200687686",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -19481,7 +19401,7 @@
  },
  {
   "id": "200683731-3435",
-  "jobSummary": "Imagine what you could do here! At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. \n\nThe people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it! \n\nApple Manufacturing Design Engineers (MDE’s) are extraordinary engineers that provide end to end manufacturing and process solutions for key design features. This includes manufacturing process development and capability (includes incorporating all aspects of equipment, consumables, key parameters, process setup, and qualification), selection and/or design of manufacturing equipment, automation, and strategic R&D. This also demands scaling up NPI process in mass production with world class factory management skills and Lean manufacturing knowledge. ",
+  "jobSummary": "Imagine what you could do here! At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. \n\nThe people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it! \n\nApple Manufacturing Design Engineers (MDE’s) are extraordinary engineers that provide end to end manufacturing and process solutions for key design features. This includes manufacturing process development and capability (includes incorporating all aspects of equipment, consumables, key parameters, process setup, and qualification), selection and/or design of manufacturing equipment, automation and strategic R&D. This also demands scaling up NPI process in mass production with world class factory management skills and Lean manufacturing knowledge. ",
   "locations": [
    {
     "postLocationId": "postLocation-SHZ",

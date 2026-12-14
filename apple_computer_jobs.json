@@ -585,6 +585,36 @@
   "description": "You will take ownership of sophisticated characterization and debugging frameworks for Mac platforms. Operating on a global scale, your expertise will bridge the gap between initial hardware architecture and final mass production, directly optimizing the quality of Mac systems. Expect to work closely with diverse, cross-functional engineering teams, with potential travel required to support worldwide operations."
  },
  {
+  "title": "IS&T Retail Senior Manager, China",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200677312",
+  "postingDate": "2026年12月14日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200677312/is-t-retail-senior-manager-china",
+  "minimumQualifications": "Proven background in leading a multi-disciplinary technology organization, including Engineering Program Management, Application Development, Quality Engineering, and Operations.\n\nExpertise operating in a highly matrixed global environment, successfully aligning cross-functional priorities without direct authority.",
+  "preferredQualifications": "Deep understanding of the Retail technology landscape and business operations.\nProficiency in driving operational excellence through automation, scalable engineering practices, and data-driven decision making.\n\nStrong foundation in organizational planning, workforce strategy, succession planning, and leadership development.\n\nExceptional executive communication skills required to build trusted partnerships with business executives and senior IS&T leaders.\n\nTrack record of owning a complex technology portfolio encompassing application lifecycle management, release management, and production operations.\n\nDemonstrated ability to ensure technology solutions meet enterprise standards for security, scalability, and regional regulatory compliance.",
+  "description": "As the IS&T Retail Senior Manager, China, you will hold a senior leadership role within APAC Retail Engineering, accountable for the overall technology execution, operational excellence, and organizational leadership of Apple Retail IS&T in China. You will provide end-to-end leadership for the China Retail technology organization, driving the successful delivery and operation of business-critical platforms that enable Apple's Retail business while ensuring alignment with APAC and worldwide IS&T strategies. Your success will be measured not only by technology delivery but by business outcomes, compliance, operational resilience, organizational capability, and long-term platform sustainability. \n\nYou will lead a multi-disciplinary organization comprising Engineering Program Management, Retail Application Engineering, Quality Engineering & Test Automation, and Retail Engineering Operations. In this role, you will define organizational priorities, develop leadership capability, allocate investments and resources, and build a high-performing engineering organization capable of delivering at scale. You will operate within a highly matrixed global environment where success depends on executive influence, trusted partnerships, sound judgment, and the ability to align multiple organizations toward common IS&T and business objectives. \n"
+ },
+ {
+  "title": "Software Performance Engineer, Wallet Payments & Commerce",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200688133",
+  "postingDate": "2026年12月14日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200688133/software-performance-engineer-wallet-payments-commerce",
+  "minimumQualifications": "Ability to view Distributed Systems end to end and consider all aspects of Performance, Scalability and Resiliency across the stack.\nUnderstanding of multi-tier architectures with expertise in one or more layers including Applications, Middleware, Operating Systems, Database and Network.\nHands-on experience in performance testing, characterization, analysis and scaling of Server applications and technologies in on-premises and Alibaba Cloud environments.\nProven ability in implementing load generation and benchmarking solutions that quantitatively summarize System performance.\nAbility to leverage Observability platforms and other tools such as Profilers to analyze and root cause performance bottlenecks.\nExpertise in either Java or Kotlin programming languages.\nOwn and drive issues concerning user experience to resolution.\nAbility to communicate thoughtfully, demonstrating problem-solving skills and a learning attitude to build long-term relationships.\n",
+  "preferredQualifications": "Foundational knowledge of Data Science and Machine Learning technologies with applications in Performance Engineering.\nExperience with SQL/NoSQL data stores, Search, Caching and Messaging platforms.\nExperience with Systems, Microprocessors, Runtime and Compiler performance analysis and tuning.\nFamiliarity with Python programming language.\nMaster’s degree in Computer Science, Statistics, Mathematics, Engineering, Information Systems, or a related field.\n",
+  "description": "You will be part of the team that has a critical role in every aspect of the product, from planning to design to testing to release and support. As an essential contributor, you will be providing performance assessment, trade-offs and analysis data to the cross-functional teams to influence design and implementation choices. Actively participate in cross-functional meetings to communicate project status, highlight risks and offer mitigation strategies.\n"
+ },
+ {
   "title": "Software Engineer, IS&T Ai & Data Platforms",
   "team": "Software and Services",
   "teamCode": "SFTWR",
@@ -628,21 +658,6 @@
   "minimumQualifications": "4+ years of experience in SRE, DevOps, platform engineering, data infrastructure, or production operations with strong Linux troubleshooting skills.\nStrong Kubernetes/EKS operations experience (kubectl, deployments, pods, resource limits, service accounts, secrets, workload debugging) and hands-on experience supporting Apache Spark on Kubernetes — including tuning, log analysis, memory issues, shuffle failures, and performance bottlenecks.\nProduction experience with Apache Airflow (DAG operations, task failures, retries, scheduling, SLA misses) and Kafka or similar streaming platforms (consumer groups, lag, offsets, partitions, secure client connectivity).\nFamiliarity with Datalake/Lakehouse architectures, object storage (S3 or equivalent), monitoring/logging tools (Splunk, Prometheus, Grafana, CloudWatch, ELK, Datadog), and solid SQL skills.\nScripting proficiency in Python and Bash, with strong incident management, RCA, change management, and operational documentation skills.",
   "preferredQualifications": "Experience supporting metadata-driven ETL platforms or internal ETL frameworks.\nExperience with Lakehouse technologies (Spark, Iceberg, IRC, Hive Metastore, Parquet) and data loading performance tuning.\nExperience with GitOps or source-of-truth configuration management, and infrastructure-as-code tools (Terraform, Helm, Argo CD, Ansible).\nExperience operating multi-region or region-specific data platforms.\nExperience with certificate/PKI/TLS management, JKS/truststore, Kerberos, or key rotation processes.\nFamiliarity with Spark performance tuning at scale, and platform dependencies such as API gateways, RabbitMQ, Redis, or Cassandra.",
   "description": "You will operate and triage production pipelines end-to-end: extractors, loaders, batch jobs, streaming ingestion (Kafka), Spark workloads, and Airflow DAGs. You will tune Kubernetes and Spark for stability, build observability tooling, drive root cause analysis, write automation to reduce toil, and manage configuration and secrets through GitOps-style processes. The ideal candidate troubleshoots distributed systems from logs, metrics, and infrastructure signals, and drives permanent fixes through engineering partnership."
- },
- {
-  "title": "Software Performance Engineer, Wallet Payments & Commerce",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200688133",
-  "postingDate": "2026年12月08日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200688133/software-performance-engineer-wallet-payments-commerce",
-  "minimumQualifications": "Ability to view Distributed Systems end to end and consider all aspects of Performance, Scalability and Resiliency across the stack.\nUnderstanding of multi-tier architectures with expertise in one or more layers including Applications, Middleware, Operating Systems, Database and Network.\nHands-on experience in performance testing, characterization, analysis and scaling of Server applications and technologies in on-premises and Alibaba Cloud environments.\nProven ability in implementing load generation and benchmarking solutions that quantitatively summarize System performance.\nAbility to leverage Observability platforms and other tools such as Profilers to analyze and root cause performance bottlenecks.\nExpertise in either Java or Kotlin programming languages.\nOwn and drive issues concerning user experience to resolution.\nAbility to communicate thoughtfully, demonstrating problem-solving skills and a learning attitude to build long-term relationships.\n",
-  "preferredQualifications": "Foundational knowledge of Data Science and Machine Learning technologies with applications in Performance Engineering.\nExperience with SQL/NoSQL data stores, Search, Caching and Messaging platforms.\nExperience with Systems, Microprocessors, Runtime and Compiler performance analysis and tuning.\nFamiliarity with Python programming language.\nMaster’s degree in Computer Science, Statistics, Mathematics, Engineering, Information Systems, or a related field.\n",
-  "description": "You will be part of the team that has a critical role in every aspect of the product, from planning to design to testing to release and support. As an essential contributor, you will be providing performance assessment, trade-offs and analysis data to the cross-functional teams to influence design and implementation choices. Actively participate in cross-functional meetings to communicate project status, highlight risks and offer mitigation strategies.\n"
  },
  {
   "title": "iPhone System Electrical Engineer",
@@ -945,21 +960,6 @@
   "description": "In this position, you will have the opportunity to work collaboratively with a group of “A” player soft-ware engineers from related but different backgrounds to make Apple Retail truly innovative. To be successful in this role, the candidate must be hands-on, proactive, talented at problem solving, have the mindset to challenge the norm and have a strong desire to learn and work towards excellence.Apple is looking for an individual that takes pride in crafting solutions to enhance product delivery by architecting and leading distributed compute platforms and application services. This engineer needs to work closely with cross-functional teams to identify potential solutions and go on to work with the engineering teams to properly test and deploy changes. Critical thinking, writing solid and clean code, planning, documenting, and communicating within the team and cross-functionally is critical to the success of the role."
  },
  {
-  "title": "Software Engineer, Data Services, IS&T Ai & Data Platforms",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200675992",
-  "postingDate": "2026年11月11日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200675992/software-engineer-data-services-is-t-ai-data-platforms",
-  "minimumQualifications": "BS or MS in Computer Science / related fields or equivalent work experience, with 3–5 years in a Site Reliability Engineering / Infrastructure focused role.\nHands-on production experience with at least one of Oracle, PostgreSQL, MongoDB, or CockroachDB, including exposure to On Call and Incident Management.\nExposure to running infrastructure with reliance on automation tooling, across Datacenter and Cloud architectures (including Alibaba Cloud/Ali Cloud and/or AWS).\nSolid troubleshooting skills, a resourceful first-principles approach to problem solving, and good technical writing habits.\nGood understanding in one or more of the following programming languages: Python, Go.",
-  "preferredQualifications": "Some operational experience with stateful services on Kubernetes (operators, StatefulSets, CSI storage).\nExposure to database-as-a-service control planes, provisioning APIs, or self-service tooling.\nExperience assisting with cross-cloud / hybrid-cloud data migrations for transactional systems.\nFamiliarity with observability concepts (SLIs/SLOs), backup, and DR practices for OLTP/distributed-SQL engines.\nProficiency in Mandarin (spoken and written), to support coordination with local Ali Cloud teams and regional vendors/partners.\nContributions to open-source database projects or internal data-platform tooling.",
-  "description": "The AiDP Data Services SRE team builds engine-agnostic platform capabilities — provisioning, backup/restore, observability, and self-service — spanning Oracle, PostgreSQL, MongoDB, and CockroachDB. This role involves supporting data migration efforts across hybrid-cloud environments with minimal downtime and guaranteed data integrity, following established runbooks and adhering to local data residency and regulatory requirements. This role requires good communication and collaboration with Core Storage teams and colleagues across a distributed team."
- },
- {
   "title": "Application Compliance Engineer",
   "team": "Software and Services",
   "teamCode": "SFTWR",
@@ -1228,21 +1228,6 @@
   "minimumQualifications": "Bachelor’s degree in Computer Science, Software Engineering, or equivalent practical experience. \n7+ years of professional experience in software development and test automation. \n5+ years of hands-on development experience in Java, including building applications/tooling with Spring Boot or equivalent frameworks. \n3+ years leading or coordinating cross-functional QA/testing initiatives across global teams. \nHands-on experience architecting automated testing frameworks for backend APIs (REST Assured, Karate, or similar) and web/mobile UI (Playwright, Selenium, Appium, XCUITest). \nExperience with enterprise integration or SAP workflow automation (e.g., Worksoft, Tosca, or equivalent). \nSolid understanding of the SDLC, STLC, test data management, and CI/CD tools (Git, Jenkins, Docker/Kubernetes). \nStrong written and verbal communication skills; ability to articulate technical risks and strategy to Senior Management and cross-functional partners.",
   "preferredQualifications": "Experience testing large-scale eCommerce or enterprise retail platforms. \nSecondary scripting skills in Python for test data manipulation, automation scripting, or tooling. \nExperience with cloud infrastructure (AWS, GCP, or Azure) for distributed test execution environments. \nExposure to messaging queues/event-driven architectures (Kafka, RabbitMQ) and microservice validation. \nFamiliarity with AI/ML-assisted testing tools and frameworks (GenAI integrations). \nTrack record of performance, load, and scalability testing in distributed environments.",
   "description": "Test Architecture & Automation Infrastructure\n\nDesign, architect, and maintain scalable, modular automated test frameworks (Java-based) for backend services, REST APIs, SAP workflows, and web/mobile applications. \nBuild and integrate automation suites into CI/CD pipelines to support continuous deployment across retail platform environments. \nDrive API testing (REST Assured/Karate), UI testing (Playwright/Selenium), mobile testing (Appium/XCUITest), and enterprise SAP automation. \nDefine end-to-end test data strategies, mock services, and environment setups for complex integration testing. \nBackend Tooling & Systems Design\n\nDesign and build custom backend test tooling, test harness applications, and execution infrastructure using Java and Spring Boot. \nArchitect solutions for multi-threaded, high-throughput test execution environments to minimize build/test cycle times. \nWork with SQL and NoSQL databases for automated test data validation and system state verification. \nMaintain clean code standards, system design documentation, and framework guides. \nCross-Functional Leadership & Quality Strategy\n\nLead and coordinate testing efforts across multiple concurrent retail projects with overlapping release schedules. \nEstablish organization-wide QA standards, testing guidelines, and automation best practices. \nCoordinate cross-functional onsite and offshore engineering activities. \nConduct risk assessments, define mitigation strategies, and present quality updates to Senior Management. \nPartner with Product Managers, Developers, and Business Stakeholders to translate complex requirements into robust test strategies. \nQuality Advocacy & Continuous Improvement\n\nAdvocate for \"shift-left\" testing practices, testability in software design, and high quality standards across teams. \nMonitor quality metrics, track automation coverage goals, and provide actionable status reports to stakeholders. \nProactively identify technical bottlenecks, environment risks, and systemic blockers."
- },
- {
-  "title": " Data Center Engineer ",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200677835",
-  "postingDate": "2026年10月30日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200677835/data-center-engineer",
-  "minimumQualifications": "Experience with DC operational tasks, including rack sizing, equipment installation and decommissioning.\nAbility to sit, stand, bend, stoop, push, pull, reach and lift as required on a continuous basis with items that can weigh up to 34 kg.\nHands-on experience with various copper and fiber cabling structures.\nExcellent communication skills, both verbally and in writing, in both Chinese and English.\nAbility to travel domestically and internationally up to 20-30% of your work schedule.",
-  "preferredQualifications": "Capable of independent problem-solving and self-motivated.\n5+ years’ experience or related experience in a data center environment.\nStrong communicator at all levels with excellent oral and written skills to a variety of audiences.\nAbility to build and grow relationships and collaborate with other teams.\nPrior experience in DC operations, supply chain, and DC construction.\nExperience with DCIM tools.\nPossess a global perspective with the ability to understand and work effectively in a culturally diverse organisation.\nAbility to manage key stakeholder interests while at the same time managing conflicting priorities and business interests.",
-  "description": "The Data Center Operations (DCO) group is looking for a Site Service Engineer. The successful candidate will be responsible for deploying and maintaining servers and supporting fixtures and infrastructure in our remote locations globally."
  },
  {
   "title": "Senior Cloud Engineer (Wallet, Payments and Commerce)",
@@ -2685,21 +2670,6 @@
   "description": "In this position, you will have the opportunity to work collaboratively with a group of “A” player software engineers from related but different backgrounds to make Apple Retail truly innovative. To be successful in this role, the candidate must be hands-on, proactive, talented at problem solving, have the mindset to challenge the norm and have a strong desire to learn and work towards excellence. \n\nApple is looking for an individual that takes pride in crafting solutions to enhance product delivery by architecting and leading distributed compute platforms and application services. This engineer needs to work closely with cross-functional teams to identify potential solutions and go on to work with the engineering teams to properly test and deploy changes. Critical thinking, writing solid and clean code, planning, documenting, and communicating within the team and cross-functionally is critical to the success of the role. Their role will include: "
  },
  {
-  "title": "IS&T Retail Senior Manager, China",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200677312",
-  "postingDate": "2026年8月18日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200677312/is-t-retail-senior-manager-china",
-  "minimumQualifications": "Proven background in leading a multi-disciplinary technology organization, including Engineering Program Management, Application Development, Quality Engineering, and Operations.\n\nExpertise operating in a highly matrixed global environment, successfully aligning cross-functional priorities without direct authority.",
-  "preferredQualifications": "Deep understanding of the Retail technology landscape and business operations.\nProficiency in driving operational excellence through automation, scalable engineering practices, and data-driven decision making.\n\nStrong foundation in organizational planning, workforce strategy, succession planning, and leadership development.\n\nExceptional executive communication skills required to build trusted partnerships with business executives and senior IS&T leaders.\n\nTrack record of owning a complex technology portfolio encompassing application lifecycle management, release management, and production operations.\n\nDemonstrated ability to ensure technology solutions meet enterprise standards for security, scalability, and regional regulatory compliance.",
-  "description": "As the IS&T Retail Senior Manager, China, you will hold a senior leadership role within APAC Retail Engineering, accountable for the overall technology execution, operational excellence, and organizational leadership of Apple Retail IS&T in China. You will provide end-to-end leadership for the China Retail technology organization, driving the successful delivery and operation of business-critical platforms that enable Apple's Retail business while ensuring alignment with APAC and worldwide IS&T strategies. Your success will be measured not only by technology delivery but by business outcomes, compliance, operational resilience, organizational capability, and long-term platform sustainability. \n\nYou will lead a multi-disciplinary organization comprising Engineering Program Management, Retail Application Engineering, Quality Engineering & Test Automation, and Retail Engineering Operations. In this role, you will define organizational priorities, develop leadership capability, allocate investments and resources, and build a high-performing engineering organization capable of delivering at scale. You will operate within a highly matrixed global environment where success depends on executive influence, trusted partnerships, sound judgment, and the ability to align multiple organizations toward common IS&T and business objectives. \n"
- },
- {
   "title": "Java Backend Engineer",
   "team": "Software and Services",
   "teamCode": "SFTWR",
@@ -2863,21 +2833,6 @@
   "minimumQualifications": "B.S. in Computer Science, Computer Engineering, or equivalent practical work experience.\n5+ years of software development experience, with a strong focus on Java, Spring, and Spring Boot as a core backend framework for microservices\nDemonstrated experience designing, building, and deploying microservices architectures.\nExperience with database modeling and entity design patterns using NoSQL MongoDB or similar databases.\nExperience designing and implementing AI agentic applications leveraging large language models (LLMs).\nPractical expertise in backend web architecture, including HTTP handling (RESTful APIs), routing, and web server configuration (e.g., Nginx, cloud load balancers).",
   "preferredQualifications": "Proficiency with Model Context Protocol (MCP) and function/tool calling patterns for autonomous agent behavior.\nStrong background in designing, building, and integrating high-performance RESTful APIs.\nAbility to write comprehensive test cases and debug complex issues to deliver quality products.\nStrong analytical skills and attention to detail for debugging, performance optimization, and scalable system design.\nFamiliarity with modern frontend technologies such as React JS is a plus.\nExcellent communication and presentation skills.\n",
   "description": "Full-Stack Engineers are versatile software developers tasked with designing, building, and maintaining infrastructure operational software applications in a fast-paced, agile engineering environment. In this role, they are responsible for various essential functions across the full stack development lifecycle, iterating quickly to deliver tools that support datacenter and infrastructure operations. AI is used extensively — not only to accelerate the engineering of these products, but also to enable end users to solve operational problems directly. Experience with AI agentic applications is essential, including multi-agent systems, MCP functions, and LLM-based tool use. \n"
- },
- {
-  "title": "Engineering Program Manager",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200677862",
-  "postingDate": "2026年8月14日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200677862/engineering-program-manager",
-  "minimumQualifications": "Bachelor’s degree in Computer Science, Information Technology, or a related field.\nStrong experience in infrastructure operations, cloud platforms, capacity planning, or technical program leadership.\nExperience coordinating cross-team planning initiatives in complex, highly scaled infrastructure environments.\nAbility to translate complex infrastructure data and analytics into strategic insights for senior leadership.\nExcellent analytical, communication, and stakeholder management skills.",
-  "preferredQualifications": "7–10+ years of experience in infrastructure operations, cloud platforms, capacity planning, or technical program leadership.\nStrong understanding of AI/ML concepts, compute infrastructure, cloud platforms, and large-scale distributed systems.\nSolid understanding of hybrid infrastructure environments spanning both physical data centers and cloud platforms.\nExperience with infrastructure planning, capacity governance, or infrastructure strategy functions.\nExperience working with infrastructure telemetry, observability platforms, or capacity analytics tools.\nExposure to AI-driven analytics or automated infrastructure planning systems.",
-  "description": "As the orchestrator of cross-functional IS and systems, you will partner with engineering, operations, security, and finance leaders to oversee complex infrastructure programs. You will also bring the executive presence required to distill complex technical programs into clear, strategic updates for senior leadership and key stakeholders.\n"
  },
  {
   "title": "2027 Apple Internship - Information Systems and Technology",
