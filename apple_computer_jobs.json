@@ -75,21 +75,6 @@
   "description": "This role requires familiarity with FATP(Final Assembly, Test and Pack) testing & processes in its supply chain. The ability to work independently, good collaboration skills, and strong communications ability both in English and Mandarin are also required.\n\nIn this role, you will design & validate FATP test stations and constantly pursue new test methods as well as labor/cost reduction and automation.\n\nYou will travel (30%~50%) to both domestic and overseas suppliers’ sites for critical tasks."
  },
  {
-  "title": "iPhone System HW Electrical Engineer-Shenzhen",
-  "team": "Hardware",
-  "teamCode": "HRDWR",
-  "category": "hw_sw",
-  "positionId": "200663743",
-  "postingDate": "2026年5月17日",
-  "locations": [
-   "Shenzhen Metro Area"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200663743/iphone-system-hw-electrical-engineer-shenzhen",
-  "minimumQualifications": "Bachelor degree in Electrical Engineering\nExcellent communication skills in both English and Mandarin \nDirect experience with one or more of the following technologies: high/low speed digital bus design, low voltage power regulation and delivery, industry standard protocols (audio and video, USB, wireless, memory bus, etc.) and their design best-practices",
-  "preferredQualifications": "Strong EE fundamentals including analog and high speed digital design\nGood understanding of DC/DC power supply\nFundamentals of Signal Integrity and Power Integrity\nLayout and signal routing experiences for rigid boards, printed flexible circuits\nStrong desire to dive deep into system level issues and drive problems to closure in a team-based environment and proactive attitude\nCurious mind and both intuitive and rigorous problem solving skills\nExcellent verbal/written English skillset and presentation skills\nProgramming skillset (Lua, Python or C) to assist hardware test and development\nAI skill is one plus",
-  "description": "In this role, you will drive next-generation iPhone hardware development from early concept through mass production. You’ll participate system integration for rigid and flexible boards, develop comprehensive test plans, and guide our contract manufacturing teams through engineering builds to ensure the highest quality."
- },
- {
   "title": "Computer Vision / Machine Learning Intern (Video Reasoning & Photography Intelligence)",
   "team": "Machine Learning and AI",
   "teamCode": "MLAI",
@@ -585,6 +570,36 @@
   "description": "You will take ownership of sophisticated characterization and debugging frameworks for Mac platforms. Operating on a global scale, your expertise will bridge the gap between initial hardware architecture and final mass production, directly optimizing the quality of Mac systems. Expect to work closely with diverse, cross-functional engineering teams, with potential travel required to support worldwide operations."
  },
  {
+  "title": "Case Management Platform Product Manager - Applied Machine Learning",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200699712",
+  "postingDate": "2026年12月15日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200699712/case-management-platform-product-manager-applied-machine-learning",
+  "minimumQualifications": "Bachelors Degree in Management, Math, Statistics, Engineering, Computer Science, Analytics, or foreign equivalent required.\n5+ yrs of experience in product / program / project management teams\nProfessional proficiency in both Mandarin and English (written and verbal)\nWorking knowledge of Alibaba Cloud (Alicloud) core services and infrastructure",
+  "preferredQualifications": "Understanding of how to build and manage product / platform strategy to deliver large-scale applications\nExperience in product management of big data platforms with AI & ML use cases\nExperience in understanding and discussing technical designs and opportunities with technical team members and partners\nExceptionally strong influence and communication skills (written and verbal), especially at the executive level\nMust be highly autonomous and comfortable working in an ambiguous, continually-changing environment\nComfortable with leading complex cross functional initiatives through influence\nAble to respond and adapt to the needs of a highly matrixed organization\nPassionate about developer and customer experience and what we can do to improve it\nDiscipline to work autonomously and independently make key decisions on products and projects\nCreativity to go beyond current processes to deliver best solution to the problem or opportunity\nInquisitiveness and a desire for continued self-improvement and development of new skills\nAbility to tell meaningful stories with data\nProficient in Keynote or PowerPoint to effectively interact, influence, and communicate at various levels of the organization",
+  "description": "Applied Machine Learning is looking for a humble and influential Product Manager who is passionate about building product strategies and leading product roadmaps. This role requires a combination of product and project management, a strong engineering background, and the ability to build collaborative relationships across various teams in Apple as well as with regional partners. As a key member of the Fraud Case Management Platform Product team, you will partner closely with data scientists, engineers, business analysts and other managers to develop and deliver exceptional products that help our organization scale efforts to further mitigate fraud, reduce risk, optimize internal operations, and improve our customer experience. You will play a vital role and be responsible for all aspects of case management product features and functionality as well as developer and user experience.\n\nYou will be expected to perform market research to understand regional requirements to drive successful implementation of the Case Management Platform on AliCloud. Based on your research, you are also expected to identify new business opportunities and implement strategic solutions that enables business stakeholders to optimize for impact, cost, resourcing, time-to-market, analytic risks and likelihood of success. You will partner with our fraud prevention teams to understand and optimize their workflows focused on preventing fraud. You will work directly with engineering teams to build out case management infrastructure and onboard new lines of business within our Alicloud instance, enhancing and scaling the case management platform in the region."
+ },
+ {
+  "title": "AI Application Engineer",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200698405",
+  "postingDate": "2026年12月15日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200698405/ai-application-engineer",
+  "minimumQualifications": "Bachelor's degree in Computer Science, Engineering, or related field with a minimum of 5+ years of relevant industry experience in AI application development, machine learning, or software engineering.\nStrong understanding of generative AI models(e.g. LLMs such as GPT, BERT) and their application in real-world solutions, such as chatbots, NLP applications, and content generation.\nExcellent software engineering skills, with expertise in modular, object-oriented design, and familiarity with industry-standard development processes. Proficiency in Python, PHP, Java, Git preferred.",
+  "preferredQualifications": "3+ years of hands-on experience developing multi-agent systems or agent-based modeling, with experience in frameworks like MAS platforms, NetLogo, or AnyLogic.\nProven experience in multi-agent coordination platforms (MCP) or related frameworks.\nHands-on experience with cloud platforms, such as AWS, Azure, GCP, with expertise in deploying and managing scalable AI Platform.\nExtensive knowledge and hands-on experience with popular LLMs, such as Gemini, Claude, and GPT, including the ability to fine-tune and optimize these models for specific use cases.\nSolid understanding of popular AI/ML frameworks(e.g. TensorFlow, PyTorch, scikit-learn) and experience with MCP tools for multi-agent coordination and AI system integration.\nCurious, self-motivated, and able to drive improvements to model evaluation pipelines and annotation programs.\nEagerness and ability to learn new skills and solve dynamic problems in an encouraging and expansive environment.\nOutstanding communication skills – both written and verbal – with experience presenting to leadership.\nComfort with ambiguity, with the ability to structure complex analysis and drive insights through data exploration and strategy research.",
+  "description": "APO BPR team is seeking a dedicated individual who is passionate about designing, implementing, and optimizing analytical solutions that deliver tangible, measurable impact within APO.   As an AI application Engineer, you will collaborate closely with data scientists, business analysts, and the development team to translate cutting-edge AI technologies into real-world applications. From understanding business requirements to deploying scalable and reliable AI solutions, you will play a key role in integrating AI into practical use cases."
+ },
+ {
   "title": "IS&T Retail Senior Manager, China",
   "team": "Software and Services",
   "teamCode": "SFTWR",
@@ -805,7 +820,7 @@
    "Shanghai"
   ],
   "link": "https://jobs.apple.com/zh-cn/details/200696582/software-engineer-data-services-is-t-ai-data-platforms",
-  "minimumQualifications": "BS or MS in Computer Science / related fields or equivalent work experience, with 3–5 years in a Site Reliability Engineering / Infrastructure focused role.\nHands-on production experience with at least one of Oracle, PostgreSQL, MongoDB, or CockroachDB, including exposure to On Call and Incident Management.\nExposure to running infrastructure with reliance on automation tooling, across Datacenter and Cloud architectures (including Alibaba Cloud/Ali Cloud and/or AWS).\nSolid troubleshooting skills, a resourceful first-principles approach to problem solving, and good technical writing habits.\nGood understanding in one or more of the following programming languages: Python, Go.",
+  "minimumQualifications": "BS or MS in Computer Science / related fields or equivalent work experience, with 3+ years in a Site Reliability Engineering/ Infrastructure focused role.\nHands-on production experience with at least one of Oracle, PostgreSQL, MongoDB, or CockroachDB, including exposure to On Call and Incident Management.\nExposure to running infrastructure with reliance on automation tooling, across Datacenter and Cloud architectures (including Alibaba Cloud/Ali Cloud and/or AWS).\nSolid troubleshooting skills, a resourceful first-principles approach to problem solving, and good technical writing habits.\nGood understanding in one or more of the following programming languages: Python, Go.",
   "preferredQualifications": "Some operational experience with stateful services on Kubernetes (operators, StatefulSets, CSI storage).\nExposure to database-as-a-service control planes, provisioning APIs, or self-service tooling.\nExperience assisting with cross-cloud / hybrid-cloud data migrations for transactional systems.\nFamiliarity with observability concepts (SLIs/SLOs), backup, and DR practices for OLTP/distributed-SQL engines.\nProficiency in Mandarin (spoken and written), to support coordination with local Ali Cloud teams and regional vendors/partners.\nContributions to open-source database projects or internal data-platform tooling.",
   "description": "The AiDP Data Services SRE team builds engine-agnostic platform capabilities — provisioning, backup/restore, observability, and self-service — spanning Oracle, PostgreSQL, MongoDB, and CockroachDB. This role involves supporting data migration efforts across hybrid-cloud environments with minimal downtime and guaranteed data integrity, following established runbooks and adhering to local data residency and regulatory requirements. This role requires good communication and collaboration with Core Storage teams and colleagues across a distributed team."
  },
@@ -3313,6 +3328,21 @@
   "minimumQualifications": "",
   "preferredQualifications": "",
   "description": "This individual will play a key role in computer vision/image processing algorithms design and development to enable display and other optical components calibration and metrology. You will work closely with cross-functional groups to ensure the success of current and future Apple display/optical products. Candidate will be responsible for,\n\n-  Specify, design and implement metrology and calibration algorithms during Apple new product introduction (NPI) process and mass production\n\n-  Develop, optimize, qualify and debug the algorithms and software\n\n-  Integrate and validate the algorithms in manufacturing test equipment\n\n-  Evaluate efficacy of the algorithms as compared to human visual inspection\n\n-  Define algorithm performance verification specs and review existing algorithms \n\n-  Collaborate with other team members to deploy the algorithms/SW to factories during the NPI process\n\n-  Analyze large amounts of NPI performance data"
+ },
+ {
+  "title": "iPhone System HW Electrical Engineer-Shenzhen",
+  "team": "Hardware",
+  "teamCode": "HRDWR",
+  "category": "hw_sw",
+  "positionId": "200699710",
+  "postingDate": "2026年12月15日",
+  "locations": [
+   "Shenzhen"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200699710/iphone-system-hw-electrical-engineer-shenzhen",
+  "minimumQualifications": "Bachelor degree in Electrical Engineering\nExcellent communication skills in both English and Mandarin \nDirect experience with one or more of the following technologies: high/low speed digital bus design, low voltage power regulation and delivery, industry standard protocols (audio and video, USB, wireless, memory bus, etc.) and their design best-practices",
+  "preferredQualifications": "Strong EE fundamentals including analog and high speed digital design\nGood understanding of DC/DC power supply\nFundamentals of Signal Integrity and Power Integrity\nLayout and signal routing experiences for rigid boards, printed flexible circuits\nStrong desire to dive deep into system level issues and drive problems to closure in a team-based environment and proactive attitude\nCurious mind and both intuitive and rigorous problem solving skills\nExcellent verbal/written English skillset and presentation skills\nProgramming skillset (Lua, Python or C) to assist hardware test and development\nExpertise in AI-driven engineering workflows is a big plus, including agentic flow development, LLM-assisted hardware debugging, and automated test/validation",
+  "description": "In this role, you will drive next-generation iPhone hardware development from early concept through mass production. You’ll participate system integration for rigid and flexible boards, develop comprehensive test plans, and guide our contract manufacturing teams through engineering builds to ensure the highest quality."
  },
  {
   "title": "Hardware Test Engineer-iPhone",
