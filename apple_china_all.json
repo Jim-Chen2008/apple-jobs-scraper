@@ -16,14 +16,14 @@
    }
   ],
   "positionId": "114438029",
-  "postingDate": "2026年12月15日",
+  "postingDate": "2026年12月16日",
   "postingTitle": "CN-Store Leader",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-15T20:06:33.565829520Z",
+  "postDateInGMT": "2026-12-16T12:09:32.125490103Z",
   "transformedPostingTitle": "cn-store-leader",
   "reqId": "PIPE-114438029",
   "managedPipelineRole": true,
@@ -56,14 +56,14 @@
    }
   ],
   "positionId": "114438255",
-  "postingDate": "2026年12月15日",
+  "postingDate": "2026年12月16日",
   "postingTitle": "CN-Senior Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-15T20:06:33.565836872Z",
+  "postDateInGMT": "2026-12-16T12:09:32.125497922Z",
   "transformedPostingTitle": "cn-senior-manager",
   "reqId": "PIPE-114438255",
   "managedPipelineRole": true,
@@ -96,14 +96,14 @@
    }
   ],
   "positionId": "114438027",
-  "postingDate": "2026年12月15日",
+  "postingDate": "2026年12月16日",
   "postingTitle": "CN-Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-15T20:06:33.565838464Z",
+  "postDateInGMT": "2026-12-16T12:09:32.125499506Z",
   "transformedPostingTitle": "cn-manager",
   "reqId": "PIPE-114438027",
   "managedPipelineRole": true,
@@ -136,14 +136,14 @@
    }
   ],
   "positionId": "114438030",
-  "postingDate": "2026年12月15日",
+  "postingDate": "2026年12月16日",
   "postingTitle": "CN-Specialist",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-15T20:06:33.565839875Z",
+  "postDateInGMT": "2026-12-16T12:09:32.125500917Z",
   "transformedPostingTitle": "cn-specialist",
   "reqId": "PIPE-114438030",
   "managedPipelineRole": true,
@@ -600,6 +600,86 @@
   "postExternal": true
  },
  {
+  "id": "200677593-0351",
+  "jobSummary": "Imagine what you could do here. At Apple, new ideas have a way of becoming great products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.\n\nDo you love taking on big challenges without precedent? Do you possess a deep knowledge of the legal field and a passion for innovation? As a part of our Legal group, you’ll help uphold Apple’s high ethical and corporate standards, as well as defend our intellectual property by providing legal support for all our products and businesses globally. Working for a company that invents entire categories and industries means you’ll be challenged to creatively apply your deep legal expertise to rare and often unexplored aspects of the law. An exciting position that is critical to the successful launch of new Apple products awaits you. \n\nThis is an extraordinary opportunity to join Apple’s Global Export and Sanctions Compliance (GESC) team. Join the Apple GESC organization and make a positive impact on a company world renowned for its impressive lineup of products and technology, including the Apple Watch, iPhone, iPad, iPod, the Mac and iTunes. At Apple, you’ll share in a commitment to excellence by collaborating with extraordinary managers, all with one unified vision – creating innovative products that delight customers. We do this by hiring quality individuals with integrity, personal accountability, commit to excellence, proactive thinking, and who are team players. If you exemplify our values and want to be part of something big, contact us today.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-BJS",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Beijing",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200677593",
+  "postingDate": "2026年12月16日",
+  "postingTitle": "China Export Compliance Program Manager ",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-16T11:00:51.230Z",
+  "transformedPostingTitle": "china-export-compliance-program-manager",
+  "reqId": "200677593-0351",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Corporate Functions",
+   "teamID": "teamsAndSubTeams-CORSV",
+   "teamCode": "CORSV"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200677593",
+  "isMultiLocation": true,
+  "postExternal": true
+ },
+ {
+  "id": "200699991-0351",
+  "jobSummary": "We build the foundation models behind intelligent experiences across Apple products. They range from large server models to efficient on-device models and run on hardware from Apple silicon to large-scale clusters. How good these models get depends on the data they learn from and on how well we measure them.\n\nWe are looking for research engineers and scientists to work on training data and model evaluation across pre-training, mid-training, and post-training. You will build the data that trains our models and the evaluations that measure them, and use evaluation results to decide what data to build next. We are hiring at early-career, senior, and staff levels.\n",
+  "locations": [
+   {
+    "postLocationId": "postLocation-BJS",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Beijing",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200699991",
+  "postingDate": "2026年12月16日",
+  "postingTitle": "Research Engineer / Scientist - Training Data & Evaluation, Apple Foundation Models",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-16T03:20:32.372Z",
+  "transformedPostingTitle": "research-engineer-scientist-training-data-evaluation-apple-foundation-models",
+  "reqId": "200699991-0351",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Machine Learning and AI",
+   "teamID": "teamsAndSubTeams-MLAI",
+   "teamCode": "MLAI"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200699991",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
   "id": "200697411-0351",
   "jobSummary": "Join Apple's China Vision Lab to build the next generation of multimodal intelligence for video and photography. As an intern, you will work on models that understand, reason about, and help people capture their moments, from long-form video comprehension to intelligent photo capture and curation, with the potential to reach over a billion Apple devices.",
   "locations": [
@@ -916,86 +996,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200694682",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200694029-0351",
-  "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to develop a culture where everyone belongs and is inspired to do their best work.  \n\nPeople here at Apple don't just build products; we craft the kind of wonder that's revolutionized entire industries. It's the diversity of those people and their ideas that inspire the innovation that runs through everything we do, from extraordinary technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it.  \n\nImagine a future where artificial intelligence doesn't just support our sales teams, but fundamentally rewires how they operate. We are looking for a visionary and decisive Organizational Design Lead to pioneer our transition into an \"AI-Native\" sales organization. In this role, you will dismantle traditional sales silos, re-architect the entire workflow around AI Agents, and design a modern network driven by empowered full-cycle experts.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-BJS",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Beijing",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200694029",
-  "postingDate": "2026年11月09日",
-  "postingTitle": "Organizational Design Lead, AI-Native Sales Transformation",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-11-09T09:12:07.082Z",
-  "transformedPostingTitle": "organizational-design-lead-ai-native-sales-transformation",
-  "reqId": "200694029-0351",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Sales and Business Development",
-   "teamID": "teamsAndSubTeams-SLDEV",
-   "teamCode": "SLDEV"
-  },
-  "type": "PIPE",
-  "homeOffice": false,
-  "jobPositionId": "PIPE-200694029",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200694030-0351",
-  "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to develop a culture where everyone belongs and is inspired to do their best work.  \n\nPeople here at Apple don't just build products; we craft the kind of wonder that's revolutionized entire industries. It's the diversity of those people and their ideas that inspire the innovation that runs through everything we do, from extraordinary technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it.  \n\nIn this role, you will be the frontline architect and execution engine driving our transition to an AI-native sales organization. Working closely with the Organizational Design Lead, you will bridge strategic blueprints with daily commercial reality—translating human-AI collaboration frameworks into standardized, repeatable sales operations. You will spend time on the ground with sales teams, running agile pilots, designing practical SOPs, and enabling sales to become truly empowered, full-cycle experts.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-BJS",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Beijing",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200694030",
-  "postingDate": "2026年11月09日",
-  "postingTitle": "Sales Process & AI Enablement Specialist",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-11-09T09:11:45.729Z",
-  "transformedPostingTitle": "sales-process-ai-enablement-specialist",
-  "reqId": "200694030-0351",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Sales and Business Development",
-   "teamID": "teamsAndSubTeams-SLDEV",
-   "teamCode": "SLDEV"
-  },
-  "type": "PIPE",
-  "homeOffice": false,
-  "jobPositionId": "PIPE-200694030",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -1417,14 +1417,14 @@
   ],
   "positionId": "200687886",
   "postingDate": "2026年10月08日",
-  "postingTitle": "Senior Machine Learning Engineer",
+  "postingTitle": "Senior Machine Learning Engineer - LLM/Agentic AI",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
   "postDateInGMT": "2026-10-08T17:22:56.122Z",
-  "transformedPostingTitle": "senior-machine-learning-engineer",
+  "transformedPostingTitle": "senior-machine-learning-engineer-llm-agentic-ai",
   "reqId": "200687886-0351",
   "managedPipelineRole": false,
   "standardWeeklyHours": 40,
@@ -3160,6 +3160,86 @@
   "postExternal": true
  },
  {
+  "id": "200690656-3715",
+  "jobSummary": "At Apple, new ideas have a way of quickly becoming extraordinary products, services and customer experiences. Sound is an essential and compelling facet of the customer experience. Apple has assembled a world-class Acoustics team that enables our customers to experience music with delight, communicate with clarity and appreciate our products without disturbance from noise. In Apple Acoustics we work with obsessive attention to detail, directly contributing to products that ship to millions of people around the world. \n\nAudio System Tuning team is looking for an Acoustics Test Engineer to ensure the correct marriage between audio software and acoustic hardware in Apple’s HW devices. The successful candidate will be responsible for all Acoustics Validation in various iOS, OSX and Wireless device products, including those affecting speech in Telephony and FaceTime applications.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200690656",
+  "postingDate": "2026年12月16日",
+  "postingTitle": "Acoustics Test Engineer",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-16T09:01:11.853Z",
+  "transformedPostingTitle": "acoustics-test-engineer",
+  "reqId": "200690656-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Hardware",
+   "teamID": "teamsAndSubTeams-HRDWR",
+   "teamCode": "HRDWR"
+  },
+  "type": "PIPE",
+  "homeOffice": false,
+  "jobPositionId": "PIPE-200690656",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200699815-3715",
+  "jobSummary": "Here in the Apple Store Online team, we are responsible for Apple’s largest store. Our main goal is to deliver a magnificent, personal digital experience where customers can shop, buy and learn everything Apple, wherever they are. Each customer should feel like they are our only customer and our job is to set the bar for the experience they receive. To run such an extraordinary store, it takes extraordinary people, and we are looking for someone to help us do extraordinary things.\n\nWe're searching for a dynamic, highly motivated function lead with phenomenal ideas and a real passion for livestream to lead the Retail Customer Care (RCC) livestream team. This leader will directly oversee Livestream Host, Content Writing, Demo Creation and Moderation functions, and partner with groups across Apple to deliver outstanding livestream customer experience. The position requires leadership, people development, and tactical execution of new and existing programs. As a member of the RCC leadership team, the individual will require strong cross-functional leadership skills and a demonstrated track record of aiming for excellence in the area of Customer Experience.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200699815",
+  "postingDate": "2026年12月16日",
+  "postingTitle": "Livestream Functional Lead - Retail Customer Care",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-16T02:57:41.296Z",
+  "transformedPostingTitle": "livestream-functional-lead-retail-customer-care",
+  "reqId": "200699815-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Support and Service",
+   "teamID": "teamsAndSubTeams-CUST",
+   "teamCode": "CUST"
+  },
+  "type": "PIPE",
+  "homeOffice": false,
+  "jobPositionId": "PIPE-200699815",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
   "id": "200699235-3715",
   "jobSummary": "Imagine what you could do here. At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it. \n\nActing as a key interface among Worldwide Operations Team, strategic suppliers and contract manufacturers, APO GSSM is responsible for managing strategic and tactical initiatives of the Apple supply chain. This role will focus on a specific commodity and will play a critical role in the overall success of the Apple Operation.",
   "locations": [
@@ -4436,46 +4516,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200688403",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200698057-3715",
-  "jobSummary": "Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nAs a Manager at an Apple Store, you lead, coach, and develop a team who delivers exceptional customer experiences. You prioritize actively participating in customer interactions with team members throughout the store to achieve performance goals and business priorities.\n\nA Manager is responsible for driving the performance of key goals within assigned areas of the store, in addition to company priorities. You work alongside and collaborate with others to execute strategy and deliver on Apple’s goals. You drive employee engagement and own the day-to-day experience of team members.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200698057",
-  "postingDate": "2026年12月05日",
-  "postingTitle": "CN-Manager",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-12-05T08:19:21.520Z",
-  "transformedPostingTitle": "cn-manager",
-  "reqId": "200698057-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Apple Retail",
-   "teamID": "teamsAndSubTeams-APPST",
-   "teamCode": "APPST"
-  },
-  "type": "PIPE",
-  "homeOffice": false,
-  "jobPositionId": "PIPE-200698057",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -9600,46 +9640,6 @@
   "postExternal": true
  },
  {
-  "id": "200687877-3715",
-  "jobSummary": "Imagine what you could do here. At Apple, new ideas have a way of becoming outstanding products, services, and customer experiences very quickly. Bring passion and dedication to your job, and there's no telling what you could accomplish.\n\nApple's Strategic Data Solutions (SDS) team is looking for a hardworking individual who is passionate about crafting, implementing, and operating analytical solutions that have a direct and measurable impact on Apple and its customers.\n\nAs an SDS Machine Learning Engineer, you will employ predictive modeling and statistical analyses to build end-to-end solutions for improving security, fraud prevention, and operational efficiency across the company, from manufacturing to fulfillment to apps and services.\n\nApple's dedication to customer privacy, the adversarial nature of fraud, and the enormous scale of the business present exciting challenges to traditional machine learning and data science techniques. On this team, we will push the limits of existing data science methods while delivering tangible business value!\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200687877",
-  "postingDate": "2026年10月14日",
-  "postingTitle": "Machine Learning Engineer - Strategic Data Solutions (Retail Fraud)",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-10-14T02:43:57.775Z",
-  "transformedPostingTitle": "machine-learning-engineer-strategic-data-solutions-retail-fraud",
-  "reqId": "200687877-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Corporate Functions",
-   "teamID": "teamsAndSubTeams-CORSV",
-   "teamCode": "CORSV"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200687877",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200687876-3715",
   "jobSummary": "Imagine what you could do here. At Apple, new ideas have a way of becoming outstanding products, services, and customer experiences very quickly. Bring passion and dedication to your job, and there's no telling what you could accomplish.\n\nApple's Strategic Data Solutions (SDS) team is looking for a hardworking individual who is passionate about crafting, implementing, and operating analytical solutions that have a direct and measurable impact on Apple and its customers.\n\nAs an SDS Machine Learning Engineer, you will employ predictive modeling and statistical analyses to build end-to-end solutions for improving security, fraud prevention, and operational efficiency across the company, from manufacturing to fulfillment to apps and services.\n\nApple's dedication to customer privacy, the adversarial nature of fraud, and the enormous scale of the business present exciting challenges to traditional machine learning and data science techniques. On this team, we will push the limits of existing data science methods while delivering tangible business value!\n",
   "locations": [
@@ -9917,46 +9917,6 @@
   "homeOffice": false,
   "jobPositionId": "PIPE-200688427",
   "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200688121-3715",
-  "jobSummary": "At Apple, new ideas have a way of quickly becoming extraordinary products, services and customer experiences. Sound is an essential and compelling facet of the customer experience - Apple has assembled a world-class Acoustics team that enables our customers to experience music with delight, communicate with clarity and appreciate our products without disturbance from noise. In Apple Acoustics we work with obsessive attention to detail, directly contributing to products that ship to millions of people around the world. \n\nOur Noise & Vibration team contributes to hardware design, validation, and troubleshooting to minimize distracting audible noises and optimize their sound quality. We are a diverse team of acoustics and vibration experts, accomplished listeners, and creative problem solvers. We work daily with multifunctional teams on innovative solutions to complex engineering challenges. We are looking for a Noise & Vibration Engineer to join our team based in Shenzhen, China.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200688121",
-  "postingDate": "2026年10月12日",
-  "postingTitle": "Noise & Vibration Engineer",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-10-12T03:01:45.812Z",
-  "transformedPostingTitle": "noise-vibration-engineer",
-  "reqId": "200688121-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Hardware",
-   "teamID": "teamsAndSubTeams-HRDWR",
-   "teamCode": "HRDWR"
-  },
-  "type": "PIPE",
-  "homeOffice": false,
-  "jobPositionId": "PIPE-200688121",
-  "isMultiLocation": true,
   "postExternal": true
  },
  {
@@ -12680,46 +12640,6 @@
   "postExternal": true
  },
  {
-  "id": "200681772-3715",
-  "jobSummary": "Finance Transformation Office (FTO) drives the technology solutions that enable Apple’s global growth and the expansion of our products and services. We champion compliance, cross-functional alignment, and on-time delivery with uncompromising quality and integrity. As a global team driving the Finance track for cross-functional initiatives, ranging from GEO expansion and new products to compliance, we bring together Program Managers, Test Leads, Instructional Designers, and Change Leads to move work forward for Finance. \n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200681772",
-  "postingDate": "2026年9月13日",
-  "postingTitle": "Finance Transformation Office Test Lead - Apple Finance",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-13T15:57:57.432Z",
-  "transformedPostingTitle": "finance-transformation-office-test-lead-apple-finance",
-  "reqId": "200681772-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Corporate Functions",
-   "teamID": "teamsAndSubTeams-CORSV",
-   "teamCode": "CORSV"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200681772",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200681409-3715",
   "jobSummary": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. The people here at Apple don’t just build products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, you will help us leave the world better than we found it!\n",
   "locations": [
@@ -13076,46 +12996,6 @@
   "type": "PIPE",
   "homeOffice": false,
   "jobPositionId": "PIPE-200681908",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200681149-3715",
-  "jobSummary": "Imagine what you could do here. At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it. \n\nActing as a key interface among Worldwide Operations Team, strategic suppliers and contract manufacturers, APO GSSM is responsible for managing strategic and tactical initiatives of the Apple supply chain. This role will focus on a specific commodity and will play a critical role in the overall success of the Apple Operation.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200681149",
-  "postingDate": "2026年9月08日",
-  "postingTitle": "Global Sourcing and Supply Manager",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-08T05:23:20.754Z",
-  "transformedPostingTitle": "global-sourcing-and-supply-manager",
-  "reqId": "200681149-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Operations and Supply Chain",
-   "teamID": "teamsAndSubTeams-OPMFG",
-   "teamCode": "OPMFG"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200681149",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -15076,46 +14956,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200677811",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200677848-3715",
-  "jobSummary": "Imagine what you could do here. At Apple, new ideas have a way of becoming phenomenal products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. The Infrastructure Software Development team is looking for a passionate, self-motivated and hard-working engineer to be part of a diverse, fast paced and high-energy team. You will design and implement features in applications that enable Network and Data Center operation teams to work effortlessly. You will chip in to key and innovative technology which supports major Apple applications, with all the scalability and high-availability requirements that entails. Collaborating with other group’s to lead and deliver elite products in an exciting rapidly changing environment.\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200677848",
-  "postingDate": "2026年8月14日",
-  "postingTitle": "Full Stack Software Engineer, Infrastructure Services ",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-14T17:01:55.090Z",
-  "transformedPostingTitle": "full-stack-software-engineer-infrastructure-services",
-  "reqId": "200677848-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200677848",
   "isMultiLocation": false,
   "postExternal": true
  },
