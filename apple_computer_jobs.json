@@ -75,6 +75,21 @@
   "description": "This role requires familiarity with FATP(Final Assembly, Test and Pack) testing & processes in its supply chain. The ability to work independently, good collaboration skills, and strong communications ability both in English and Mandarin are also required.\n\nIn this role, you will design & validate FATP test stations and constantly pursue new test methods as well as labor/cost reduction and automation.\n\nYou will travel (30%~50%) to both domestic and overseas suppliers’ sites for critical tasks."
  },
  {
+  "title": "AIML Resident - Global Siri",
+  "team": "Machine Learning and AI",
+  "teamCode": "MLAI",
+  "category": "core",
+  "positionId": "200700464",
+  "postingDate": "2026年12月17日",
+  "locations": [
+   "Beijing"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200700464/aiml-resident-global-siri",
+  "minimumQualifications": "Proficiency in a programming language such as Python, Objective-C, C++, Swift, and/or R. Candidates should have experience completing a moderate-sized software project\n\nDemonstrated ability to connect and collaborate with others\n\nGraduate degree in a STEM field or equivalent industry experience in software engineering\n\nApple’s AIML residency is a one-year program starting in August 2027. Residents must be available to work full-time (40 hours/week) August 23, 2027 - August 18, 2028. Additionally, applicants who are currently enrolled in a degree program must graduate before this program commences on August 23, 2027",
+  "preferredQualifications": "Ideal candidates will also have academic, research, or industry experience in one of the following: Data mining, Large Language Models, Agent Modeling, Machine Learning & ML Research, Natural Language Processing, and Information retrieval. Thesis, capstone project, internship, co-op, and/or industry experience in these fields will qualify.\n\nWe encourage you to submit a cover letter as part of your application explaining: What are your research interests? How do they apply to the specific Residency position you applied to? Why would you like to join the AIML residency program broadly?\n\nAPPLICATION DEADLINE: FEBRUARY 28, 2027",
+  "description": "Apple’s AIML Residency is a year-long program inviting experts in various fields to apply their own domain expertise to innovate and build revolutionary machine learning and AI-based products and experiences. As AI-based solutions spread across fields, the need for domain experts to understand machine learning and apply their expertise in ML settings grows.\n\nResidents will have the opportunity to attend ML and AI courses, learn from an Apple mentor closely involved in their program, collaborate with fellow residents, gain hands-on experience working on high-impact projects, publish in premier academic conferences, and partner with Apple teams across hardware, software, and services.\n\nAdvances in Natural Language Processing and Machine Learning have significantly influenced Apple’s core products, such as Siri and Apple Intelligence. A compelling research avenue lies in enhancing the generalization of small-scale LLM adapters to enable efficient and robust on-device intelligence."
+ },
+ {
   "title": "Research Engineer / Scientist - Training Data & Evaluation, Apple Foundation Models",
   "team": "Machine Learning and AI",
   "teamCode": "MLAI",
@@ -225,7 +240,7 @@
   "description": "As a Siri Quality Engineer, you will work at the intersection of AI, speech/language technologies, and customer experience. Your key responsibilities include:\n\n"
  },
  {
-  "title": "Machine Learning Research Intern",
+  "title": "Machine Learning Research Intern - LLM",
   "team": "Machine Learning and AI",
   "teamCode": "MLAI",
   "category": "core",
@@ -234,7 +249,7 @@
   "locations": [
    "Beijing"
   ],
-  "link": "https://jobs.apple.com/zh-cn/details/200691169/machine-learning-research-intern",
+  "link": "https://jobs.apple.com/zh-cn/details/200691169/machine-learning-research-intern-llm",
   "minimumQualifications": "Currently pursuing or recently completed a PhD or Master’s degree (or equivalent experience) in Machine Learning, Computer Science, Data Science, Statistics, Human-Computer Interaction, Natural Language Processing, or a related field.\nStrong foundation in one or more of the following areas:\nMachine Learning fundamentals, including Deep Learning, Reinforcement Learning, Unsupervised and Self-Supervised Learning, on-device ML and related areas.\nSpeech and Natural Language Processing, including Speech Recognition, Text-to-Speech, Conversational and Multimodal Interaction, Machine Translation, Information Retrieval, Knowledge Graphs, or Computational Linguistics.\nDemonstrated research ability through publications, preprints, or technical reports.\nStrong programming skills in Python, C/C++, CUDA, or other GPGPU programming environments.\nExperience with modern ML frameworks such as PyTorch or TensorFlow.\nExcellent written and verbal communication skills.\nPreference for a 5 to 6-month internship duration between Oct 1, 2026, and Sep 30, 2027.\n",
   "preferredQualifications": "Applied ML Expertise: Experience developing high-quality ML solutions with strong attention to scientific rigor, robustness, and user privacy.\nProduct Mindset: Passion for translating research into impactful, user-centric products.\nCollaborative and Creative: Ability to work effectively in cross-functional teams while contributing innovative ideas.\nAdaptability: Comfort working in a fast-paced environment, balancing research exploration with product-driven timelines.",
   "description": "As a Machine Learning Research Intern:\n1. you will:Conduct research and develop novel machine learning methods to address complex technical challenges that directly impact Apple products and Apple Intelligence features.\n2. Collaborate with cross-functional teams across research, engineering, and product to transfer and deploy AI/ML solutions\n3. Receive technical mentorship and guidance, and contribute to research artifacts such as technical reports, publications, and conference presentations."
@@ -583,6 +598,21 @@
   "minimumQualifications": "Bachelor’s or Master’s Degree in EE related majors\nMust have hands-on EE lab experience, be familiar with lab equipments like oscilloscope, power source, E-load, TDR etc., aware of EE lab activities such as board/system bring up or issue debug, and sensitive to circuit behaviors.\nProgramming or scripting skills (e.g., Python, Shell) to automate laboratory setups, program test instruments, parse engineering data, and streamline repetitive tasks.\nMust have a proven understanding of EE knowledge in at least one of below fields: power design, EMC, signal/power integrity, industry standard protocols (DP, USB, I2C/SPI, SDIO, SPMI etc.)\nOutstanding interpersonal skills in both English and Chinese.",
   "preferredQualifications": "Direct experience in high volume consumer electronics like smart phone, laptops, drones, wearable devices etc.\nFamiliarity with building and deploying web tools. Knowledge of databases (e.g., SQLite, PostgreSQL) and web frameworks (e.g., Django, Flask, React) is a strong plus.\nExperience leveraging AI tools and frameworks (e.g., LLMs, machine learning algorithms) to automate tasks, analyze engineering data, or enhance daily workflows.\nHighly proactive, with the ability to drive tasks independently and adapt quickly to fast-moving project schedules.\nStrong leadership and team collaboration spirit to drive test coverage enhancements and test method optimization.",
   "description": "You will take ownership of sophisticated characterization and debugging frameworks for Mac platforms. Operating on a global scale, your expertise will bridge the gap between initial hardware architecture and final mass production, directly optimizing the quality of Mac systems. Expect to work closely with diverse, cross-functional engineering teams, with potential travel required to support worldwide operations."
+ },
+ {
+  "title": "AI Developer Intern - LLM",
+  "team": "Operations and Supply Chain",
+  "teamCode": "OPMFG",
+  "category": "data",
+  "positionId": "200698698",
+  "postingDate": "2026年12月17日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200698698/ai-developer-intern-llm",
+  "minimumQualifications": "MS or PhD student in Computer Science, Mathematics, Physics, or Electronics/Electrical Engineering, with solid knowledge in large language model (LLM) and related application techniques (e.g., context engineering / RAG / Agent/ etc.)\n\nExperienced in python programming and LLM-augmented application / solution development. \n\nGood communication skills with proficient spoken and written in both English and Chinese.\n",
+  "preferredQualifications": "Excellent analytical skills, capability to solve problems in innovative and flexible ways.\n\nAspiration and experience in quickly picking up domain knowledge, exploring, designing and implementing LLM solutions to solve realistic problems.\n\nProven experience in Python programming and system integration. Familiar with popular LLM application development framework like Lang Chain, LIamaIndex, etc.\n\nExcellent skills in demonstration and fast prototyping based on iterative feedback of stakeholders.\n\n",
+  "description": "Have engineering knowledge on manufacturing operation issue data\n\nDesign, development and performance evaluation of automatic manufacturing operation issue report generation system\n\nSkilled in methodology innovation in LLM-based applications\n\n"
  },
  {
   "title": "Case Management Platform Product Manager - Applied Machine Learning",
@@ -1798,21 +1828,6 @@
   "minimumQualifications": "5+ years in a senior software engineering role.\n2+ years of working with the Ruby on Rails framework and Ruby as a core language\nAPIs — expert knowledge of API design and interface technologies (JSON, ProtoBuf, REST, RPC, XML, etc.).\nFront End and Databases — expert knowledge of front-end development (HTML, CSS,\nJavaScript, React) and database design and queries (PostgreSQL, MySQL, etc.).\nGenAI — expert knowledge of integrating AI into development workflows.",
   "preferredQualifications": "Testing, CI, and DevOps — working knowledge of integrated testing frameworks (RSpec, MiniTest), CI suites (CircleCI, Jenkins), and DevOps and AWS infrastructure.\nGoLang and Java — expert knowledge of GoLang, Java, or a similar compiled, high-concurrency, lower-level language (Erlang, C++, Rust, etc.).\nAnalytical, Problem Solving, and Communication Skills — excellent analytical, problem-solving, and communication skills, including cross-functional collaboration and relationship building.",
   "description": "We are seeking a Senior Software Engineer responsible for the development and design of web applications and components across both front-end (GUI) and backend. You will design, code, test, and implement websites and applications for internal or external use, and troubleshoot issues around performance, response times, capacity, and system limitations. You’ll  collaborate with internal business partners, internal technology resources (database, system,  networking), and ensure data quality, integrity, and consistency across the organization."
- },
- {
-  "title": "Wireless Silicon Debug and Characterization Engineering Manager",
-  "team": "Hardware",
-  "teamCode": "HRDWR",
-  "category": "hw_sw",
-  "positionId": "200686355",
-  "postingDate": "2026年10月04日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200686355/wireless-silicon-debug-and-characterization-engineering-manager",
-  "minimumQualifications": "Bachelor's degree in Electrical Engineering or a related field, and 10+ years of relevant industry experience.\nExperience leading engineers or technical teams.\nExperience in wireless system design, integration, or bring-up of wireless silicon.\nExperience in RF test development, hands-on debug, performance characterization, and reporting.\nExperience with RF, PLL, and wireless system measurements (e.g., IP3, NF, ACPR, phase noise, lock time) using network analyzers, spectrum analyzers, vector signal analyzers, and signal generators.\nExperience writing scripts in Python, Perl, TCL, C++, or similar languages to automate test equipment and data analysis.\nProficiency in Mandarin and English.",
-  "preferredQualifications": "MS or PhD in Electrical Engineering or Computer Engineering.\nExperience bringing up radio calibration algorithms such as power control, IQ imbalance, LO leakage, or TSSI.\nKnowledge of wireless communication protocols (802.11a/b/g/n/ac/ax/be, Bluetooth, or UWB) at the MAC/PHY level.\nExperience with embedded firmware (C, ARM CPUs, RTOS), including low-level drivers, diagnostics, and manufacturing test software.\nAbility to bring engineers from different disciplines together to solve cross-layer problems as one team.\nAbility to communicate complex technical findings clearly, in writing and in person, to cross-functional teams across time zones.\nTrack record of developing engineers' technical skills and growing team capability.\nAbility to balance hands-on technical work with team leadership and shifting priorities.",
-  "description": "You'll lead a team that brings up, characterizes, debugs, calibrates, and trims wireless SoCs from first silicon through mass production. The team solves problems that span PHY algorithms, RF circuits, firmware, and test setup. When module or system production issues involve the wireless SoC, the team provides silicon-level root-cause analysis to the manufacturing support teams."
  },
  {
   "title": "Senior Services Compliance Manager",

@@ -16,14 +16,14 @@
    }
   ],
   "positionId": "114438029",
-  "postingDate": "2026年12月16日",
+  "postingDate": "2026年12月17日",
   "postingTitle": "CN-Store Leader",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-16T12:09:32.125490103Z",
+  "postDateInGMT": "2026-12-17T06:57:57.858373957Z",
   "transformedPostingTitle": "cn-store-leader",
   "reqId": "PIPE-114438029",
   "managedPipelineRole": true,
@@ -56,14 +56,14 @@
    }
   ],
   "positionId": "114438255",
-  "postingDate": "2026年12月16日",
+  "postingDate": "2026年12月17日",
   "postingTitle": "CN-Senior Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-16T12:09:32.125497922Z",
+  "postDateInGMT": "2026-12-17T06:57:57.858382268Z",
   "transformedPostingTitle": "cn-senior-manager",
   "reqId": "PIPE-114438255",
   "managedPipelineRole": true,
@@ -96,14 +96,14 @@
    }
   ],
   "positionId": "114438027",
-  "postingDate": "2026年12月16日",
+  "postingDate": "2026年12月17日",
   "postingTitle": "CN-Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-16T12:09:32.125499506Z",
+  "postDateInGMT": "2026-12-17T06:57:57.858383934Z",
   "transformedPostingTitle": "cn-manager",
   "reqId": "PIPE-114438027",
   "managedPipelineRole": true,
@@ -136,14 +136,14 @@
    }
   ],
   "positionId": "114438030",
-  "postingDate": "2026年12月16日",
+  "postingDate": "2026年12月17日",
   "postingTitle": "CN-Specialist",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-16T12:09:32.125500917Z",
+  "postDateInGMT": "2026-12-17T06:57:57.858385493Z",
   "transformedPostingTitle": "cn-specialist",
   "reqId": "PIPE-114438030",
   "managedPipelineRole": true,
@@ -596,6 +596,46 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200662470",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200700464-0351",
+  "jobSummary": "Imagine what you could do here! At Apple, great ideas have a way of becoming great products, services, and customer experiences very quickly. Combining groundbreaking machine learning research with next-generation hardware, our teams take user experiences to the next level.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-BJS",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Beijing",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200700464",
+  "postingDate": "2026年12月17日",
+  "postingTitle": "AIML Resident - Global Siri",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-17T00:22:52.619Z",
+  "transformedPostingTitle": "aiml-resident-global-siri",
+  "reqId": "200700464-0351",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Machine Learning and AI",
+   "teamID": "teamsAndSubTeams-MLAI",
+   "teamCode": "MLAI"
+  },
+  "type": "PIPE",
+  "homeOffice": false,
+  "jobPositionId": "PIPE-200700464",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -1097,14 +1137,14 @@
   ],
   "positionId": "200691169",
   "postingDate": "2026年10月23日",
-  "postingTitle": "Machine Learning Research Intern",
+  "postingTitle": "Machine Learning Research Intern - LLM",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
   "postDateInGMT": "2026-10-23T16:50:00.939Z",
-  "transformedPostingTitle": "machine-learning-research-intern",
+  "transformedPostingTitle": "machine-learning-research-intern-llm",
   "reqId": "200691169-0351",
   "managedPipelineRole": false,
   "standardWeeklyHours": 40,
@@ -1401,7 +1441,7 @@
  },
  {
   "id": "200687886-0351",
-  "jobSummary": "Join the Siri team at Apple! Build and contribute to a product and company that is building products, personal devices, and software designed to enrich people's lives. Work on building and advancing the world's most popular intelligent assistant that helps millions of people get things done — just by asking.\n\nGlobal Siri works to bring Siri to the next level of intelligence and capability across all languages and markets. We build machine learning models, systems, and software that understand the intents of hundreds of millions of users and their billions of requests to Siri on Apple devices such as iPhone, iPad, Apple Watch, Mac, AirPods, HomePod, Vision Pro, and Apple TV. On the Global Siri team, we develop ML models and algorithms for both on-device and server-side applications, ultimately delivering product-critical models that surprise and delight customers around the world in the languages they speak. We build high-efficiency on-device Large Language Models and advanced parameter-efficient fine-tuning technologies that deliver personal, contextual, and highly private user experiences at scale. We are seeking an experienced and technically deep Machine Learning Engineer to lead the modeling, adaptation, and engineering optimization of on-device models that power features used by hundreds of millions of people worldwide.",
+  "jobSummary": "Join the Siri team at Apple! Build and contribute to a product and company that is building products, personal devices, and software designed to enrich people's lives. Work on building and advancing the world's most popular intelligent assistant that helps millions of people get things done — just by asking\n\nGlobal Siri works to bring Siri to the next level of intelligence and capability across all languages and markets. We build machine learning models, systems, and software that understand the intents of hundreds of millions of users and their billions of requests to Siri on Apple devices such as iPhone, iPad, Apple Watch, Mac, AirPods, HomePod, Vision Pro, and Apple TV. On the Global Siri team, we develop ML models and algorithms for both on-device and server-side applications, ultimately delivering product-critical models that surprise and delight customers around the world in the languages they speak. We build high-efficiency on-device Large Language Models and advanced parameter-efficient fine-tuning technologies that deliver personal, contextual, and highly private user experiences at scale. We are seeking an experienced and technically deep Machine Learning Engineer to lead the modeling, adaptation, and engineering optimization of on-device models that power features used by hundreds of millions of people worldwide.",
   "locations": [
    {
     "postLocationId": "postLocation-BJS",
@@ -3157,6 +3197,166 @@
   "homeOffice": false,
   "jobPositionId": "PIPE-200628625",
   "isMultiLocation": true,
+  "postExternal": true
+ },
+ {
+  "id": "200697888-3715",
+  "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nWe’re a diverse collective of thinkers and doers, continuously reimagining our products and practices to help people do what they love in new ways. That innovation is inspired by a shared commitment to great work — and to each other. Because learning from the people here means we’re learning from the best. Retail Operations creates the tools and programs that empower our teams to provide, a one of a kind, only at Apple experience. We do this by obsessing over the employee and customer experience, and driving a global strategy that sets the bar. \n\nThe Ownership Operations team helps enable customers receive an extraordinary experience each time they engage with Apple Retail Business Teams; through optimisation and efficient process implementation. The scope of responsibilities of the team includes ownership and backstage initiatives, commercial performance, small/medium business operations, store operations field leadership, and readiness for campaigns and new product introductions.  \n\nWe are seeking a dedicated professional passionate about driving operational excellence to elevate both team performance and the customer experience. In this cross-functional role you will partner closely with field and business support teams leveraging strong collaboration, critical thinking, and problem-solving skills to deliver high quality results.\n",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200697888",
+  "postingDate": "2026年12月17日",
+  "postingTitle": "SMB Business Analyst",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-17T06:16:49.597Z",
+  "transformedPostingTitle": "smb-business-analyst",
+  "reqId": "200697888-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Sales and Business Development",
+   "teamID": "teamsAndSubTeams-SLDEV",
+   "teamCode": "SLDEV"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200697888",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200698698-3715",
+  "jobSummary": "Apple is a place where extraordinary people gather to do their best work. Just be ready to dream big. \n\nThe people here at Apple don’t just build products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it. \n\nWith the growth of Apple, we have created new opportunities for individuals to work on the most exciting new products introduced by Apple. Operation Test Engineering team is seeking an individual that meet the following criteria to join our team. This internship position will work closely with various operations & engineering team to create and develop innovative solutions based on Large Language Model (LLM) capability to improve production quality and efficiency.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200698698",
+  "postingDate": "2026年12月17日",
+  "postingTitle": "AI Developer Intern - LLM",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-17T05:42:14.916Z",
+  "transformedPostingTitle": "ai-developer-intern-llm",
+  "reqId": "200698698-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Operations and Supply Chain",
+   "teamID": "teamsAndSubTeams-OPMFG",
+   "teamCode": "OPMFG"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200698698",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200700044-3715",
+  "jobSummary": "When was the last time you enjoyed a box as much as the product inside? At Apple, every customer interaction is an opportunity for surprise and delight! This philosophy extends beyond the product to its packaging, where every detail is thoughtfully considered.\n\nThe Packaging PD team is a diverse group of people responsible for the design and execution of structural packaging for all Apple products, from shippers to finished goods boxes. Our packaging delivers an outstanding customer experience while protecting products throughout the shipping environment and advancing Apple’s sustainability goals. We collaborate with a wide range of teams, including Industrial Design, Marketing, Environmental, Operations, and many others, during the design process.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200700044",
+  "postingDate": "2026年12月16日",
+  "postingTitle": "Test Engineer (Packaging Design)",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-16T20:15:46.067Z",
+  "transformedPostingTitle": "test-engineer-packaging-design",
+  "reqId": "200700044-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Hardware",
+   "teamID": "teamsAndSubTeams-HRDWR",
+   "teamCode": "HRDWR"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200700044",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200700067-3715",
+  "jobSummary": "The people here at Apple don’t just build products — they create the kind of wonder that’s revolutionized entire industries! It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world be better than we found it!\n\nApple’s Display Metrology System Engineer is a terrific position for someone passionate about display technology and optical metrology. Be part of the Display Technology team that fosters a collaborative environment with creative talents that build world-class display and optical products and cutting edge technologies. Our team provides opportunities for individuals to contribute across a wide spectrum of disciplines. Engineering excellence and thoroughness are expected and encouraged. Innovations are highly supported and valued. The Display Technology team’s main goals are to constantly push the envelope to design and ship innovative products with best-in-class technologies and user experiences.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200700067",
+  "postingDate": "2026年12月16日",
+  "postingTitle": "Display Metrology Engineer",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-16T15:51:04.020Z",
+  "transformedPostingTitle": "display-metrology-engineer",
+  "reqId": "200700067-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Hardware",
+   "teamID": "teamsAndSubTeams-HRDWR",
+   "teamCode": "HRDWR"
+  },
+  "type": "PIPE",
+  "homeOffice": false,
+  "jobPositionId": "PIPE-200700067",
+  "isMultiLocation": false,
   "postExternal": true
  },
  {
@@ -6636,46 +6836,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200688129",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200693007-3715",
-  "jobSummary": "\nAre you passionate about using your financial knowledge to navigate complex cross functional challenges? Just as our customers find value in Apple products, the Finance group finds value for both Apple and its shareholders. As part of this group, you will support Apple’s growth, applying the same level of innovation toward financial matters as we do toward our products and services. You will be defining, leading and delivering programs to optimize the financial lifecycle of our rapidly expanding digital Services Businesses.\n\nWe are seeking an experienced and dynamic Finance Program Manager with prior experience in driving large cross functional global initiatives, such as ERP implementations, Finance Transformations and new product introductions.\n\nThe ideal candidate will possess a combination of a strong blend of financial acumen, passion for innovation and ability to confidently collaborate with Product, Engineering, and Finance stakeholders with minimal oversight.\n\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200693007",
-  "postingDate": "2026年11月09日",
-  "postingTitle": "Senior Finance Operations Manager, Services ",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-11-09T05:12:53.276Z",
-  "transformedPostingTitle": "senior-finance-operations-manager-services",
-  "reqId": "200693007-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Corporate Functions",
-   "teamID": "teamsAndSubTeams-CORSV",
-   "teamCode": "CORSV"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200693007",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -10600,46 +10760,6 @@
   "postExternal": true
  },
  {
-  "id": "200686355-3715",
-  "jobSummary": "Apple's wireless silicon team builds highly energy-efficient wireless chips that connect hundreds of millions of customers to the world around them. The team spans RF and analog design, PHY and MAC systems, test and validation, and firmware, and works on every stage from first silicon to mass production.\n\nIn this role, you'll build and lead a small engineering team with RF, PHY/wireless system, and firmware expertise. You'll stay hands-on in the lab, bringing up and debugging new silicon and improving calibration and trim, so that wireless products perform at their best when they reach customers.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200686355",
-  "postingDate": "2026年10月04日",
-  "postingTitle": "Wireless Silicon Debug and Characterization Engineering Manager",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-10-04T17:18:16.960Z",
-  "transformedPostingTitle": "wireless-silicon-debug-and-characterization-engineering-manager",
-  "reqId": "200686355-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Hardware",
-   "teamID": "teamsAndSubTeams-HRDWR",
-   "teamCode": "HRDWR"
-  },
-  "type": "PIPE",
-  "homeOffice": false,
-  "jobPositionId": "PIPE-200686355",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200685584-3715",
   "jobSummary": "The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation running through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it.\n\nApple’s Services—including the App Store, iCloud, Apple Music, Apple TV, and many others—are among the most dynamic and widely used in the world. As the regulatory landscape continues to evolve, our organization requires proactive, technically rigorous leadership on the ground in China to ensure our platforms navigate emerging obligations while preserving product integrity and user trust.\n\nWe are seeking a senior leader based in China to represent Apple’s Services engineering organization on the regulatory and compliance issues that shape how our services operate in China. You will lead an in-country team responsible for strategy, interpretation, advocacy, and execution across China regulatory, compliance, and partner engineering work. You will serve as the senior Services regulatory and compliance leader in China and engage directly with regulators, assessment bodies, and auditors. You will work in close partnership with our colleagues in Legal and Government Affairs, who lead on legal interpretation and government relations, and with Apple’s China leadership, ensuring that regulatory and compliance strategy reflects Apple’s priorities and presence in the country.\n\nYou will bring the engineering and business perspective that turns those efforts into workable outcomes, and you will bridge communication with our global teams",
   "locations": [
@@ -12396,46 +12516,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200681921",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200683157-3715",
-  "jobSummary": "Imagine what you could do here. At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it. \n\nActing as a key interface among Worldwide Operations Team, strategic suppliers and contract manufacturers, APO GSSM is responsible for managing strategic and tactical initiatives of the Apple supply chain. This role will focus on a specific commodity and will play a critical role in the overall success of the Apple Operation.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200683157",
-  "postingDate": "2026年9月16日",
-  "postingTitle": "Global Sourcing and Supply Manager",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-16T19:11:32.567Z",
-  "transformedPostingTitle": "global-sourcing-and-supply-manager",
-  "reqId": "200683157-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Operations and Supply Chain",
-   "teamID": "teamsAndSubTeams-OPMFG",
-   "teamCode": "OPMFG"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200683157",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -18117,6 +18197,46 @@
   "homeOffice": false,
   "jobPositionId": "PIPE-200493381",
   "isMultiLocation": true,
+  "postExternal": true
+ },
+ {
+  "id": "200697655-3435",
+  "jobSummary": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.\n\nThe people here at Apple don’t just build products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it.\n\nThis is an exciting role where you’ll have the opportunity to work on bringing new products to life with the level of reliability that delights our customers and defines what we do at Apple.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SHZ",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shenzhen",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200697655",
+  "postingDate": "2026年12月17日",
+  "postingTitle": "Reliability Engineer Intern ",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-17T01:10:27.930Z",
+  "transformedPostingTitle": "reliability-engineer-intern",
+  "reqId": "200697655-3435",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Operations and Supply Chain",
+   "teamID": "teamsAndSubTeams-OPMFG",
+   "teamCode": "OPMFG"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200697655",
+  "isMultiLocation": false,
   "postExternal": true
  },
  {
