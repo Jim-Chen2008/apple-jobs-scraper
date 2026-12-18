@@ -600,6 +600,126 @@
   "description": "You will take ownership of sophisticated characterization and debugging frameworks for Mac platforms. Operating on a global scale, your expertise will bridge the gap between initial hardware architecture and final mass production, directly optimizing the quality of Mac systems. Expect to work closely with diverse, cross-functional engineering teams, with potential travel required to support worldwide operations."
  },
  {
+  "title": "Senior SRE Software Engineer - ASE Compute",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200681913",
+  "postingDate": "2026年12月18日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200681913/senior-sre-software-engineer-ase-compute",
+  "minimumQualifications": "8+ years in a Site Reliability Engineering, DevOps, or Infrastructure focused role\nDeep experience operating large-scale, multi-tenant Kubernetes environments in production\nStrong systems background — comfortable troubleshooting across the full stack (network, OS, container runtime, application)\nExpert-level Go, with a track record of shipping and owning controllers or operators that other teams depend on.\nExperience with configuration management at scale (Puppet, Ansible, or equivalent)\nDemonstrated ability to drive cross-functional initiatives to completion\nStrong written and verbal communication skills\nEducation: Bachelor's Degree in Computer Science, an engineering-related field, or equivalent related experience",
+  "preferredQualifications": "Experience with third-party cloud platforms (AWS, GCP, or Azure)\nFamiliarity with bare-metal provisioning and lifecycle management at datacenter scale\nUnderstanding of cloud-native observability (Prometheus, Thanos, Splunk, or similar)\nExperience running infrastructure as an internal managed service with defined SLAs",
+  "description": "The ASE Compute team is looking for a senior SRE software engineer to own the technical direction of the Kubernetes internals that Apple's services run on. You will set the architecture for our controllers and namespace management infrastructure, strengthen the reliability of our Kubernetes services, and engage with the upstream community to drive Apple's requirements. You will write the hardest parts yourself, and raise what the rest of the team can build through design review, mentoring, and the tools you build. Service teams across Apple will come to you as the technical authority on what the platform can do and where it is going. The role also offers room to build AI-assisted tooling that accelerates triage, operational workflows, and infrastructure automation for the whole team."
+ },
+ {
+  "title": "Software Engineer, Athena Platform Team, IS&T Ai & Data Platforms",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200700050",
+  "postingDate": "2026年12月18日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200700050/software-engineer-athena-platform-team-is-t-ai-data-platforms",
+  "minimumQualifications": "6+ years of software development experience\n4+ years of Python Or Java expertise building Production Applications\nSolid understanding of concurrency, threading, multiprocessing and their practical trade-offs in high-throughput production systems\nStrong understanding of language internals and their implications in highly concurrent systems\nStrong understanding of computer science fundamentals, including data structures and algorithms\nProficiency in profiling, optimizing, debugging applications and libraries\nUnderstanding of Distributed Systems to debug complex cross-platform issues and optimize performance\nBachelor’s degree or equivalent in Computer Science or similar discipline or experience\nFluency in English Language to communicate effectively ",
+  "preferredQualifications": "Excellent written and verbal communication skills on both technical and non-technical topic\nDeep knowledge of ML/AI frameworks and ecosystem\nProficiency in Containerization technologies like Kubernetes and CNCF technologies\nAbility to debug and improve ML workflow tuning for high accuracy\nKnowledge of using GenAI to build solutions to improve productivity of developers, users, and business\nWorks independently and drives problems to closure - from well-reasoned design proposals to deep root-cause analysis of production issues",
+  "description": "This is a role of a Software Engineer who has deep systems thinking to design, build and enhance scalable and highly concurrent ML/AI serving platform. If you’re excited about building production-grade platform and solving hard distributed systems problems, this is your opportunity to make a lasting impact at scale. "
+ },
+ {
+  "title": "Software Engineer (Data Solutions), IS&T Ai & Data Platforms",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200700031",
+  "postingDate": "2026年12月18日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200700031/software-engineer-data-solutions-is-t-ai-data-platforms",
+  "minimumQualifications": "3 or more years experience building enterprise level applications on large-scale distributed systems with a bachelor's degree in Computer Science or equivalent experience.\nKnowledge of BI concepts and implementation experience on Cloud with databases like SnowFlake or Big Query or Cloudera.\nProgramming experience in building high quality software. Proficiency in at-least one of the following programming languages - Python, Scala or Java.\nStrong hands-on experience in designing and development of cloud-based applications that include large scale compute services, database services, APIs to design RESTful services, ETL, queues and notification services.\nExperience in developing highly optimized SQLs, procedures & semantic process for distributed data applications.\n",
+  "preferredQualifications": "Experience in Enterprise-ready Cloud Data-Warehousing platforms like Snowflake is highly valued.\nHands-on knowledge of Spark cluster-computing framework & Kubernetes or similar containerization technologies.\nExperience developing Big Data applications using Java, Spark, Kafka is a huge plus.\nHands-on knowledge and experience in Apache Iceberg, Data Lakehouse architecture and implementation is a plus.\nExperience in Apache Doris or similar real-time high concurrency analytics platform.\nUnderstanding of fundamentals of object-oriented design, data structures, algorithm design, and problem solving.\nCloud technology experience on platforms like AWS, Microsoft Azure, Google Cloud.\nData Visualization Tools: Proficient in data visualization, with experience in software such as Streamlit, Superset, Tableau, Business Objects, and Looker.\nData Insights and KPIs: Working experience on generating and visualizing data insights, metrics, and KPIs. Usage of basic ML models in the space of anomaly detection, forecasting, GenAI.",
+  "description": "We engineer high-quality, scalable and resilient distributed systems on cloud that power data exploration, analytics, reporting and production models. Our core systems are diverse and come with an unusual intersection of high data volumes with systems distributed across cloud and on-premise infrastructure.\n\nOn our team you will build solutions that integrate open source software with Apple’s internal ecosystem. You will drive development of new components and features from concept to release: design, build, test, and ship at a regular cadence. You will work closely with internal customers to understand their requirements and workflows, and propose new features and ecosystem changes to streamline their experience of using the solutions on our platform.\nThis is a hard-core software engineering role, where a large part of an engineer's time is spent in writing code and designing/developing applications on cloud, with the remainder being spent on tuning and debugging codebase, supporting production applications and supporting our application end users. This role requires in-depth knowledge of innovative technologies and cloud data platform with the ability to independently learn new technologies and contribute to the success of various initiatives.\n\nWe are looking for a hardworking and passionate person to join this amazing team. If you feel this is you, we'd love to hear from you"
+ },
+ {
+  "title": "Software Engineer (Data Solutions), IS&T Ai & Data Platforms",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200700032",
+  "postingDate": "2026年12月18日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200700032/software-engineer-data-solutions-is-t-ai-data-platforms",
+  "minimumQualifications": "3 or more years experience building enterprise level applications on large-scale distributed systems with a bachelor's degree in Computer Science or equivalent experience.\nKnowledge of BI concepts and implementation experience on Cloud with databases like SnowFlake or Big Query or Cloudera.\nProgramming experience in building high quality software. Proficiency in at-least one of the following programming languages - Python, Scala or Java.\nStrong hands-on experience in designing and development of cloud-based applications that include large scale compute services, database services, APIs to design RESTful services, ETL, queues and notification services.\nExperience in developing highly optimized SQLs, procedures & semantic process for distributed data applications.\n",
+  "preferredQualifications": "Experience in Enterprise-ready Cloud Data-Warehousing platforms like Snowflake is highly valued.\nHands-on knowledge of Spark cluster-computing framework & Kubernetes or similar containerization technologies.\nExperience developing Big Data applications using Java, Spark, Kafka is a huge plus.\nHands-on knowledge and experience in Apache Iceberg, Data Lakehouse architecture and implementation is a plus.\nExperience in Apache Doris or similar real-time high concurrency analytics platform.\nUnderstanding of fundamentals of object-oriented design, data structures, algorithm design, and problem solving.\nCloud technology experience on platforms like AWS, Microsoft Azure, Google Cloud.\nData Visualization Tools: Proficient in data visualization, with experience in software such as Streamlit, Superset, Tableau, Business Objects, and Looker.\nData Insights and KPIs: Working experience on generating and visualizing data insights, metrics, and KPIs. Usage of basic ML models in the space of anomaly detection, forecasting, GenAI.",
+  "description": "We engineer high-quality, scalable and resilient distributed systems on cloud that power data exploration, analytics, reporting and production models. Our core systems are diverse and come with an unusual intersection of high data volumes with systems distributed across cloud and on-premise infrastructure.\n\nOn our team you will build solutions that integrate open source software with Apple’s internal ecosystem. You will drive development of new components and features from concept to release: design, build, test, and ship at a regular cadence. You will work closely with internal customers to understand their requirements and workflows, and propose new features and ecosystem changes to streamline their experience of using the solutions on our platform.\nThis is a hard-core software engineering role, where a large part of an engineer's time is spent in writing code and designing/developing applications on cloud, with the remainder being spent on tuning and debugging codebase, supporting production applications and supporting our application end users. This role requires in-depth knowledge of innovative technologies and cloud data platform with the ability to independently learn new technologies and contribute to the success of various initiatives.\n\nWe are looking for a hardworking and passionate person to join this amazing team. If you feel this is you, we'd love to hear from you"
+ },
+ {
+  "title": "Software Engineer (Data Solutions), IS&T Ai & Data Platforms",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200700034",
+  "postingDate": "2026年12月18日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200700034/software-engineer-data-solutions-is-t-ai-data-platforms",
+  "minimumQualifications": "3 or more years experience building enterprise level applications on large-scale distributed systems with a bachelor's degree in Computer Science or equivalent experience.\nKnowledge of BI concepts and implementation experience on Cloud with databases like SnowFlake or Big Query or Cloudera.\nProgramming experience in building high quality software. Proficiency in at-least one of the following programming languages - Python, Scala or Java.\nStrong hands-on experience in designing and development of cloud-based applications that include large scale compute services, database services, APIs to design RESTful services, ETL, queues and notification services.\nExperience in developing highly optimized SQLs, procedures & semantic process for distributed data applications.\n",
+  "preferredQualifications": "Experience in Enterprise-ready Cloud Data-Warehousing platforms like Snowflake is highly valued.\nHands-on knowledge of Spark cluster-computing framework & Kubernetes or similar containerization technologies.\nExperience developing Big Data applications using Java, Spark, Kafka is a huge plus.\nHands-on knowledge and experience in Apache Iceberg, Data Lakehouse architecture and implementation is a plus.\nExperience in Apache Doris or similar real-time high concurrency analytics platform.\nUnderstanding of fundamentals of object-oriented design, data structures, algorithm design, and problem solving.\nCloud technology experience on platforms like AWS, Microsoft Azure, Google Cloud.\nData Visualization Tools: Proficient in data visualization, with experience in software such as Streamlit, Superset, Tableau, Business Objects, and Looker.\nData Insights and KPIs: Working experience on generating and visualizing data insights, metrics, and KPIs. Usage of basic ML models in the space of anomaly detection, forecasting, GenAI.",
+  "description": "We engineer high-quality, scalable and resilient distributed systems on cloud that power data exploration, analytics, reporting and production models. Our core systems are diverse and come with an unusual intersection of high data volumes with systems distributed across cloud and on-premise infrastructure.\n\nOn our team you will build solutions that integrate open source software with Apple’s internal ecosystem. You will drive development of new components and features from concept to release: design, build, test, and ship at a regular cadence. You will work closely with internal customers to understand their requirements and workflows, and propose new features and ecosystem changes to streamline their experience of using the solutions on our platform.\nThis is a hard-core software engineering role, where a large part of an engineer's time is spent in writing code and designing/developing applications on cloud, with the remainder being spent on tuning and debugging codebase, supporting production applications and supporting our application end users. This role requires in-depth knowledge of innovative technologies and cloud data platform with the ability to independently learn new technologies and contribute to the success of various initiatives.\n\nWe are looking for a hardworking and passionate person to join this amazing team. If you feel this is you, we'd love to hear from you"
+ },
+ {
+  "title": "Software Engineer (Data Solutions), IS&T Ai & Data Platforms",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200700037",
+  "postingDate": "2026年12月18日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200700037/software-engineer-data-solutions-is-t-ai-data-platforms",
+  "minimumQualifications": "3 or more years experience building enterprise level applications on large-scale distributed systems with a bachelor's degree in Computer Science or equivalent experience.\nKnowledge of BI concepts and implementation experience on Cloud with databases like SnowFlake or Big Query or Cloudera.\nProgramming experience in building high quality software. Proficiency in at-least one of the following programming languages - Python, Scala or Java.\nStrong hands-on experience in designing and development of cloud-based applications that include large scale compute services, database services, APIs to design RESTful services, ETL, queues and notification services.\nExperience in developing highly optimized SQLs, procedures & semantic process for distributed data applications.\n",
+  "preferredQualifications": "Experience in Enterprise-ready Cloud Data-Warehousing platforms like Snowflake is highly valued.\nHands-on knowledge of Spark cluster-computing framework & Kubernetes or similar containerization technologies.\nExperience developing Big Data applications using Java, Spark, Kafka is a huge plus.\nHands-on knowledge and experience in Apache Iceberg, Data Lakehouse architecture and implementation is a plus.\nExperience in Apache Doris or similar real-time high concurrency analytics platform.\nUnderstanding of fundamentals of object-oriented design, data structures, algorithm design, and problem solving.\nCloud technology experience on platforms like AWS, Microsoft Azure, Google Cloud.\nData Visualization Tools: Proficient in data visualization, with experience in software such as Streamlit, Superset, Tableau, Business Objects, and Looker.\nData Insights and KPIs: Working experience on generating and visualizing data insights, metrics, and KPIs. Usage of basic ML models in the space of anomaly detection, forecasting, GenAI.",
+  "description": "We engineer high-quality, scalable and resilient distributed systems on cloud that power data exploration, analytics, reporting and production models. Our core systems are diverse and come with an unusual intersection of high data volumes with systems distributed across cloud and on-premise infrastructure.\n\nOn our team you will build solutions that integrate open source software with Apple’s internal ecosystem. You will drive development of new components and features from concept to release: design, build, test, and ship at a regular cadence. You will work closely with internal customers to understand their requirements and workflows, and propose new features and ecosystem changes to streamline their experience of using the solutions on our platform.\nThis is a hard-core software engineering role, where a large part of an engineer's time is spent in writing code and designing/developing applications on cloud, with the remainder being spent on tuning and debugging codebase, supporting production applications and supporting our application end users. This role requires in-depth knowledge of innovative technologies and cloud data platform with the ability to independently learn new technologies and contribute to the success of various initiatives.\n\nWe are looking for a hardworking and passionate person to join this amazing team. If you feel this is you, we'd love to hear from you"
+ },
+ {
+  "title": "Software Engineer (Data Solutions), IS&T Ai & Data Platforms",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200700039",
+  "postingDate": "2026年12月18日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200700039/software-engineer-data-solutions-is-t-ai-data-platforms",
+  "minimumQualifications": "3 or more years experience building enterprise level applications on large-scale distributed systems with a bachelor's degree in Computer Science or equivalent experience.\nKnowledge of BI concepts and implementation experience on Cloud with databases like SnowFlake or Big Query or Cloudera.\nProgramming experience in building high quality software. Proficiency in at-least one of the following programming languages - Python, Scala or Java.\nStrong hands-on experience in designing and development of cloud-based applications that include large scale compute services, database services, APIs to design RESTful services, ETL, queues and notification services.\nExperience in developing highly optimized SQLs, procedures & semantic process for distributed data applications.\n",
+  "preferredQualifications": "Experience in Enterprise-ready Cloud Data-Warehousing platforms like Snowflake is highly valued.\nHands-on knowledge of Spark cluster-computing framework & Kubernetes or similar containerization technologies.\nExperience developing Big Data applications using Java, Spark, Kafka is a huge plus.\nHands-on knowledge and experience in Apache Iceberg, Data Lakehouse architecture and implementation is a plus.\nExperience in Apache Doris or similar real-time high concurrency analytics platform.\nUnderstanding of fundamentals of object-oriented design, data structures, algorithm design, and problem solving.\nCloud technology experience on platforms like AWS, Microsoft Azure, Google Cloud.\nData Visualization Tools: Proficient in data visualization, with experience in software such as Streamlit, Superset, Tableau, Business Objects, and Looker.\nData Insights and KPIs: Working experience on generating and visualizing data insights, metrics, and KPIs. Usage of basic ML models in the space of anomaly detection, forecasting, GenAI.",
+  "description": "We engineer high-quality, scalable and resilient distributed systems on cloud that power data exploration, analytics, reporting and production models. Our core systems are diverse and come with an unusual intersection of high data volumes with systems distributed across cloud and on-premise infrastructure.\n\nOn our team you will build solutions that integrate open source software with Apple’s internal ecosystem. You will drive development of new components and features from concept to release: design, build, test, and ship at a regular cadence. You will work closely with internal customers to understand their requirements and workflows, and propose new features and ecosystem changes to streamline their experience of using the solutions on our platform.\nThis is a hard-core software engineering role, where a large part of an engineer's time is spent in writing code and designing/developing applications on cloud, with the remainder being spent on tuning and debugging codebase, supporting production applications and supporting our application end users. This role requires in-depth knowledge of innovative technologies and cloud data platform with the ability to independently learn new technologies and contribute to the success of various initiatives.\n\nWe are looking for a hardworking and passionate person to join this amazing team. If you feel this is you, we'd love to hear from you"
+ },
+ {
+  "title": "Software Engineer (Data Solutions), IS&T Ai & Data Platforms",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200700026",
+  "postingDate": "2026年12月18日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200700026/software-engineer-data-solutions-is-t-ai-data-platforms",
+  "minimumQualifications": "3 or more years experience building enterprise level applications on large-scale distributed systems with a bachelor's degree in Computer Science or equivalent experience.\nKnowledge of BI concepts and implementation experience on Cloud with databases like SnowFlake or Big Query or Cloudera.\nProgramming experience in building high quality software. Proficiency in at-least one of the following programming languages - Python, Scala or Java.\nStrong hands-on experience in designing and development of cloud-based applications that include large scale compute services, database services, APIs to design RESTful services, ETL, queues and notification services.\nExperience in developing highly optimized SQLs, procedures & semantic process for distributed data applications.\n",
+  "preferredQualifications": "Experience in Enterprise-ready Cloud Data-Warehousing platforms like Snowflake is highly valued.\nHands-on knowledge of Spark cluster-computing framework & Kubernetes or similar containerization technologies.\nExperience developing Big Data applications using Java, Spark, Kafka is a huge plus.\nHands-on knowledge and experience in Apache Iceberg, Data Lakehouse architecture and implementation is a plus.\nExperience in Apache Doris or similar real-time high concurrency analytics platform.\nUnderstanding of fundamentals of object-oriented design, data structures, algorithm design, and problem solving.\nCloud technology experience on platforms like AWS, Microsoft Azure, Google Cloud.\nData Visualization Tools: Proficient in data visualization, with experience in software such as Streamlit, Superset, Tableau, Business Objects, and Looker.\nData Insights and KPIs: Working experience on generating and visualizing data insights, metrics, and KPIs. Usage of basic ML models in the space of anomaly detection, forecasting, GenAI.",
+  "description": "We engineer high-quality, scalable and resilient distributed systems on cloud that power data exploration, analytics, reporting and production models. Our core systems are diverse and come with an unusual intersection of high data volumes with systems distributed across cloud and on-premise infrastructure.\n\nOn our team you will build solutions that integrate open source software with Apple’s internal ecosystem. You will drive development of new components and features from concept to release: design, build, test, and ship at a regular cadence. You will work closely with internal customers to understand their requirements and workflows, and propose new features and ecosystem changes to streamline their experience of using the solutions on our platform.\nThis is a hard-core software engineering role, where a large part of an engineer's time is spent in writing code and designing/developing applications on cloud, with the remainder being spent on tuning and debugging codebase, supporting production applications and supporting our application end users. This role requires in-depth knowledge of innovative technologies and cloud data platform with the ability to independently learn new technologies and contribute to the success of various initiatives.\n\nWe are looking for a hardworking and passionate person to join this amazing team. If you feel this is you, we'd love to hear from you"
+ },
+ {
   "title": "AI Developer Intern - LLM",
   "team": "Operations and Supply Chain",
   "teamCode": "OPMFG",
@@ -645,21 +765,6 @@
   "description": "APO BPR team is seeking a dedicated individual who is passionate about designing, implementing, and optimizing analytical solutions that deliver tangible, measurable impact within APO.   As an AI application Engineer, you will collaborate closely with data scientists, business analysts, and the development team to translate cutting-edge AI technologies into real-world applications. From understanding business requirements to deploying scalable and reliable AI solutions, you will play a key role in integrating AI into practical use cases."
  },
  {
-  "title": "IS&T Retail Senior Manager, China",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200677312",
-  "postingDate": "2026年12月14日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200677312/is-t-retail-senior-manager-china",
-  "minimumQualifications": "Proven background in leading a multi-disciplinary technology organization, including Engineering Program Management, Application Development, Quality Engineering, and Operations.\n\nExpertise operating in a highly matrixed global environment, successfully aligning cross-functional priorities without direct authority.",
-  "preferredQualifications": "Deep understanding of the Retail technology landscape and business operations.\nProficiency in driving operational excellence through automation, scalable engineering practices, and data-driven decision making.\n\nStrong foundation in organizational planning, workforce strategy, succession planning, and leadership development.\n\nExceptional executive communication skills required to build trusted partnerships with business executives and senior IS&T leaders.\n\nTrack record of owning a complex technology portfolio encompassing application lifecycle management, release management, and production operations.\n\nDemonstrated ability to ensure technology solutions meet enterprise standards for security, scalability, and regional regulatory compliance.",
-  "description": "As the IS&T Retail Senior Manager, China, you will hold a senior leadership role within APAC Retail Engineering, accountable for the overall technology execution, operational excellence, and organizational leadership of Apple Retail IS&T in China. You will provide end-to-end leadership for the China Retail technology organization, driving the successful delivery and operation of business-critical platforms that enable Apple's Retail business while ensuring alignment with APAC and worldwide IS&T strategies. Your success will be measured not only by technology delivery but by business outcomes, compliance, operational resilience, organizational capability, and long-term platform sustainability. \n\nYou will lead a multi-disciplinary organization comprising Engineering Program Management, Retail Application Engineering, Quality Engineering & Test Automation, and Retail Engineering Operations. In this role, you will define organizational priorities, develop leadership capability, allocate investments and resources, and build a high-performing engineering organization capable of delivering at scale. You will operate within a highly matrixed global environment where success depends on executive influence, trusted partnerships, sound judgment, and the ability to align multiple organizations toward common IS&T and business objectives. \n"
- },
- {
   "title": "Software Performance Engineer, Wallet Payments & Commerce",
   "team": "Software and Services",
   "teamCode": "SFTWR",
@@ -675,7 +780,7 @@
   "description": "You will be part of the team that has a critical role in every aspect of the product, from planning to design to testing to release and support. As an essential contributor, you will be providing performance assessment, trade-offs and analysis data to the cross-functional teams to influence design and implementation choices. Actively participate in cross-functional meetings to communicate project status, highlight risks and offer mitigation strategies.\n"
  },
  {
-  "title": "Software Engineer, IS&T Ai & Data Platforms",
+  "title": "Engineering Program Manager — Applied Machine Learning (Alibaba Cloud)",
   "team": "Software and Services",
   "teamCode": "SFTWR",
   "category": "core",
@@ -684,10 +789,10 @@
   "locations": [
    "Shanghai"
   ],
-  "link": "https://jobs.apple.com/zh-cn/details/200698670/software-engineer-is-t-ai-data-platforms",
-  "minimumQualifications": "5+ years building production-grade software or data platforms at scale.\nProficient in Java, Python, or Scala.\nHands-on experience with Spark, Flink, Kafka, or similar distributed data technologies.\nExperience designing, optimizing, and debugging large-scale production data pipelines.\nStrong systems thinking, communication, and problem-solving skills.\nDemonstrated bias for action, curiosity, and ability to learn new technologies quickly.",
-  "preferredQualifications": "Experience with ML/AI platforms, including feature engineering, model training, or GenAI workflows.\nFamiliarity with Kubernetes and cloud-native technologies.\nExperience with Alibaba Cloud or other cloud platforms in regulated or region-specific environments.\nExperience mentoring engineers and driving technical collaboration.",
-  "description": "Turn business and ML requirements into scalable platform and decisioning systems \nBuild resilient, low-latency services for real-time inference and streaming data \nDefine gold-standard CI/CD, observability, and SLA practices for Data and ML \nShip automated pipelines powering features, training, and online serving \nDrive performance and cost optimizations across Data and ML workloads \nOwn data and model health with monitoring, validation, and drift detection."
+  "link": "https://jobs.apple.com/zh-cn/details/200698670/engineering-program-manager-applied-machine-learning-alibaba-cloud",
+  "minimumQualifications": "2+ years of project management experience delivering projects, with 5+ years of overall professional experience\nProfessional proficiency in both Mandarin and English (written and verbal)\nKnowledge of various project management methodologies e.g. Waterfall, Agile/Scrum\nBachelor of Science Degree in Computer Science or foreign equivalent",
+  "preferredQualifications": "Bachelor of Science Degree in Computer Science\nMaster's in Business Administration\nProject Management certification (e.g. PMP , CSM) is a plus\nExperience delivering programs on Alibaba Cloud (Alicloud) — including services such as ECS, MaxCompute, PAI (Platform for AI), OSS, and related big-data/ML offerings\nTechnical Program Management / Engineering Management experience, including working with operations teams, vendors,\nand contractors\nDemonstrated ability to build project summaries, roadmaps, creative concepts, impact analysis, and prioritization in order to\ninfluence stakeholders\nDetailed knowledge and understanding of key architecture components of distributed computing systems, and the software\ndevelopment lifecycle including requirements analysis, design, development, testing, and deployment\nDepth of technical understanding in cloud, big-data platforms, and machine learning\nProficient in Keynote or PowerPoint to effectively interact, influence, and communicate at various levels of the organization",
+  "description": "Join Apple's AML Team as an Engineering Program Manager driving our machine learning platforms on Alibaba Cloud (Alicloud). This role requires a combination of product and project management, a strong engineering background, and the ability to build collaborative relationships across various teams in Apple as well as with regional partners. We are looking for someone who loves digging into details, driving operational efficiencies under demanding timeframes, and driving large, complex projects. \n\nYou will partner with our Data Science team to manage programs focused on preventing fraud. You will work directly with engineering teams to build out infrastructure and develop new integrations within our Alicloud instance, enhancing and scaling our machine learning platforms in the region. You will be expected to lead the team in delivering solutions that meet Apple's business goals while maintaining the highest industry and Apple Information Technology standards, along with the compliance and data-residency requirements specific to operating on Alibaba Cloud. Given close collaboration with local engineering teams, partners, and vendors, this role requires professional fluency in both Mandarin and English."
  },
  {
   "title": "RF Hardware Engineer Intern (Multi-Radio Coexistence) - Shanghai or Shenzhen",
@@ -2295,21 +2400,6 @@
   "description": "WTE PST team is looking for a motivated, highly-technical Bluetooth/Wi-Fi QA Engineer with excellent problem solving and communication skills. You will join a dynamic team responsible for qualifying the latest iPhone/iPad/Watch. Your focus will be testing the Wi-Fi, Bluetooth features in Apple’s innovative new products. The successful candidate will complete the functional testing and identify connectivity issues to ensure high quality releases.\n"
  },
  {
-  "title": "Senior SRE Software Engineer - ASE Compute",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200681913",
-  "postingDate": "2026年9月08日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200681913/senior-sre-software-engineer-ase-compute",
-  "minimumQualifications": "8+ years in a Site Reliability Engineering, DevOps, or Infrastructure focused role\nDeep experience operating large-scale, multi-tenant Kubernetes environments in production\nStrong systems background — comfortable troubleshooting across the full stack (network, OS, container runtime, application)\nExpert-level Go, with a track record of shipping and owning controllers or operators that other teams depend on.\nExperience with configuration management at scale (Puppet, Ansible, or equivalent)\nDemonstrated ability to drive cross-functional initiatives to completion\nStrong written and verbal communication skills\nEducation: Bachelor's Degree in Computer Science, an engineering-related field, or equivalent related experience",
-  "preferredQualifications": "Experience with third-party cloud platforms (AWS, GCP, or Azure)\nFamiliarity with bare-metal provisioning and lifecycle management at datacenter scale\nUnderstanding of cloud-native observability (Prometheus, Thanos, Splunk, or similar)\nExperience running infrastructure as an internal managed service with defined SLAs",
-  "description": "The ASE Compute team is looking for a senior SRE software engineer to own the technical direction of the Kubernetes internals that Apple's services run on. You will set the architecture for our controllers and namespace management infrastructure, strengthen the reliability of our Kubernetes services, and engage with the upstream community to drive Apple's requirements. You will write the hardest parts yourself, and raise what the rest of the team can build through design review, mentoring, and the tools you build. Service teams across Apple will come to you as the technical authority on what the platform can do and where it is going. The role also offers room to build AI-assisted tooling that accelerates triage, operational workflows, and infrastructure automation for the whole team."
- },
- {
   "title": "Senior Software Engineer, Machine Learning & AI",
   "team": "Hardware",
   "teamCode": "HRDWR",
@@ -3345,6 +3435,21 @@
   "description": "This individual will play a key role in computer vision/image processing algorithms design and development to enable display and other optical components calibration and metrology. You will work closely with cross-functional groups to ensure the success of current and future Apple display/optical products. Candidate will be responsible for,\n\n-  Specify, design and implement metrology and calibration algorithms during Apple new product introduction (NPI) process and mass production\n\n-  Develop, optimize, qualify and debug the algorithms and software\n\n-  Integrate and validate the algorithms in manufacturing test equipment\n\n-  Evaluate efficacy of the algorithms as compared to human visual inspection\n\n-  Define algorithm performance verification specs and review existing algorithms \n\n-  Collaborate with other team members to deploy the algorithms/SW to factories during the NPI process\n\n-  Analyze large amounts of NPI performance data"
  },
  {
+  "title": "iPhone HW System Electrical Engineer-Shenzhen",
+  "team": "Hardware",
+  "teamCode": "HRDWR",
+  "category": "hw_sw",
+  "positionId": "200593581",
+  "postingDate": "2026年12月18日",
+  "locations": [
+   "Shenzhen"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200593581/iphone-hw-system-electrical-engineer-shenzhen",
+  "minimumQualifications": "Bachelor’s degree in Electrical Engineering.\n\nExcellent communication skills in both English and Chinese.\n\nProven understanding of the system development process including concept creation, schematics and board development, as well as board and system bring up and debugging.\n\nDirect experience with one or more of the following technologies: high speed bus design, low power design, industry standard protocols (audio and video, USB, wireless, memory bus, etc.) and their design issues.",
+  "preferredQualifications": "Master degree in Electrical Engineering. \n\nCurious mind and both intuitive and meticulous problem solving skills.\n\nDirect experience in high volume computers /mobile devices /consumer electronics.\n\nGood understanding of DC/DC power supply and signal integrity.\n\nExperience in the design & development of high speed digital and/or analog boards and systems.\n\nSoftware and scripting experience a plus.\n\nApple is an equal opportunity employer that is committed to inclusion and diversity, and thus we treat all applicants fairly and equally. Apple is committed to working with and providing reasonable accommodation to applicants with physical and mental disabilities.",
+  "description": "-  Participate in design and development of next generation iPhone from concept to mass production.\n\n-  Be the flexible or rigid board integrator to initialize and refine the design with PD, layout, DFM and technology teams from concept to production.\n\n-  Be the technical owner at CM’s site to support various engineering builds ranging from Proto, EVT to PVT. Represent the EE team in a cross-functional team environment.\n\n-  Be able to identify EE related issues in the field. Drive resolution of cross-functional issues including those related to architecture (performance, power consumption, thermal behavior), production (quality, failure analysis, manufacturing), and development (schematic design, PCB layout, and overall system integration)."
+ },
+ {
   "title": "iPhone System HW Electrical Engineer-Shenzhen",
   "team": "Hardware",
   "teamCode": "HRDWR",
@@ -3523,21 +3628,6 @@
   "minimumQualifications": "Good oral and written English\n\nFamiliar with basic EE development flow, including PCB schematic and layout design\n\nExperienced in related trouble shooting, MCU/Embedded system bring up/debug etc\n\nFamiliar with certain or some programming languages, JavaScript, C/C++, Python, Shell, Lua, Tcl etc\n\nBasic hands on capability on board level debug and failure analysis",
   "preferredQualifications": "Interested in groundbreaking technology and willing to try new ones\n\nPassion, hardworking and diligent in hardware design \n\nSelf-driving and self-motivated to find smart ways to resolve issues.",
   "description": "-  EE/HW development and bring up\n\n-  SW development\n\n-  Hands on Prototype bring up and debugging\n\n-  Failure analysis"
- },
- {
-  "title": "iPhone System Hardware Validation Engineer-Shenzhen",
-  "team": "Hardware",
-  "teamCode": "HRDWR",
-  "category": "hw_sw",
-  "positionId": "200639223",
-  "postingDate": "2025年12月25日",
-  "locations": [
-   "Shenzhen"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200639223/iphone-system-hardware-validation-engineer-shenzhen",
-  "minimumQualifications": "Bachelor's or Master's degree in Electrical Engineering or a related field.\nProficiency with lab equipment such as oscilloscopes and logic analyzers, with a deep understanding of best practices for test setup and signal/power integrity measurement.\nExperience in validating high-speed serial interfaces (e.g., PCIe, DisplayPort) and low-speed interfaces (e.g., I2C, SPI).\nExperience with power validation, including DC-DC power solutions and power management systems.\nStrong hands-on lab skills for debugging complex hardware issues.\nExcellent verbal and written communication skills in both English and Mandarin.",
-  "preferredQualifications": "2+ years of direct experience in a hardware validation role.\nStrong fundamentals in electrical engineering and system integration, with experience in consumer electronics, mobile phones, or other embedded systems.\nA curious and detail-oriented mindset with a passion for problem-solving.\nProven ability to learn quickly and thrive in a fast-paced, dynamic environment.\nA genuine passion for shipping high-quality products at scale.\nScripting or programming skills (e.g., Python, C, Lua, MATLAB) for test automation and data analysis is a significant advantage.",
-  "description": "In this role, you will be responsible for planning, executing, and managing the electrical validation of iPhone hardware, from the earliest prototypes through to mass production and launch. You will collaborate closely with the global System EE team and lead our Contract Manufacturing (CM) hardware validation partners to ensure our products meet the highest standards of quality."
  },
  {
   "title": "Embedded Software Engineer",
