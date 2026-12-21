@@ -210,21 +210,6 @@
   "description": "We engineer high-quality, scalable and resilient distributed systems on cloud that power data exploration, analytics, reporting and production models. Our core systems are diverse and come with an unusual intersection of high data volumes with systems distributed across cloud and on-premise infrastructure.\n\nThis role will build solutions that integrate open source software with Apple’s internal ecosystem. You will drive development of new components and features from concept to release: design, build, test, and ship at a regular cadence. You will work closely with internal customers to understand their requirements and workflows, and propose new features and ecosystem changes to streamline their experience of using the solutions on our platform.\n\nThis is a challenging software engineering role, where a large part of an engineer's time is spent in writing code and designing/developing applications on cloud, with the remainder being spent on tuning and debugging codebase, supporting production applications and supporting our application end users. This role requires in-depth knowledge of innovative technologies and cloud data platform with the ability to independently learn new technologies and contribute to the success of various initiatives."
  },
  {
-  "title": "Machine Learning and AI Safety Research Intern",
-  "team": "Machine Learning and AI",
-  "teamCode": "MLAI",
-  "category": "core",
-  "positionId": "200690892",
-  "postingDate": "2026年10月26日",
-  "locations": [
-   "Beijing"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200690892/machine-learning-and-ai-safety-research-intern",
-  "minimumQualifications": "Currently enrolled in an MS or Ph.D. program in Computer Science, Electrical Engineering, or a related quantitative field.\nHands-on experience with LLM training frameworks (e.g., DeepSpeed) and core machine learning ecosystems (e.g., PyTorch, Hugging Face).\nExperience with LLM inference frameworks (e.g., vLLM) and programmatic LLM API calling, including client SDKs and batch evaluation techniques.\nProven experience in designing and building LLM evaluation pipelines, custom datasets, and comprehensive benchmark suites.\nPreference for a 5 to 6-month internship duration between Oct 1, 2026, and Sep 30, 2027. ",
-  "preferredQualifications": "Strong research experience in AI safety, model alignment, or red-teaming, ideally demonstrated by a track record of publications (or papers currently under review) at premier AI/ML academic venues.\nA proactive habit of staying up-to-date with emerging trends and state-of-the-art developments in generative AI and AI agents.\nExceptional critical-thinking, problem-solving, and communication skills, with a proven ability to break down complex, ambiguous open-ended research problems into actionable engineering solutions.\nDeep familiarity with safety alignment concepts such as RLHF, guardrail implementation, and adversarial probing.",
-  "description": "As a Machine Learning and AI Safety Research Intern, you will be at the forefront of AI safety initiatives, working at the intersection of applied research and engineering. Your key responsibilities will include:\nApplied AI Research: Conduct cutting-edge applied research focusing on generative AI safety, model alignment, and robustness against adversarial attacks (e.g., prompt injection, jailbreaks, and probing).\nSafety Evaluation & Benchmarking: Design, develop, and scale comprehensive LLM evaluation pipelines, safety datasets, and benchmark suites to systematically identify model vulnerabilities.\nInfrastructure & Frameworks: Utilize and optimize LLM training frameworks (e.g., DeepSpeed) and high-throughput inference engines (e.g., vLLM, SGLang) to conduct programmatic LLM API calling and batch evaluations.\nCross-Functional Collaboration: Partner closely with multidisciplinary research and engineering teams to translate theoretical safety concepts and guardrails into actionable, deployable engineering solutions.\nAcademic Contribution: Synthesize your experimental results and safety discoveries to co-author and publish research papers at top-tier AI/ML conferences."
- },
- {
   "title": "AI/LLM Quality Engineer - Siri",
   "team": "Machine Learning and AI",
   "teamCode": "MLAI",
@@ -598,6 +583,36 @@
   "minimumQualifications": "Bachelor’s or Master’s Degree in EE related majors\nMust have hands-on EE lab experience, be familiar with lab equipments like oscilloscope, power source, E-load, TDR etc., aware of EE lab activities such as board/system bring up or issue debug, and sensitive to circuit behaviors.\nProgramming or scripting skills (e.g., Python, Shell) to automate laboratory setups, program test instruments, parse engineering data, and streamline repetitive tasks.\nMust have a proven understanding of EE knowledge in at least one of below fields: power design, EMC, signal/power integrity, industry standard protocols (DP, USB, I2C/SPI, SDIO, SPMI etc.)\nOutstanding interpersonal skills in both English and Chinese.",
   "preferredQualifications": "Direct experience in high volume consumer electronics like smart phone, laptops, drones, wearable devices etc.\nFamiliarity with building and deploying web tools. Knowledge of databases (e.g., SQLite, PostgreSQL) and web frameworks (e.g., Django, Flask, React) is a strong plus.\nExperience leveraging AI tools and frameworks (e.g., LLMs, machine learning algorithms) to automate tasks, analyze engineering data, or enhance daily workflows.\nHighly proactive, with the ability to drive tasks independently and adapt quickly to fast-moving project schedules.\nStrong leadership and team collaboration spirit to drive test coverage enhancements and test method optimization.",
   "description": "You will take ownership of sophisticated characterization and debugging frameworks for Mac platforms. Operating on a global scale, your expertise will bridge the gap between initial hardware architecture and final mass production, directly optimizing the quality of Mac systems. Expect to work closely with diverse, cross-functional engineering teams, with potential travel required to support worldwide operations."
+ },
+ {
+  "title": "DevOps Engineering Manager – ETS / Insight",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200699923",
+  "postingDate": "2026年12月21日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200699923/devops-engineering-manager-ets-insight",
+  "minimumQualifications": "3–5+ years of engineering lead experience leading DevOps, SRE, or Cloud Infrastructure teams (or demonstrated track record as a Tech Lead Manager).\nStrong technical background in AWS cloud services (networking, compute, storage, security, IAM, EKS).\nDeep operational experience with Apache Kafka and Apache Spark (handling high-throughput streaming, cluster sizing, performance tuning, partition rebalancing, and data loss prevention).\nIncident & Operational Leadership: Proven experience managing escalations, on-call rotations, and structured shift-handover workflows across multi-regional time zones.\nInfrastructure Automation & IaC: Hands-on experience with Terraform, Ansible, Docker, and Kubernetes orchestration.\nSoftware Development Fundamentals: Proficiency in at least one modern language (Python, Go, Java, Scala, or Bash) for building operational tools, controllers, and automation scripts.\nSRE Principles: Practical knowledge of observability, monitoring, alerting thresholds, SLO/SLI definition, and capacity forecasting.\nCommunication & Collaboration: Excellent written and verbal English communication skills; proven ability to represent the team in global incident bridges and architectural discussions.",
+  "preferredQualifications": "Experience designing or integrating LLM-based incident assistants, agentic workflows, or automated diagnostic co-pilots for on-call engineers.\nExperience supporting 24/7 manufacturing operations, factory telemetry, or OEM hardware data collection** platforms.\nPrior experience coordinating an active follow-the-sun operational model between Asia and North America engineering hubs.\nIn-depth understanding of Spark internals (memory management, shuffle performance, DAG optimization) and Kafka internals (broker replication, ISRs, consumer group rebalances).\nExperience with cost optimization and governance in large-scale enterprise AWS environments.\nFamiliarity with hybrid cloud architectures (bridging on-prem bare metal/private cloud with AWS).",
+  "description": "The Enterprise Technology Services (ETS) / Insight organization is seeking a driven, hands-on DevOps Engineering Manager to lead and grow our core Site Reliability and DevOps engineering team in Shanghai. In this role, you will lead a frontline engineering team responsible for the availability, scalability, and operational excellence of massive, real-time data pipelines built on AWS, Apache Kafka, and Apache Spark.\n\nAs a frontline leader, you will balance people-first leadership, technical direction, and operational execution. You will establish robust SRE standards, manage escalations, lead active follow-the-sun shift handovers with partner teams across the US and APAC, and champion AIOps initiatives to drive proactive, self-healing automation across our infrastructure."
+ },
+ {
+  "title": "Functional Integration Engineer - Software Engineer",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200684394",
+  "postingDate": "2026年12月21日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200684394/functional-integration-engineer-software-engineer",
+  "minimumQualifications": "BS degree in computer science or equivalent field with 10+ years of experience in integration technologies.\nStrong expertise in Supply Chain and finance domain with hands on experience designing and implementing large projects.\nKnowledge and experience in Apache Camel based integrations. \nKnowledge and experience in middleware technologies like Software AG webMethods, MuleSoft\nKnowledge and experience in Java or Python for building middleware or backend applications. \nAI / ML implementation experience\nFluent written and spoken communication in both Mandarin and English for all professional duties.\nDeep understanding of basic security concepts and protocols - authentication, authorization, signing, encryption, SSL/TLS, SSH/SFTP, PKI, X509 certificates and PGP. \nHands on experience in working with industry standards like EDI X12, XML, JSON and API’s.\nStrong collaboration, communication, interpersonal, and organizational skills.\nInfluence others to get things done\nSelf-motivate, learn quickly and deliver results with minimal supervision\nHandle ambiguity and solve problems despite uncertainties\nAbility to lead large projects focussing on innovation, team work and results.\n\n",
+  "preferredQualifications": "Experience in handling sensitive customer data like PII, SSN and other sensitive PCI and SOX data \nDeep understanding of different partner types in the Supply chain domain and their business processes\nProven ability to manage projects with on-time delivery.\nDemonstrated capability to look beyond the curve and add value to business teams.\nFamiliarity and implementation knowledge of cloud technologies.\nInsight & creativity to see around corners and to design systems in order to mitigate future risk\n",
+  "description": "Apple eBusiness Services team is seeking an outstanding B2B Integration Software Engineer to implement innovative and scalable integration solutions. This is an excellent opportunity for a self motivated, enthusiastic, result oriented person to provide solutions using various integration technology stacks. \n"
  },
  {
   "title": "Senior Data Services SRE - ASE Databases",
@@ -2040,21 +2055,6 @@
   "description": "It is a role defined by the breadth of what it touches. You will develop a deep understanding of Apple's manufacturing data ecosystem, build trusted relationships across global teams, and over time, open doors to many directions within Apple — engineering, program management, data, operations, and beyond. If you are intellectually curious, technically capable, and want to learn how Apple's supply chain works from the inside, this is an exceptional place to start.\n"
  },
  {
-  "title": "Functional Integration Engineer - Software Engineer",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200684394",
-  "postingDate": "2026年9月28日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200684394/functional-integration-engineer-software-engineer",
-  "minimumQualifications": "BS degree in computer science or equivalent field with 10+ years of experience in integration technologies.\nStrong expertise in Supply Chain and finance domain with hands on experience designing and implementing large projects.\nKnowledge and experience in Apache Camel based integrations. \nKnowledge and experience in middleware technologies like Software AG webMethods, MuleSoft\nKnowledge and experience in Java or Python for building middleware or backend applications. \nAI / ML implementation experience\nFluent written and spoken communication in both Mandarin and English for all professional duties.\nDeep understanding of basic security concepts and protocols - authentication, authorization, signing, encryption, SSL/TLS, SSH/SFTP, PKI, X509 certificates and PGP. \nHands on experience in working with industry standards like EDI X12, XML, JSON and API’s.\nStrong collaboration, communication, interpersonal, and organizational skills.\nInfluence others to get things done\nSelf-motivate, learn quickly and deliver results with minimal supervision\nHandle ambiguity and solve problems despite uncertainties\nAbility to lead large projects focussing on innovation, team work and results.\n\n",
-  "preferredQualifications": "Experience in handling sensitive customer data like PII, SSN and other sensitive PCI and SOX data \nDeep understanding of different partner types in the Supply chain domain and their business processes\nProven ability to manage projects with on-time delivery.\nDemonstrated capability to look beyond the curve and add value to business teams.\nFamiliarity and implementation knowledge of cloud technologies.\nInsight & creativity to see around corners and to design systems in order to mitigate future risk\n",
-  "description": "Apple eBusiness Services team is seeking an outstanding B2B Integration Software Engineer to implement innovative and scalable integration solutions. This is an excellent opportunity for a self motivated, enthusiastic, result oriented person to provide solutions using various integration technology stacks. \n"
- },
- {
   "title": "Site Reliability Engineer, eBusiness Services",
   "team": "Software and Services",
   "teamCode": "SFTWR",
@@ -2608,21 +2608,6 @@
   "minimumQualifications": "Bachelor's degree in Computer Science, a related field, or equivalent practical experience.\n3+ years of experience in a Site Reliability Engineering, DevOps, or production operations role\nExperience automating infrastructure tasks using one or more programming or scripting languages.\nUnix or Linux administration and performance tuning skills, 0 ~ 3 years of leading services in a large-scale *nix environment.\nExperience with hybrid infrastructure management across on-prem and cloud environments (e.g., AliCloud): compute, networking, storage, and data stores such as Oracle, Cassandra, MongoDB, and Postgres.\nExperience applying security practices: access controls, patching, TLS/SSL, and identifying threats at the application and network level.\nExperience troubleshooting distributed systems failures and driving incidents through to resolution.\nCandidate should have working experience using Kubernetes concepts such as Networking, Storage, Secrets, Deployments, and containers.\nProficiency in English and Mandarin.",
   "preferredQualifications": "Experience with observability and alerting tools (e.g., metrics, tracing, and dashboarding platforms)\nExperience applying SRE principles — error budgets, SLAs, SLOs, and SLIs — to measure and improve service reliability\nExperience with container orchestration platforms, including deployments, networking, storage, and secrets management\nFoundational knowledge of release engineering: CI/CD pipelines, version control, and deployment methodologies\nFoundational knowledge of distributed systems concepts: scalability, fault tolerance, and trade-offs under load\nAbility to communicate clearly across cross-functional and global teams, adjusting technical detail for different audiences\nAbility to work independently and take initiative in ambiguous or fast-changing situations",
   "description": "This role is responsible for the reliability, monitoring, and operational health of production data center services. It includes triaging and resolving incidents, building automation to reduce manual work, and partnering with engineering teams to improve system resilience as services scale."
- },
- {
-  "title": "Data Services Engineer",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200679797",
-  "postingDate": "2026年8月25日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200679797/data-services-engineer",
-  "minimumQualifications": "Bachelor's degree in Computer Science or equivalent experience\n5+ years of hands-on experience operating and scaling distributed data platforms — including Cassandra, Kafka, Elasticsearch, Redis — in large-scale production environments\nDemonstrated ability to lead technical projects independently — from scoping and design through delivery and post-launch ownership\nDeep expertise with multi-cloud architectures\nWith data services like Aurora Postger,RDS MSK, ElastiCache) and experience designing hybrid cloud environments.\nFamiliarity with Ali Cloud services (e.g., ApsaraDB, Kafka on Ali Cloud, Elasticsearch/OpenSearch equivalents) and the ability to evaluate and compare internally available databases and in-house platforms against Ali Cloud offerings to inform build-vs-adopt decisions\nAbility to design and implement custom observability and metrics solutions for DataServices — combining in-house tooling with open-source frameworks (e.g., Prometheus, Grafana, OpenTelemetry) — to support monitoring across AWS, Ali Cloud, and internal platforms.\nStrong infrastructure-as-code proficiency using Terraform, Ansible, Crossplane, or equivalent — with a track record of building reusable, scalable automation\nExperience deploying and operating containerized database workloads on Kubernetes in production\nSolid Python skills for automation, operational tooling, and platform workflows\nDeep understanding of database internals — query optimization, cluster tuning, capacity planning, and failure analysis\nProven experience designing and executing HA/DR strategies, zero-downtime migrations, and large-scale infrastructure transitions\nStrong cross-functional collaboration skills — ability to influence without authority and drive alignment across engineering teams",
-  "preferredQualifications": "Experience building or improving observability and alerting frameworks for database fleet monitoring (Grafana, Prometheus, OpenTelemetry)\nExperience provisioning and managing AWS Managed Data Services (RDS Aurora, MSK, ElastiCache) using Crossplane — defining cloud infrastructure as Kubernetes-native custom resources\nFamiliarity with security and compliance requirements in financial data systems\nBackground in platform migrations — data center-to-cloud, infrastructure consolidation, or cloud-to-cloud transitions\nExperience at elevating team technical standards through code review, runbooks, and shared tooling\nExposure to emerging technologies including vector databases or AI-ready data infrastructure\n",
-  "description": "Wallets, Payments and Commerce (WPC) Engineering is looking for a skilled Data Services Engineer to help architect, scale, and evolve our data infrastructure across cloud and on-premise environments. \n\nOur team is responsible for delivering high-performance, highly available data services — including relational, NoSQL, streaming, and search platforms — that power Apple's financial systems at massive scale. \n\nThis position requires a highly motivated individual who likes large-scale challenges in a fast-paced environment. This role requires the ability to work independently on live production systems while collaborating with multiple teams. If you are passionate about building infrastructure that operates at the intersection of scale, resilience, and innovation, we want to hear from you."
  },
  {
   "title": "Software Engineer (Reliability Engineering), IS&T Ai & Data Platforms",
@@ -3390,6 +3375,21 @@
   "description": "Imagine what you could do here. At Apple, new ideas have a way of becoming products,\nservices, and customer experiences very quickly. Every single day, people do amazing things at\nApple. Do you want to impact billions of users by developing an extraordinary product with a\nprime focus on achieving the best wireless performance? You will become part of a hands-on\ndevelopment team that furthers engineering perfection, creativity and innovation. Dynamic,\ninspiring people and innovative technologies are the norm here. We want you to join our team if\nyou are a resourceful engineer with the desire to research and develop solutions that do not yet\nexist. Bring passion and dedication to your job and there's no telling what you could accomplish.\n\nApplications must be in English."
  },
  {
+  "title": "Embedded Software Engineer",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200615795",
+  "postingDate": "2025年10月28日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200615795/embedded-software-engineer",
+  "minimumQualifications": "Bachelor’s/Master's degree or equivalent experience in computer science or a related field\nHighly proficient in C/C++ and object oriented programming\nProfound understanding on Operating System concept\nExperience with programming on embedded system\nFluent in both oral and written English",
+  "preferredQualifications": "5+ years' work experience as a system or embedded software engineer\nExperience with operating systems design and kernel/bootloader development\nExperience with platform bring-up or porting of operating systems\nExperience with writing embedded device drivers\nExperience with programing on cryptography\nExperience with coding on server client mode software with enhanced security\nExtensive knowledge of hardware platforms & processor architectures\nProven creative, critical logical thinking and troubleshooting skills\nHighly self-motivated and capable of finishing tasks alone\nStrong communication and interpersonal skills\nAbilities to work in a fast paced environment\nApple is an Equal Opportunity Employer that is committed to inclusion and diversity. We also take affirmative action to offer employment and advancement opportunities to all applicants, including minorities, women, protected veterans, and individuals with disabilities. Apple will not discriminate or retaliate against applicants who inquire about, disclose, or discuss their compensation or that of other applicants.",
+  "description": "-You will support product requirements for iPhone/iPad/Mac/Apple Watch/AppleTV/Apple Vision Pro - Bring-up, verification, and triage of new hardware platforms - Work cooperatively with other parts of Apple to diagnose and triage new product introduction (NPI) issues in the factory.\n-You will work with cross-functional teams and help deliver high-quality software at the fundamental layer of the operating system, including frameworks, daemons, and drivers for both factory and consumers.\n-You need to keep security and performance in mind, enabling key features while protecting privacy and preventing fraudulence.\n-Working on technology you will have the opportunity to have a major impact on the implementation and quality of Apple's next generation products.\n-Up to 10-20% travel."
+ },
+ {
   "title": "AIML - Machine Learning Engineer, Data & Machine Learning Innovation",
   "team": "Machine Learning and AI",
   "teamCode": "MLAI",
@@ -3630,21 +3630,6 @@
   "description": "-  EE/HW development and bring up\n\n-  SW development\n\n-  Hands on Prototype bring up and debugging\n\n-  Failure analysis"
  },
  {
-  "title": "Embedded Software Engineer",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200615795",
-  "postingDate": "2025年10月28日",
-  "locations": [
-   "Shenzhen"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200615795/embedded-software-engineer",
-  "minimumQualifications": "Bachelor’s/Master's degree or equivalent experience in computer science or a related field\nHighly proficient in C/C++ and object oriented programming\nProfound understanding on Operating System concept\nExperience with programming on embedded system\nFluent in both oral and written English",
-  "preferredQualifications": "5+ years' work experience as a system or embedded software engineer\nExperience with operating systems design and kernel/bootloader development\nExperience with platform bring-up or porting of operating systems\nExperience with writing embedded device drivers\nExperience with programing on cryptography\nExperience with coding on server client mode software with enhanced security\nExtensive knowledge of hardware platforms & processor architectures\nProven creative, critical logical thinking and troubleshooting skills\nHighly self-motivated and capable of finishing tasks alone\nStrong communication and interpersonal skills\nAbilities to work in a fast paced environment\nApple is an Equal Opportunity Employer that is committed to inclusion and diversity. We also take affirmative action to offer employment and advancement opportunities to all applicants, including minorities, women, protected veterans, and individuals with disabilities. Apple will not discriminate or retaliate against applicants who inquire about, disclose, or discuss their compensation or that of other applicants.",
-  "description": "-You will support product requirements for iPhone/iPad/Mac/Apple Watch/AppleTV/Apple Vision Pro - Bring-up, verification, and triage of new hardware platforms - Work cooperatively with other parts of Apple to diagnose and triage new product introduction (NPI) issues in factory.\n-You will work with cross-functional teams and help delivering high quality software at fundamental layer of operating system including frameworks, daemons, drivers for both factory and consumers.\n-You need to keep security and performance in mind, enabling key features while protecting privacy and preventing fraudulence.\n-Working on technology you will have the opportunity to have a major impact on the implementation and quality of Apple's next generation products.\n-Up to 10-20% travel."
- },
- {
   "title": "System QA Engineer Lead (Beats SQA)",
   "team": "Hardware",
   "teamCode": "HRDWR",
@@ -3688,21 +3673,6 @@
   "minimumQualifications": "",
   "preferredQualifications": "",
   "description": "-  Schematic capture\n-  Manage PCB layout design\n-  Prototype bring up and debugging\n-  Functional verification\n-  Signal characterization\n-  Working with and managing suppliers/manufacturing partners \n-  Hardware bug tracking\n-  Scripting language developing"
- },
- {
-  "title": "Hardware System Integration Engineer - AirPods",
-  "team": "Hardware",
-  "teamCode": "HRDWR",
-  "category": "hw_sw",
-  "positionId": "200683452",
-  "postingDate": "2026年9月15日",
-  "locations": [
-   "Suzhou"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200683452/hardware-system-integration-engineer-airpods",
-  "minimumQualifications": "Bachelors or Masters degree in Electrical Engineering or equivalent.\n2+ years relevant industry experience in designing electronics and/or embedded systems, or fresh graduate worked as key contributor on HW projects in university.\nStrong Electrical Engineering fundamentals (analog/digital design, signal/power integrity, etc.)\nHands-on experience in prototyping, bring-up, debug and validation.\nComfortable in a lab environment using oscilloscopes, spectrum analyzers, frequency counters, etc.",
-  "preferredQualifications": "Experience with high volume products / consumer electronics from proof of concept to mass production; prior experience in working with contract manufacturers highly desirable.\nExpertise in board and flex designs including schematic and layout with strong abilities to implement to a timeline and deliver high quality designs.\nKnowledge in one or more of the following areas: CPU/SOC, power(DC-DC converters, battery, power management, low power design), inductive power, analog circuits, audio, RF integration and measurement, sensor design and integration, ESD safety.\nPython/scripting experience.\nDesign validation including bench analysis for proving performance to factory test for guaranteeing quality.\nExperience working with mechanical design, software, reliability, manufacturing, and operations organizations is desirable.\nExperience with challenging and multi-disciplinary failure analysis.\nExcellent written skills for clear reporting of data analysis and conclusions.",
-  "description": "Seeking hardworking engineers who have passion on hardware, you will be responsible for owning aspects of system HW development from HW design to build in the factory, like PCB/flex design, crafting optimized system validation plans, owning manufacturing test requirements, prototype bringup and testing, data analysis and issue debug. \n\nKey parts of the responsibilities will be that work with manufacturing factory's EE team in the factory on tool design, testing, failure analysis, validation and other HW related cross team support. Travel to factories in other cities and countries might be needed. \n\nExperienced team members will get to influence future AirPods architectures based on learnings from successfully executing their programs."
  },
  {
   "title": "System EE - EE/HW Intern (Suzhou)",

@@ -16,14 +16,14 @@
    }
   ],
   "positionId": "114438029",
-  "postingDate": "2026年12月20日",
+  "postingDate": "2026年12月21日",
   "postingTitle": "CN-Store Leader",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-20T05:57:44.843142923Z",
+  "postDateInGMT": "2026-12-21T06:59:45.493781495Z",
   "transformedPostingTitle": "cn-store-leader",
   "reqId": "PIPE-114438029",
   "managedPipelineRole": true,
@@ -56,14 +56,14 @@
    }
   ],
   "positionId": "114438255",
-  "postingDate": "2026年12月20日",
+  "postingDate": "2026年12月21日",
   "postingTitle": "CN-Senior Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-20T05:57:44.843151358Z",
+  "postDateInGMT": "2026-12-21T06:59:45.493794311Z",
   "transformedPostingTitle": "cn-senior-manager",
   "reqId": "PIPE-114438255",
   "managedPipelineRole": true,
@@ -96,14 +96,14 @@
    }
   ],
   "positionId": "114438027",
-  "postingDate": "2026年12月20日",
+  "postingDate": "2026年12月21日",
   "postingTitle": "CN-Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-20T05:57:44.843153622Z",
+  "postDateInGMT": "2026-12-21T06:59:45.493796633Z",
   "transformedPostingTitle": "cn-manager",
   "reqId": "PIPE-114438027",
   "managedPipelineRole": true,
@@ -136,14 +136,14 @@
    }
   ],
   "positionId": "114438030",
-  "postingDate": "2026年12月20日",
+  "postingDate": "2026年12月21日",
   "postingTitle": "CN-Specialist",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-20T05:57:44.843154935Z",
+  "postDateInGMT": "2026-12-21T06:59:45.493798454Z",
   "transformedPostingTitle": "cn-specialist",
   "reqId": "PIPE-114438030",
   "managedPipelineRole": true,
@@ -1037,46 +1037,6 @@
   "homeOffice": false,
   "jobPositionId": "REQ-200694682",
   "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200690892-0351",
-  "jobSummary": "Are you passionate about shaping the future of safe and responsible artificial intelligence? We are an AI Research and Safety team focused on developing machine learning systems that protect users and deliver remarkably safe experiences across generative AI features. We are seeking a highly motivated and research-driven Machine Learning and AI Safety Research Intern to dive deep into frontier AI technology. In this role, you will focus on applied research in generative AI safety, alignment, and model robustness. You will have the unique opportunity to collaborate with world-class research and engineering teams, transforming your innovative findings into practical, real-world solutions and contributing to impactful research papers. If you thrive on solving ambiguous challenges and want to help build trustworthy AI systems for millions of users, we want to hear from you.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-BJS",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Beijing",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200690892",
-  "postingDate": "2026年10月26日",
-  "postingTitle": "Machine Learning and AI Safety Research Intern",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-10-26T17:49:29.242Z",
-  "transformedPostingTitle": "machine-learning-and-ai-safety-research-intern",
-  "reqId": "200690892-0351",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Machine Learning and AI",
-   "teamID": "teamsAndSubTeams-MLAI",
-   "teamCode": "MLAI"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200690892",
-  "isMultiLocation": true,
   "postExternal": true
  },
  {
@@ -2760,6 +2720,46 @@
   "postExternal": true
  },
  {
+  "id": "200683731-0786",
+  "jobSummary": "Imagine what you could do here! At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. \n\nThe people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it! \n\nApple Manufacturing Design Engineers (MDE’s) are extraordinary engineers that provide end to end manufacturing and process solutions for key design features. This includes manufacturing process development and capability (includes incorporating all aspects of equipment, consumables, key parameters, process setup, and qualification), selection and/or design of manufacturing equipment, automation and strategic R&D. This also demands scaling up NPI process in mass production with world class factory management skills and Lean manufacturing knowledge. ",
+  "locations": [
+   {
+    "postLocationId": "postLocation-CHG",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Changsha",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200683731",
+  "postingDate": "2026年9月29日",
+  "postingTitle": "Manufacturing Design Engineer, Brittles",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-09-29T05:30:22.467Z",
+  "transformedPostingTitle": "manufacturing-design-engineer-brittles",
+  "reqId": "200683731-0786",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Operations and Supply Chain",
+   "teamID": "teamsAndSubTeams-OPMFG",
+   "teamCode": "OPMFG"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200683731",
+  "isMultiLocation": true,
+  "postExternal": true
+ },
+ {
   "id": "200581775-1199",
   "jobSummary": "Imagine what you could do here! At Apple, creative ideas have a way of becoming\nwonderful products, services, and customer experiences very quickly. Bring passion and\ndedication to your job and there's no telling what you could accomplish.\nWe are looking for a Product Design Engineer to join the Input/Mac team. You will drive the\ndevelopment of the product in a dynamic and fast-paced engineering environment by\npartnering with cross-functional groups such as industrial designers and product\nmarketing, as well as a slew of hardware engineering teams. We have a firm dedication to\nfairness and diversity, recognizing that our culture is strengthened through the wealth of\nperspectives contributed by each employee; we seek to tap into this extraordinary\nresource and incorporate it into how we do business. Come join us and be empowered to\ndo the best and most impactful work of your life.",
   "locations": [
@@ -3157,6 +3157,126 @@
   "homeOffice": false,
   "jobPositionId": "PIPE-200628625",
   "isMultiLocation": true,
+  "postExternal": true
+ },
+ {
+  "id": "200699923-3715",
+  "jobSummary": "The Insight team runs one of Apple's most critical Big Data The Insight team runs one of Apple’s most critical Big Data ecosystems—an exabyte-scale, highly-available infrastructure that underpins manufacturing operations for every Apple product globally. Every iPhone, iPad, and Mac has touched our systems.\n\nWe advance technology by relying on each other’s strengths and skills to build something bigger than ourselves. For this reason, team culture is central to our values—we value social skills, empathy, and integrity as much as technical craft.\n\n",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200699923",
+  "postingDate": "2026年12月21日",
+  "postingTitle": "DevOps Engineering Manager – ETS / Insight",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-21T06:56:30.356Z",
+  "transformedPostingTitle": "devops-engineering-manager-ets-insight",
+  "reqId": "200699923-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Software and Services",
+   "teamID": "teamsAndSubTeams-SFTWR",
+   "teamCode": "SFTWR"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200699923",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200702137-3715",
+  "jobSummary": "The people here at Apple don’t just build products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple and help us leave the world better than we found it. \n\nWe are looking for a versatile and experienced Sr. Robotics Expert with end-to-end system expertise to accelerate the exploration of new concepts, and to bring innovative ideas to life through efficient hands-on hardware and experience-focused prototyping. Your work will directly influence future explorations by demonstrating the viability and potential of new technologies.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200702137",
+  "postingDate": "2026年12月21日",
+  "postingTitle": "Sr Robotics Expert",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-21T06:33:38.329Z",
+  "transformedPostingTitle": "sr-robotics-expert",
+  "reqId": "200702137-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Hardware",
+   "teamID": "teamsAndSubTeams-HRDWR",
+   "teamCode": "HRDWR"
+  },
+  "type": "PIPE",
+  "homeOffice": false,
+  "jobPositionId": "PIPE-200702137",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200684394-3715",
+  "jobSummary": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. The people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. ",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200684394",
+  "postingDate": "2026年12月21日",
+  "postingTitle": "Functional Integration Engineer - Software Engineer",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-21T02:26:26.296Z",
+  "transformedPostingTitle": "functional-integration-engineer-software-engineer",
+  "reqId": "200684394-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Software and Services",
+   "teamID": "teamsAndSubTeams-SFTWR",
+   "teamCode": "SFTWR"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200684394",
+  "isMultiLocation": false,
   "postExternal": true
  },
  {
@@ -3921,7 +4041,7 @@
  },
  {
   "id": "200699815-3715",
-  "jobSummary": "Here in the Apple Store Online team, we are responsible for Apple’s largest store. Our main goal is to deliver a magnificent, personal digital experience where customers can shop, buy and learn everything Apple, wherever they are. Each customer should feel like they are our only customer and our job is to set the bar for the experience they receive. To run such an extraordinary store, it takes extraordinary people, and we are looking for someone to help us do extraordinary things.\n\nWe're searching for a dynamic, highly motivated function lead with phenomenal ideas and a real passion for livestream to lead the Retail Customer Care (RCC) livestream team. This leader will directly oversee Livestream Host, Content Writing, Demo Creation and Moderation functions, and partner with groups across Apple to deliver outstanding livestream customer experience. The position requires leadership, people development, and tactical execution of new and existing programs. As a member of the RCC leadership team, the individual will require strong cross-functional leadership skills and a demonstrated track record of aiming for excellence in the area of Customer Experience.",
+  "jobSummary": "Here in the Apple Store Online team, we are responsible for Apple’s largest store. Our main goal is to deliver a magical, personal digital experience where customers can shop, buy and learn everything Apple, wherever they are. Each customer should feel like they are our only customer and our job is to set the bar for the experience they receive. To run such an extraordinary store, it takes extraordinary people, and we are looking for someone to help us do extraordinary things.\n\nWe're searching for a dynamic, highly motivated function lead with phenomenal ideas and a real passion for livestream to lead the Retail Customer Care (RCC) livestream team. This leader will directly oversee Livestream Host, Content Writing, Demo Creation and Moderation functions, and partner with groups across Apple to deliver outstanding livestream customer experience. The position requires leadership, people development, and tactical execution of new and existing programs. As a member of the RCC leadership team, the individual will require strong cross-functional leadership skills and a demonstrated track record of aiming for excellence in the area of Customer Experience.",
   "locations": [
    {
     "postLocationId": "postLocation-SGI",
@@ -11560,46 +11680,6 @@
   "postExternal": true
  },
  {
-  "id": "200684394-3715",
-  "jobSummary": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. The people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. ",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200684394",
-  "postingDate": "2026年9月28日",
-  "postingTitle": "Functional Integration Engineer - Software Engineer",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-28T11:47:39.807Z",
-  "transformedPostingTitle": "functional-integration-engineer-software-engineer",
-  "reqId": "200684394-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200684394",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200684393-3715",
   "jobSummary": "Imagine what we could do together. At Apple, new ideas have a way of becoming excellent products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. The people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts.\n\nApple's B2B team manages critical integrations with Apple's supply chain partners such as manufacturers, logistics providers, banks, resellers and business customers. We are seeking a technically hands on individual with a real passion for programming and automation.\n\nJoin our dynamic team as a Software Reliability Engineer (SRE) and dive into innovative work culture fueled by machine learning, anomaly detection and threat detection. Collaborate with a highly motivated team of professionals who push boundaries and delivering exceptional results. This position offers an exciting opportunity to build your career as an SRE in a supportive environment, where continuous learning and professional development are prioritized. \n",
   "locations": [
@@ -14240,46 +14320,6 @@
   "postExternal": true
  },
  {
-  "id": "200679797-3715",
-  "jobSummary": "The people here at Apple don’t just build products — we craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that supports the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it.\n\nAre you interested in building high-performance, highly scalable and available database systems that support Apple’s current and future growth?  Are you seeking an environment where you can drive innovation? If so, please read ahead!\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200679797",
-  "postingDate": "2026年8月25日",
-  "postingTitle": "Data Services Engineer",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-25T02:51:43.842Z",
-  "transformedPostingTitle": "data-services-engineer",
-  "reqId": "200679797-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200679797",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200678894-3715",
   "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nHere on the Apple Store Online team, we are responsible for Apple’s largest store. Our main goal is to deliver a magical, personal digital experience where customers can shop, buy and learn everything Apple, wherever they are. Each customer should feel like they are our only customer and our job is to set the bar for the experience they receive. To run such an extraordinary store, it takes extraordinary people, and we are looking for someone to help us do extraordinary things.\n\nWe are looking for a passionate, highly motivated, and hands-on applied Senior Machine Learning Engineer. This role will assist our Online Retail Decision Automation team by helping to research and develop the next generation of algorithms used to drive the Apple Online experience! The role spans central areas of our Apple Online Store including developing models for product search, recommendation systems (e.g. ranking, page generation), personalization (e.g. evidence, messaging, marketing), Generative AI and\noptimizing Apple-wide systems & infrastructure. As a member of the fast-paced team, you will have the outstanding and great opportunity to be part of new projects and craft upcoming products that will delight and encourage millions of Appleʼs customers ever day.",
   "locations": [
@@ -15400,46 +15440,6 @@
   "postExternal": true
  },
  {
-  "id": "200678047-3715",
-  "jobSummary": "The people here at Apple don’t just build products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple and help us leave the world better than we found it. \n\nWe are looking for a versatile and experienced Sr. Robotics Expert with end-to-end system expertise to accelerate the exploration of new concepts, and to bring innovative ideas to life through efficient hands-on hardware and experience-focused prototyping. Your work will directly influence future explorations by demonstrating the viability and potential of new technologies.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200678047",
-  "postingDate": "2026年8月14日",
-  "postingTitle": "Senior Robotics Expert",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-14T07:31:31.368Z",
-  "transformedPostingTitle": "senior-robotics-expert",
-  "reqId": "200678047-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Hardware",
-   "teamID": "teamsAndSubTeams-HRDWR",
-   "teamCode": "HRDWR"
-  },
-  "type": "PIPE",
-  "homeOffice": false,
-  "jobPositionId": "PIPE-200678047",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200676942-3715",
   "jobSummary": "Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world? Join Apple’s Information Systems and Technology (IS&T) organization.  IS&T is the engine behind everything Apple does for customers and for the people who build for them. It’s Apple’s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions, and keeping the technology that defines modern life running flawlessly, IS&T makes the impossible feel effortless.\n\nDo you love building solutions to handle global complexity and immense scale? Imagine what you could do here.\n\nIS&T Asia Pacific (APAC) brings together all IS&T functions across the Asia Pacific region, partnering with global leadership to deliver key programs at a regional level. The team works closely with APAC business and sales teams, providing real-time visibility into how IS&T systems and tools are performing across the region.",
   "locations": [
@@ -15836,46 +15836,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200675988",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200676309-3715",
-  "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nHere on the Apple Store Online team, we are responsible for Apple’s largest store. Our main goal is to deliver a magical, personal digital experience where customers can shop, buy and learn everything Apple, wherever they are. Each customer should feel like they are our only customer and our job is to set the bar for the experience they receive. To run such an extraordinary store, it takes extraordinary people, and we are looking for someone to help us do extraordinary things.\n\nOur ASO User Acceptance Testing (UAT) team is a Quality Team responsible for partnering cross functionally across Apple, with business and technical teams, to evaluate the functionality and integrity of our digital and transactional solutions. We are the quality leader chartered with validating and endorsing our digital solutions, overseeing final readiness, functionality, and the end-to-end customer journey for the Apple Store Online business and ensuring the experience that we create matches what we had envisioned for our customers. We hold ourselves to a standard where good enough is never enough — if that resonates with you, this is the team for you!",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200676309",
-  "postingDate": "2026年8月06日",
-  "postingTitle": "UAT Manager, Apple Store Online (China)",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-06T16:26:26.746Z",
-  "transformedPostingTitle": "uat-manager-apple-store-online-china",
-  "reqId": "200676309-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Corporate Functions",
-   "teamID": "teamsAndSubTeams-CORSV",
-   "teamCode": "CORSV"
-  },
-  "type": "PIPE",
-  "homeOffice": false,
-  "jobPositionId": "PIPE-200676309",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -18280,6 +18240,46 @@
   "postExternal": true
  },
  {
+  "id": "200615795-3715",
+  "jobSummary": "Are you a big-picture thinker who loves setting ambitious goals? Do you have a passion for understanding how each line of code affects all the others? In the Core Operating Systems group we ensure the OS is inseparable from each device’s identity as a whole. We work on a core technology that is committed to building fully integrated operating systems which combines hardware, software, and apps into a single Apple experience. Your dedication to cross-disciplinary collaboration will help develop groundbreaking technologies, such as iOS, macOS, watchOS, tvOS and visionOS. By crafting these distinct and holistic user experiences, you’ll continue to uphold and advance the excellence people expect from Apple devices.\n\nThe CoreOS Asia team within Apple's CoreOS organization is looking for an extraordinary software engineer to work on state-of-the art technology, bring-up and triage of next generation Apple devices under rapid product iteration. In this role you will have the opportunity to make a major impact in the way that Apple develops and ships our products. We strive to create and foster a friendly environment that welcomes innovation and liberating amount of autonomy.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200615795",
+  "postingDate": "2025年10月28日",
+  "postingTitle": "Embedded Software Engineer",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2025-10-28T05:44:40.957Z",
+  "transformedPostingTitle": "embedded-software-engineer",
+  "reqId": "200615795-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Software and Services",
+   "teamID": "teamsAndSubTeams-SFTWR",
+   "teamCode": "SFTWR"
+  },
+  "type": "PIPE",
+  "homeOffice": false,
+  "jobPositionId": "PIPE-200615795",
+  "isMultiLocation": true,
+  "postExternal": true
+ },
+ {
   "id": "200625753-3715",
   "jobSummary": "Imagine what you could do here. At Apple, innovative ideas have a way of quickly becoming extraordinary products, services, and customer experiences. This is where individual imaginations and experiences capture together that leads to phenomenal work. Bring passion and dedication to your job and there's no telling what you could accomplish!\n\nThe people here at Apple don’t just create products — they invent the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it!",
   "locations": [
@@ -19920,46 +19920,6 @@
   "postExternal": true
  },
  {
-  "id": "200683731-3435",
-  "jobSummary": "Imagine what you could do here! At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. \n\nThe people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it! \n\nApple Manufacturing Design Engineers (MDE’s) are extraordinary engineers that provide end to end manufacturing and process solutions for key design features. This includes manufacturing process development and capability (includes incorporating all aspects of equipment, consumables, key parameters, process setup, and qualification), selection and/or design of manufacturing equipment, automation and strategic R&D. This also demands scaling up NPI process in mass production with world class factory management skills and Lean manufacturing knowledge. ",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SHZ",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shenzhen",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200683731",
-  "postingDate": "2026年9月29日",
-  "postingTitle": "Manufacturing Design Engineer, Brittles",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-29T05:30:22.467Z",
-  "transformedPostingTitle": "manufacturing-design-engineer-brittles",
-  "reqId": "200683731-3435",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Operations and Supply Chain",
-   "teamID": "teamsAndSubTeams-OPMFG",
-   "teamCode": "OPMFG"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200683731",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200684399-3435",
   "jobSummary": "Imaging what you could do here! At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.\nThe people here at Apple don’t just build products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it! ",
   "locations": [
@@ -20720,46 +20680,6 @@
   "postExternal": true
  },
  {
-  "id": "200615795-3435",
-  "jobSummary": "Are you a big-picture thinker who loves setting ambitious goals? Do you have a passion for understanding how each line of code affects all the others? In the Core Operating Systems group we ensure the OS is inseparable from each device’s identity as a whole. We work on a core technology that is committed to building fully integrated operating systems which combines hardware, software, and apps into a single Apple experience. Your dedication to cross-disciplinary collaboration will help develop groundbreaking technologies, such as iOS, macOS, watchOS, tvOS and visionOS. By crafting these distinct and holistic user experiences, you’ll continue to uphold and advance the excellence people expect from Apple devices.\n\nThe CoreOS Asia team within Apple's CoreOS organization is looking for an extraordinary software engineer to work on state-of-the art technology, bring-up and triage of next generation Apple devices under rapid product iteration. In this role you will have the opportunity to make a major impact in the way that Apple develops and ships our products. We strive to create and foster a friendly environment that welcomes innovation and liberating amount of autonomy.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SHZ",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shenzhen",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200615795",
-  "postingDate": "2025年10月28日",
-  "postingTitle": "Embedded Software Engineer",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2025-10-28T05:44:40.957Z",
-  "transformedPostingTitle": "embedded-software-engineer",
-  "reqId": "200615795-3435",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "PIPE",
-  "homeOffice": false,
-  "jobPositionId": "PIPE-200615795",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200628600-3435",
   "jobSummary": "Passion works here.  Apple is a place where extraordinary people gather to do their best work. Our community is made up of every kind of individual: artists and designers, engineers and scientists, thinkers and doers. Together we create things and experiences people once couldn’t have imagined — and now can’t imagine living without. So if you’re excited by the idea of making a real impact, a career with Apple might be your dream job. Just be ready to dream big.",
   "locations": [
@@ -21196,46 +21116,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200684989",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200683452-3916",
-  "jobSummary": "At Apple, new ideas have a way of quickly becoming extraordinary products, services, and customer experiences. Sound is an essential and compelling facet of the customer experience. Apple is assembling a world-class team of engineers who obsesses over the delivery of products that enables our customers to experience music with delight and communicate with clarity. The AirPods System HW team consists of outstanding electrical engineers who own and deliver electronic solutions by closely collaborating with multi-functional teams such as industrial design, product design, technologies and manufacturing. The small form factor of these products enables us to innovate in every aspect of product development that includes areas like advanced physical architectures, new RF technologies and highly power-optimized IC development. We are a diverse team of electrical engineers with a passion for audio, music and product development.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SUZ",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Suzhou",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200683452",
-  "postingDate": "2026年9月15日",
-  "postingTitle": "Hardware System Integration Engineer - AirPods",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-15T04:02:54.585Z",
-  "transformedPostingTitle": "hardware-system-integration-engineer-airpods",
-  "reqId": "200683452-3916",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Hardware",
-   "teamID": "teamsAndSubTeams-HRDWR",
-   "teamCode": "HRDWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200683452",
   "isMultiLocation": false,
   "postExternal": true
  },
