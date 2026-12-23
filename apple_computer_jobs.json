@@ -75,6 +75,21 @@
   "description": "This role requires familiarity with FATP(Final Assembly, Test and Pack) testing & processes in its supply chain. The ability to work independently, good collaboration skills, and strong communications ability both in English and Mandarin are also required.\n\nIn this role, you will design & validate FATP test stations and constantly pursue new test methods as well as labor/cost reduction and automation.\n\nYou will travel (30%~50%) to both domestic and overseas suppliers’ sites for critical tasks."
  },
  {
+  "title": "Software Development/iOS Accessibility QA Engineer Intern",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200702468",
+  "postingDate": "2026年12月23日",
+  "locations": [
+   "Beijing"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200702468/software-development-ios-accessibility-qa-engineer-intern",
+  "minimumQualifications": "VoiceOver Expertise: Deep understanding of VoiceOver gestures, settings, and best practices for creating accessible iOS applications.\nAnalytical Skills: Ability to analyze complex problems and propose practical solutions.\nLanguage Skills: Proficiency in English is required; proficiency in Chinese (Mandarin) is a plus, especially regarding testing mixed language content.",
+  "preferredQualifications": "Ability to clearly and concisely document accessibility issues, including detailed steps to reproduce.\nExcellent communication and interpersonal skills, with the ability to effectively collaborate with technical teams.",
+  "description": "As an iOS Accessibility QA Engineer, you will play a vital role in identifying, reproducing, and helping resolve accessibility issues within iOS, with a primary focus on VoiceOver functionality.\n\nYou will work directly alongside our development and QA teams, leveraging your expertise to provide invaluable insights and contribute to the creation of truly inclusive features.\n\nThis is a position focused on addressing specific challenges related to VoiceOver’s default speech."
+ },
+ {
   "title": "AIML Resident - Global Siri",
   "team": "Machine Learning and AI",
   "teamCode": "MLAI",
@@ -570,6 +585,126 @@
   "description": "You will take ownership of sophisticated characterization and debugging frameworks for Mac platforms. Operating on a global scale, your expertise will bridge the gap between initial hardware architecture and final mass production, directly optimizing the quality of Mac systems. Expect to work closely with diverse, cross-functional engineering teams, with potential travel required to support worldwide operations."
  },
  {
+  "title": "Lead SRE Software Engineer - ASE Compute",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200681913",
+  "postingDate": "2026年12月23日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200681913/lead-sre-software-engineer-ase-compute",
+  "minimumQualifications": "8+ years in a Site Reliability Engineering, DevOps, or Infrastructure focused role\nDeep experience operating large-scale, multi-tenant Kubernetes environments in production\nStrong systems background — comfortable troubleshooting across the full stack (network, OS, container runtime, application)\nExpert-level Go, with a track record of shipping and owning controllers or operators that other teams depend on.\nExperience with configuration management at scale (Puppet, Ansible, or equivalent)\nDemonstrated ability to drive cross-functional initiatives to completion\nStrong written and verbal communication skills\nEducation: Bachelor's Degree in Computer Science, an engineering-related field, or equivalent related experience",
+  "preferredQualifications": "Experience with third-party cloud platforms (AWS, GCP, or Azure)\nFamiliarity with bare-metal provisioning and lifecycle management at datacenter scale\nUnderstanding of cloud-native observability (Prometheus, Thanos, Splunk, or similar)\nExperience running infrastructure as an internal managed service with defined SLAs",
+  "description": "The ASE Compute team is looking for a Lead SRE software engineer to own the technical direction of the Kubernetes internals that Apple's services run on. You will set the architecture for our controllers and namespace management infrastructure, strengthen the reliability of our Kubernetes services, and engage with the upstream community to drive Apple's requirements. You will write the hardest parts yourself, and raise what the rest of the team can build through design review, mentoring, and the tools you build. Service teams across Apple will come to you as the technical authority on what the platform can do and where it is going. The role also offers room to build AI-assisted tooling that accelerates triage, operational workflows, and infrastructure automation for the whole team."
+ },
+ {
+  "title": "Security Site Reliability Engineer - ASE Security",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200698978",
+  "postingDate": "2026年12月23日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200698978/security-site-reliability-engineer-ase-security",
+  "minimumQualifications": "Bachelor's degree in Computer Science, a related engineering field, or equivalent experience\n7 years in a Site Reliability Engineering or infrastructure-focused role\nStrong working experience in at least one of Golang, Java, Rust, or Swift, plus scripting proficiency in Python\nHands-on experience deploying and operating production services on Alibaba Cloud, with strong container orchestration experience using ACK (or equivalent Kubernetes experience)\nExperience with infrastructure as code (Terraform/OpenTofu or Pulumi) and version-controlled production environments\nDeep experience with distributed, stateful systems operating at high scale and high availability, including distributed databases and event streaming platforms\nExperience running Tier 1 services with 24/7 support expectations\nKnowledge of securing APIs, including authentication and authorization for RESTful and gRPC services\nUnderstanding of authentication protocols and token formats such as OAuth, OIDC, and JWT\nIn-depth knowledge of TLS, mTLS, X.509 certificates, and PKI fundamentals\nStrong working knowledge of Linux systems internals, including user and access management, packaging, and service management\nStrong understanding of networking, storage, and performance at scale\nStrong sense of ownership and integrity, demonstrated through clear communication and collaboration",
+  "preferredQualifications": "Experience operating certificate authorities, signing infrastructure, or key management systems in production\nKnowledge of policy-based authorization engines such as Open Policy Agent or Zanzibar\nExperience with SSH certificate-based access, just-in-time access, or privileged access management systems\nExperience with workload or host identity and attestation (for example SPIFFE-style identity, TPM or hardware-backed keys)\nExperience with AliCloud identity, access, and key management (RAM, KMS)\nExperience with AliCloud networking and connectivity (SLB/ALB, CEN, Express Connect), with a focus on segmentation and governed cross-region connectivity\nExperience operating services in isolated environments with independent trust roots, strict change control, and limited access to shared infrastructure\nExperience operating under formal compliance regimes and local data protection requirements (SOX, ISO 27001, SOC2 or similar)\nExperience managing data persistence, backups, restore validation, and failover for distributed databases\nExperience maintaining zero-downtime deployment pipelines with canary and rollback stages. Spinnaker experience a plus\nHands-on experience with the Prometheus ecosystem, Grafana, and Splunk or similar log platforms\nExperience collaborating with a global, asynchronously communicating team, including remote operations partners and tiered support\nStrong grasp of SRE principles including monitoring, alerting, error budgets, and fault analysis\nAlibaba Cloud Certified Professional (ACP) or Expert (ACE) certification",
+  "description": "We are seeking a Site Reliability Engineer to work with development partners across identity, token issuance, policy-based authorization, and privileged host access. You will support the reliability, operability, and security posture of the services in this area, from operational readiness through to production operation and incident response. You will contribute to design and planning reviews and help maintain the operational quality of each service.\n\nThe scope covers both the service layer and the host layer, across Apple-owned infrastructure and Alibaba Cloud (AliCloud) regions serving China-mainland. You will be just as comfortable operating highly available, stateful distributed systems behind load balancers as you are with access controls, certificates, and the practical realities of rolling changes out safely across a large fleet. You will help define and drive adoption of sound operational practices that fit the team and the threat model it works against. This role often means working with a high degree of independence, so sound judgment and clear communication with remote partner teams are essential."
+ },
+ {
+  "title": "Case Management Platform Product Manager - Applied Machine Learning, IS&T Ai & Data Platforms",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200700701",
+  "postingDate": "2026年12月22日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200700701/case-management-platform-product-manager-applied-machine-learning-is-t-ai-data-platforms",
+  "minimumQualifications": "Bachelors Degree in Management, Math, Statistics, Engineering, Computer Science, Analytics, or foreign equivalent required.\n5+ yrs of experience in product / program / project management teams\nProfessional proficiency in both Mandarin and English (written and verbal)\nWorking knowledge of Alibaba Cloud (Alicloud) core services and infrastructure",
+  "preferredQualifications": "Understanding of how to build and manage product / platform strategy to deliver large-scale applications\nExperience in product management of big data platforms with AI & ML use cases\nExperience in understanding and discussing technical designs and opportunities with technical team members and partners\nExceptionally strong influence and communication skills (written and verbal), especially at the executive level\nMust be highly autonomous and comfortable working in an ambiguous, continually-changing environment\nComfortable with leading complex cross functional initiatives through influence\nAble to respond and adapt to the needs of a highly matrixed organization\nPassionate about developer and customer experience and what we can do to improve it\nDiscipline to work autonomously and independently make key decisions on products and projects\nCreativity to go beyond current processes to deliver best solution to the problem or opportunity\nInquisitiveness and a desire for continued self-improvement and development of new skills\nAbility to tell meaningful stories with data\nProficient in Keynote or PowerPoint to effectively interact, influence, and communicate at various levels of the organization",
+  "description": "Applied Machine Learning is looking for a humble and influential Product Manager who is passionate about building product strategies and leading product roadmaps. This role requires a combination of product and project management, a strong engineering background, and the ability to build collaborative relationships across various teams in Apple as well as with regional partners. As a key member of the Fraud Case Management Platform Product team, you will partner closely with data scientists, engineers, business analysts and other managers to develop and deliver exceptional products that help our organization scale efforts to further mitigate fraud, reduce risk, optimize internal operations, and improve our customer experience. You will play a vital role and be responsible for all aspects of case management product features and functionality as well as developer and user experience.\n\nYou will be expected to perform market research to understand regional requirements to drive successful implementation of the Case Management Platform on AliCloud. Based on your research, you are also expected to identify new business opportunities and implement strategic solutions that enables business stakeholders to optimize for impact, cost, resourcing, time-to-market, analytic risks and likelihood of success. You will partner with our fraud prevention teams to understand and optimize their workflows focused on preventing fraud. You will work directly with engineering teams to build out case management infrastructure and onboard new lines of\nbusiness within our Alicloud instance, enhancing and scaling the case management platform in the region."
+ },
+ {
+  "title": "Software Engineer, Data Services, IS&T Ai & Data Platforms",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200700709",
+  "postingDate": "2026年12月22日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200700709/software-engineer-data-services-is-t-ai-data-platforms",
+  "minimumQualifications": "BS or MS in Computer Science / related fields or equivalent work experience, with 3+ years in a Site Reliability Engineering / Infrastructure focused role.\nHands-on production experience with at least one of Oracle, PostgreSQL, MongoDB, or CockroachDB, including exposure to On Call and Incident Management.\nExposure to running infrastructure with reliance on automation tooling, across Datacenter and Cloud architectures (including Alibaba Cloud/Ali Cloud and/or AWS).\nSolid troubleshooting skills, a resourceful first-principles approach to problem solving, and good technical writing habits.\nGood understanding in one or more of the following programming languages: Python, Go.",
+  "preferredQualifications": "Some operational experience with stateful services on Kubernetes (operators, StatefulSets, CSI storage).\nExposure to database-as-a-service control planes, provisioning APIs, or self-service tooling.\nExperience assisting with cross-cloud / hybrid-cloud data migrations for transactional systems.\nFamiliarity with observability concepts (SLIs/SLOs), backup, and DR practices for OLTP/distributed-SQL engines.\nProficiency in Mandarin (spoken and written), to support coordination with local Ali Cloud teams and regional vendors/partners.\nContributions to open-source database projects or internal data-platform tooling.",
+  "description": "The AiDP Data Services SRE team builds engine-agnostic platform capabilities - provisioning, backup/restore, observability, and self-service - spanning Oracle, PostgreSQL, MongoDB, and CockroachDB. This role involves supporting data migration efforts across hybrid-cloud environments with minimal downtime and guaranteed data integrity, following established runbooks and adhering to local data residency and regulatory requirements. This role requires good communication and collaboration with Core Storage teams and colleagues across a distributed team."
+ },
+ {
+  "title": "Engineering Program Manager - Applied Machine Learning, IS&T Ai & Data Platforms",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200700708",
+  "postingDate": "2026年12月22日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200700708/engineering-program-manager-applied-machine-learning-is-t-ai-data-platforms",
+  "minimumQualifications": "5+ years of project management experience delivering projects, with 7+ years of overall professional experience\nProfessional proficiency in both Mandarin and English (written and verbal)\nKnowledge of various project management methodologies e.g. Waterfall, Agile/Scrum\nBachelor of Science Degree in Computer Science or foreign equivalent\nWorking knowledge of Alibaba Cloud (Alicloud) core services and infrastructure",
+  "preferredQualifications": "Bachelor of Science Degree in Computer Science\nExperience leading teams/ people management experience is a plus.\nMaster's in Business Administration\nProject Management certification (e.g. PMP , CSM) is a plus\nExperience delivering programs on Alibaba Cloud (Alicloud) - including services such as ECS, MaxCompute, PAI (Platform for AI), OSS, and related big-data/ML offerings\nTechnical Program Management / Engineering Management experience, including working with operations teams, vendors, and contractors\nDemonstrated ability to build project summaries, roadmaps, creative concepts, impact analysis, and prioritization in order to influence stakeholders\nDetailed knowledge and understanding of key architecture components of distributed computing systems, and the software development lifecycle including requirements analysis, design, development, testing, and deployment\nDepth of technical understanding in cloud, big-data platforms, and machine learning\nProficient in Keynote or PowerPoint to effectively interact, influence, and communicate at various levels of the organization",
+  "description": "Join Apple's AML Team as an Engineering Program Manager driving our machine learning platforms on Alibaba Cloud (Alicloud). This role requires a combination of product and project management, a strong engineering background, and the ability to build collaborative relationships across various teams in Apple as well as with regional partners. We are looking for someone who loves digging into details, driving operational efficiencies under demanding timeframes, and driving large, complex projects.\n\nYou will partner with our Data Science team to manage programs focused on preventing fraud. You will work directly with engineering teams to build out infrastructure and develop new integrations within our Alicloud instance, enhancing and scaling our machine learning platforms in the region. You will be expected to lead the team in delivering solutions that meet Apple's business goals while maintaining the highest industry and Apple Information Technology standards, along with the compliance and data-residency requirements specific to operating on\nAlibaba Cloud.\n\nGiven close collaboration with local engineering teams, partners, and vendors, this role requires professional fluency in both Mandarin and English."
+ },
+ {
+  "title": "Software Engineering Manager, IS&T Ai & Data Platforms",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200700712",
+  "postingDate": "2026年12月22日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200700712/software-engineering-manager-is-t-ai-data-platforms",
+  "minimumQualifications": "7+ years of experience operating and supporting critical, large-scale distributed systems in production, with scripting/programming ability in Python, Go, Java, Scala, or Bash for automation and tooling.\nDeep understanding of reliability principles — fault tolerance, high availability, low latency, graceful degradation — and how to instrument and enforce them (SLIs/SLOs, alerting, on-call practices, incident response, postmortems).\nHands-on experience operating data processing ecosystems and distributed computing frameworks (Spark, Flink) and MPP query engines (Trino, StarRocks), including performance tuning and capacity management.\nProficiency operating Kubernetes/Helm at scale, building and maintaining CI/CD pipelines (GitHub Actions, Jenkins), managing infrastructure as code (Terraform, Pulumi), and running service-oriented architectures across multi-cloud environments.\nStrong troubleshooting and performance analysis skills in complex production environments; fluency in Unix/Linux and command-line diagnostics, with excellent problem-solving and communication skills.\nExperience in a leading software engineers, providing technical guidance and reviewing codes.",
+  "preferredQualifications": "Experience contributing to open source projects or operating across multiple public cloud providers.\nIn-depth operational knowledge of specific distributed frameworks — Spark, Flink, or Kafka Streams, Trino, Iceberg — including debugging via component-specific logs, and experience managing multi-tenant Kubernetes clusters at scale.\nExperience with workflow/pipeline orchestration tools (Airflow, dbt) and understanding of data modeling and warehousing concepts.\nExperience debugging Kubernetes/Spark production issues via logs and metrics, with a continuous-improvement mindset for self, team, and org.\nBachelor’s or Master’s degree in Computer Science, Computer Engineering, or a related field.",
+  "description": "You’ll operate and harden our big data platform — built on open source and other technologies — that powers critical applications like analytics, reporting, and AI/ML. This means driving down MTTR, automating operational toil, tuning performance and cost, running capacity planning, and root-causing production incidents before and after they happen. You’re an independent, self-directed problem-solver who communicates clearly with both engineers and non-technical partners, and you’ll work across many teams to keep the platform running at Apple’s standard."
+ },
+ {
+  "title": "Software Engineer - ETL Platform, IS&T Ai & Data Platforms",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200700715",
+  "postingDate": "2026年12月22日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200700715/software-engineer-etl-platform-is-t-ai-data-platforms",
+  "minimumQualifications": "4+ years of experience in SRE, DevOps, platform engineering, data infrastructure, or production operations with strong Linux troubleshooting skills.\nStrong Kubernetes/EKS operations experience (kubectl, deployments, pods, resource limits, service accounts, secrets, workload debugging) and hands-on experience supporting Apache Spark on Kubernetes — including tuning, log analysis, memory issues, shuffle failures, and performance bottlenecks.\nProduction experience with Apache Airflow (DAG operations, task failures, retries, scheduling, SLA misses) and Kafka or similar streaming platforms (consumer groups, lag, offsets, partitions, secure client connectivity).\nFamiliarity with Datalake/Lakehouse architectures, object storage (S3 or equivalent), monitoring/logging tools (Splunk, Prometheus, Grafana, CloudWatch, ELK, Datadog), and solid SQL skills.\nScripting proficiency in Python and Bash, with strong incident management, RCA, change management, and operational documentation skills.",
+  "preferredQualifications": "Experience supporting metadata-driven ETL platforms or internal ETL frameworks.\nExperience with Lakehouse technologies (Spark, Iceberg, IRC, Hive Metastore, Parquet) and data loading performance tuning.\nExperience with GitOps or source-of-truth configuration management, and infrastructure-as-code tools (Terraform, Helm, Argo CD, Ansible).\nExperience operating multi-region or region-specific data platforms.\nExperience with certificate/PKI/TLS management, JKS/truststore, Kerberos, or key rotation processes.\nFamiliarity with Spark performance tuning at scale, and platform dependencies such as API gateways, RabbitMQ, Redis, or Cassandra.",
+  "description": "You will operate and triage production pipelines end-to-end: extractors, loaders, batch jobs, streaming ingestion (Kafka), Spark workloads, and Airflow DAGs. You will tune Kubernetes and Spark for stability, build observability tooling, drive root cause analysis, write automation to reduce toil, and manage configuration and secrets through GitOps-style processes. The ideal candidate troubleshoots distributed systems from logs, metrics, and infrastructure signals, and drives permanent fixes through engineering partnership."
+ },
+ {
+  "title": "Revenue Strategy Lead, Apple Ads",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200702392",
+  "postingDate": "2026年12月22日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200702392/revenue-strategy-lead-apple-ads",
+  "minimumQualifications": "Significant demonstrable experience within business strategy or a go-to-market role in digital advertising that requires defining a team’s long-term vision and strategy for a client facing organisation.\nExperience developing and implementing customer-focused revenue strategies, sales enablement resources, and measurement frameworks that align with business goals and address customer needs.\nExperience delivering key results through detailed business plans and cross-functional collaboration.\nFluency in Mandarin Chinese and English.",
+  "preferredQualifications": "A deep understanding of the digital marketing industry landscape inclusive of media buyers, ad tech companies, agencies and resellers.\nAbility to influence without authority, advocate for concepts internally, and actively drive decision-making across partners.\nTrack record developing a defensible fact base, using quantitative and qualitative analysis, to identify, prioritise, and advocate for market needs.\nOutstanding written and verbal interpersonal skills.\nExperience navigating ambiguity",
+  "description": "Launched in 2016, Search Ads is an easy, efficient and fast-growing platform for app discovery. With over 65% of all app downloads resulting directly from a search in the App Store, Search Ads is quickly becoming the app promotion platform of choice for iOS developers. \n\nApple is a place where extraordinary people gravitate in order to do their best work. With this role, you have a unique opportunity to shape how Apple works with advertisers and partners to grow their business and drive successful outcomes.\n"
+ },
+ {
   "title": "Hardware System Integration Engineer - AirPods",
   "team": "Hardware",
   "teamCode": "HRDWR",
@@ -673,21 +808,6 @@
   "minimumQualifications": "Demonstrated expertise developing distributed systems, database systems, storage engines, streaming or messaging systems, search platforms, coordination/consensus services, or performance engineering\nDepth in at least one data service technology, and the curiosity to learn others (the specific system matters less than the distributed systems fundamentals behind it)\nUnderstanding of core SRE concepts: monitoring, alerting, and incident management\nUnderstanding of distributed systems concepts (consistency models, replication and consensus protocols, isolation levels, crash and recovery semantics)\nProficient in one or more of: modern Java, Go (golang), Python\nOperating systems concepts (process scheduling, disk and network I/O, performance)\nStrong written and verbal communication skills, and the ability to work effectively with a geographically distributed team\nEducation: BS or MS in Computer Science / related fields or equivalent work experience",
   "preferredQualifications": "Experience developing critical internet services and/or platform infrastructure\nPerformance engineering (design concepts, profile-guided optimization)\nService management and migrations across bare metal, virtualized (EC2), and containerized (Kubernetes) platforms\nExperience managing services run on Kubernetes\nExperience with EC2, EBS, and Terraform\nFundamentals of system-level hardware and networking components (storage devices and controllers, network interfaces, CPU and memory layout in server-class systems)\nDatacenter architecture (networking topologies, host placement strategies, and failure modes); design of multi-datacenter systems; failure domains; and wide-area networking\nExperience contributing to open source distributed systems projects\nPrior experience with development or maintenance of distributed databases, streaming systems, or storage systems",
   "description": "ASE Databases SRE teams develop applications and tooling that are safe, reliable, scalable, and fast. This work requires an innovative spirit and an extraordinary degree of care and rigor in engineering. Team members contribute to all major components of our data service deployment infrastructure, including maintenance automation, backup services, monitoring and alerting tooling and dashboards, deployment architecture, and upstream contributions to the open source projects we run, focused on stability, performance, and scaling.\n\nThe team's work is deployed at massive scale, serving millions of queries per second over hundreds of petabytes of data across our data centers worldwide. It also has big impact, forming the platform upon which iCloud and many other internet services at Apple are built. In ASE, your work will benefit hundreds of millions of users and is critical to the success of some of the most visible current and future Apple features.\n\nDay to day, you will own the reliability and performance of one of these platforms at Apple scale. The problems are shared across our teams even when the systems differ: replication and consistency, capacity and cost, safe rollouts across thousands of nodes, multi-datacenter failure domains, and the long tail of performance. Engineers regularly work across team boundaries on tooling and infrastructure common to all of our data services, so depth in one system and curiosity about the others matters more than experience with any specific technology."
- },
- {
-  "title": "Senior SRE Software Engineer - ASE Compute",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200681913",
-  "postingDate": "2026年12月18日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200681913/senior-sre-software-engineer-ase-compute",
-  "minimumQualifications": "8+ years in a Site Reliability Engineering, DevOps, or Infrastructure focused role\nDeep experience operating large-scale, multi-tenant Kubernetes environments in production\nStrong systems background — comfortable troubleshooting across the full stack (network, OS, container runtime, application)\nExpert-level Go, with a track record of shipping and owning controllers or operators that other teams depend on.\nExperience with configuration management at scale (Puppet, Ansible, or equivalent)\nDemonstrated ability to drive cross-functional initiatives to completion\nStrong written and verbal communication skills\nEducation: Bachelor's Degree in Computer Science, an engineering-related field, or equivalent related experience",
-  "preferredQualifications": "Experience with third-party cloud platforms (AWS, GCP, or Azure)\nFamiliarity with bare-metal provisioning and lifecycle management at datacenter scale\nUnderstanding of cloud-native observability (Prometheus, Thanos, Splunk, or similar)\nExperience running infrastructure as an internal managed service with defined SLAs",
-  "description": "The ASE Compute team is looking for a senior SRE software engineer to own the technical direction of the Kubernetes internals that Apple's services run on. You will set the architecture for our controllers and namespace management infrastructure, strengthen the reliability of our Kubernetes services, and engage with the upstream community to drive Apple's requirements. You will write the hardest parts yourself, and raise what the rest of the team can build through design review, mentoring, and the tools you build. Service teams across Apple will come to you as the technical authority on what the platform can do and where it is going. The role also offers room to build AI-assisted tooling that accelerates triage, operational workflows, and infrastructure automation for the whole team."
  },
  {
   "title": "Software Engineer, Athena Platform Team, IS&T Ai & Data Platforms",
@@ -1335,21 +1455,6 @@
   "description": "As a key member of the team, you’ll participate in technical discussions, write specifications, review code, and produce documentation. Success in this role therefore requires strong self-motivation, crisp and clear communication, a highly collaborative approach, and the ability to work effectively across teams and disciplines."
  },
  {
-  "title": "AI Product Manager - APO BPR",
-  "team": "Operations and Supply Chain",
-  "teamCode": "OPMFG",
-  "category": "data",
-  "positionId": "200692418",
-  "postingDate": "2026年11月04日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200692418/ai-product-manager-apo-bpr",
-  "minimumQualifications": "Bachelor’s degree in Supply Chain, Operations, Information Systems, Engineering, or a related field.\n5+ years of experience in Business Analysis, Product Management, Product Operations, Supply Chain Transformation, or related roles.",
-  "preferredQualifications": "Solid understanding of product development and implementation lifecycles.\nExceptional analytical and problem-solving capabilities.\nDemonstrated experience driving digital product initiatives.\nExperience working in a global and cross-functional environment.\nOutstanding communication, organization, and stakeholder management skills.\nSelf-motivated, driven individual who is comfortable working in a fast-paced environment\nProven experience driving large-scale business transformation, process optimization, and digitalization initiatives within Supply Chain Operations.\nStrong domain expertise across one or more supply chain functions, including Planning, Procurement, Logistics, and Manufacturing Operations.\nDemonstrated ability to analyze complex business challenges, identify improvement opportunities, and translate them into scalable business and technology solutions.\nProven ability to influence decision-making and build alignment across all levels of the organization without direct authority.\nExperience leveraging data and insights to support business decisions and measure outcomes.\n\nAI Competency\nGenerative AI fundamentals \nLarge Language Models \nAI Agents and Agentic Workflows\nPrompt Engineering concepts and best practices\nRetrieval-Augmented Generation\nTool Calling, Model Context Protocol, and agent orchestration concepts\nAgent skills\nAI evaluation and quality measurement\nHands-on experience applying Generative AI solutions to solve business problems, improve operational efficiency, or enhance decision-making processes is highly desirable.",
-  "description": "In this highly visible role within the APO Business Process Engineering team, you will be the primary owner of the digital transformation strategic initiatives critical to delivering our APO 2030 goals, and the champion of AI-enabled innovation across Apple Procurement and Operations organizations. \n\nYou will partner closely with global Supply Chain Operations, Planning, Procurement, Engineering, Product Design and Development teams to identify business challenges, redesign operational processes, and deliver technology solutions that drive efficiency, enhance decision-making, and elevate business outcomes. "
- },
- {
   "title": "Java Backend Engineer",
   "team": "Software and Services",
   "teamCode": "SFTWR",
@@ -1663,21 +1768,6 @@
   "minimumQualifications": "Bachelor’s or Master’s degree in Electrical Engineering, Computer Engineering, or a related technical field.\n3+ years of industry experience in system-level SoC bring-up, validation, and debugging.\nStrong understanding of SoC architecture (e.g., ARM-based systems), including hardware/software interaction, boot flows, and low-level debug techniques.\nHands-on experience with hardware lab tools such as oscilloscopes, logic analyzers, power meters, and thermal chambers for SoC characterization and debug.\nProficiency in scripting and programming languages such as Python, TCL, or similar, to develop test plan, enable test automation and data analysis. Experience with automation testing infrastructure development would be a plus.\nSelf-motivated and able to work independently in a fast-paced, dynamic environment.\nExcellent communication, collaboration, and interpersonal skills, with experience working across global, cross-functional teams.",
   "preferredQualifications": "Proven experience with kernel- and device driver–level debugging, including use of relevant debug and validation tools.\nStrong familiarity with mobile hardware platform design, including power delivery systems (PDN, PMIC) and high-speed, low-speed, and debug interfaces such as USB, MIPI, UART, and JTAG.",
   "description": "You will lead the development of complex iPhone SoC and system validation strategies and advanced debugging. You will play a pivotal, global role from architecture definition to mass production, directly influencing SoC system design and quality to deliver optimal solutions for iPhone’s overall success. This position requires collaboration with cross-functional teams and includes opportunities for domestic and international travel."
- },
- {
-  "title": "Software Engineer Intern - Core OS",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200690888",
-  "postingDate": "2026年10月26日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200690888/software-engineer-intern-core-os",
-  "minimumQualifications": "Have development and debugging experience on at least one platform\nHave development or debugging experience in EFI BIOS/Linux Kernel developing/EC FWs/Solari or other UNIX/Windows/Mac OS X.\nGood at communication in English and Mandarin",
-  "preferredQualifications": "Have relevant work experience in PC industry (notebook, desktop, server platform or embedded system)\nAmbitious and willing to take on responsibility, real passion for work is very important\nExcellent teammate",
-  "description": "Apple’s CoreOS organisation is looking for an exceptional engineer intern to support and develop tools. For this position you need to work with multiple software teams to make sure all the software (BIOS, FWs, Mac OS X, diags, tools, etc.) in Macintosh system (MacBook Pro/Air, iMac, Mac mini, etc.) works well in all of the developing phases, including live debug in line, working with all software related teams to root cause and fix issues, and developing debug tools and new software functionality."
  },
  {
   "title": "Senior Software Platform Engineer, Apple Pay ",
