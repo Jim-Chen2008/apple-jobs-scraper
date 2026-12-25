@@ -1035,21 +1035,6 @@
   "description": "As a Senior Product Data Scientist on iCloud's data team, you'll turn complex product and behavioral data into a clear narrative that shapes how ASE builds iCloud+, Photos, Mail, Messages, FaceTime, Calendar, and Notes. You'll partner directly with product, engineering, and business leaders to define the metrics and experiments that measure our impact, then translate that analysis into insights senior leadership can act on. This is a high-visibility role for someone who's energized by ambiguity and wants their work to directly move product strategy.\n\nWe are looking for someone with a track record in identifying, executing, distilling and communicating technical projects to senior leadership, leading to better, more data-informed decision-making.\n"
  },
  {
-  "title": "Senior Software Platform Engineer, Apple Pay",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200688111",
-  "postingDate": "2026年12月01日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200688111/senior-software-platform-engineer-apple-pay",
-  "minimumQualifications": "6+ years building and operating production backend or infrastructure systems.\nStrong programming ability in Go (GoLang) with solid fundamentals in API design, concurrency and error handling.\nA real testing practice. You write tests that would catch a regression rather than tests that restate the implementation.\nDistributed systems experience covering idempotency, eventual consistency, retries and partial failure, plus practical performance work where you profiled something and measured the fix.\nWorking knowledge of Kubernetes and extensive cloud experience with at least one of the major cloud providers.\nExcellent written and verbal communication, including design documents and incident write-ups that other engineers can act on.",
-  "preferredQualifications": "Experience writing Kubernetes controllers or operators in production, including custom resource design and schema versioning.\nExperience with declarative configuration and templating systems such as Pkl, CUE, Jsonnet, Kustomize or Helm, or with infrastructure as code such as Terraform.\nExtended experience in at least one of: GitOps and progressive delivery, developer platforms and internal tooling, multi-region and disaster recovery, observability, or regulated environments such as PCI.\nFluency with coding agents and LLM-based development tooling, and judgment about when to trust their output.\nAbility to coach and mentor other ICs, and to lead a design review to a decision.",
-  "description": "This is a software engineering role on the team that builds the platform itself. The primary output is design and code. You will design the APIs, write the production code behind them, and own the performance and correctness of systems that engineering teams across the organization depend on daily."
- },
- {
   "title": "Senior Data and Applied AI Engineer, Core Data & Intelligence",
   "team": "Software and Services",
   "teamCode": "SFTWR",
@@ -1483,21 +1468,6 @@
   "minimumQualifications": "Strong RF fundamentals, including RF matching, passive/active component design, and RF system integration.\nHands-on experience with RF test equipment (e.g., radio communication testers, VNAs, spectrum analyzers, signal generators, oscilloscopes) for lab testing and characterization.\nDemonstrated ability to develop tools and agentic workflows to automate design and validation processes.\nStrong troubleshooting capabilities, leveraging AI tools to conduct commonality studies, analyze large test logs, and synthesize historical FA learnings to accelerate root-cause resolution.\nExcellent communication and organizational skills, with the agility and flexibility to thrive in a dynamic, fast-paced work environment.\nBachelor’s or Master’s degree in Wireless Communication / Electrical Engineering or related field, with 5+ years (for Bachelor’s) or 2+ years (for Master’s) of relevant industry experience.",
   "preferredQualifications": "Be fluent in wireless communication standards and wireless transceiver. \nHands-on design, integration, or validation experience spanning Connectivity (Wi-Fi, Bluetooth, UWB) and NFC technologies.\nExperience supporting high-volume consumer electronics manufacturing environments.\nIn-depth understanding of antenna theory and design, magnetic induction loops, desense/EMC/EMI mechanisms and practical mitigation techniques.\nKnowledge of thermal analysis, power management architectures (buck, LDO), and battery/charging interactions with NFC and RF subsystems.",
   "description": "You will collaborate across R&D departments and manufacturing sites to design, build, validate, and optimize Connectivity (Wi-Fi, Bluetooth, UWB) and NFC RF hardware systems for Apple products from first prototype build to mass production, ensuring seamless integration of wireless systems into consumer products. In this role, you will leverage modern AI tools to develop agentic workflows that automate, streamline, and transform traditional RF engineering tasks. We are looking for someone with an open mindset and the technical agility to explore AI adoption, alongside driving proactive cross-functional collaboration with engineering groups such as Antenna Design, System EE, Production Test, Reliability, Thermal, and FW/SW. Domestic and international travel may be required."
- },
- {
-  "title": "Senior Software Engineer - Apple Pay Cryptography Services",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200688112",
-  "postingDate": "2026年10月30日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200688112/senior-software-engineer-apple-pay-cryptography-services",
-  "minimumQualifications": "5+ years of professional software engineering experience\nProficiency in Java/Kotlin\nExperience building and operating RESTful web services at scale\nStrong debugging skills across the stack, from network layer to application logic\nDemonstrated experience with automated testing and CI/CD pipelines\nAbility to work independently against written specifications with minimal supervision\nBS or MS degree with software development experience or equivalent experience\nBasic hands-on cryptography experience, or strong fundamentals and a willingness to ramp up quickly",
-  "preferredQualifications": "Experience in payments, financial services, or transaction processing systems\nFamiliarity with secure element, tokenization, or cryptographic protocols\nExperience with AWS\nSolid understanding of applied cryptography concepts and primitives (symmetric/asymmetric encryption, signing, key management)\nHands-on experience working with Hardware Security Modules (HSMs)",
-  "description": "Apple Pay brought mobile payment to millions of customers, and it's just the beginning. We are looking for engineers who are equally comfortable working at the bits and bytes level and designing state-of-the-art object-oriented web services. The people here at Apple don't just build products, we craft the kind of wonder that's revolutionized entire industries. It's the diversity of those people and their ideas that support the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts.\n\nWe are seeking a software engineer to support feature development and delivery within the Apple Pay platform. This role will work as part of an existing engineering team on well-defined workstreams, delivering production-quality service and client code against agreed milestones. Much of this work sits close to the cryptographic systems that keep payments and customer data secure from key management and HSMs to tokenization."
  },
  {
   "title": "Cross Functional Test Lead — Retail Engineering",
@@ -2593,21 +2563,6 @@
   "minimumQualifications": "Bachelor's degree in Computer Science, a related field, or equivalent practical experience.\n3+ years of experience in a Site Reliability Engineering, DevOps, or production operations role\nExperience automating infrastructure tasks using one or more programming or scripting languages.\nUnix or Linux administration and performance tuning skills, 0 ~ 3 years of leading services in a large-scale *nix environment.\nExperience with hybrid infrastructure management across on-prem and cloud environments (e.g., AliCloud): compute, networking, storage, and data stores such as Oracle, Cassandra, MongoDB, and Postgres.\nExperience applying security practices: access controls, patching, TLS/SSL, and identifying threats at the application and network level.\nExperience troubleshooting distributed systems failures and driving incidents through to resolution.\nCandidate should have working experience using Kubernetes concepts such as Networking, Storage, Secrets, Deployments, and containers.\nProficiency in English and Mandarin.",
   "preferredQualifications": "Experience with observability and alerting tools (e.g., metrics, tracing, and dashboarding platforms)\nExperience applying SRE principles — error budgets, SLAs, SLOs, and SLIs — to measure and improve service reliability\nExperience with container orchestration platforms, including deployments, networking, storage, and secrets management\nFoundational knowledge of release engineering: CI/CD pipelines, version control, and deployment methodologies\nFoundational knowledge of distributed systems concepts: scalability, fault tolerance, and trade-offs under load\nAbility to communicate clearly across cross-functional and global teams, adjusting technical detail for different audiences\nAbility to work independently and take initiative in ambiguous or fast-changing situations",
   "description": "This role is responsible for the reliability, monitoring, and operational health of production data center services. It includes triaging and resolving incidents, building automation to reduce manual work, and partnering with engineering teams to improve system resilience as services scale."
- },
- {
-  "title": "Software Engineer (Reliability Engineering), IS&T Ai & Data Platforms",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200678898",
-  "postingDate": "2026年8月24日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200678898/software-engineer-reliability-engineering-is-t-ai-data-platforms",
-  "minimumQualifications": "BS/MS in computer science or equivalent experience.\n2+ years experience programming skills in one of the following areas: Python, Java, or Go.\n2+ years experience in Kubernetes, Docker or other container orchestration framework.",
-  "preferredQualifications": "Ability to read and explain open source codebase.\nExperience deploying and managing CI/CD pipelines.\nStrong expertise in troubleshooting complex production issues.\nShould be able to understand complex architectures and be comfortable working with multiple teams.\nAbility to conduct performance analysis and troubleshoot large scale distributed systems.\nShould be highly proactive with a keen focus on improving uptime/availability of our mission-critical services.\nExperience with big data technologies - Spark, Flink, Iceberg or emerging GenAI/ML like Ray/MLflow/model serving) technologies.\nExperience of Linux, database and security concepts.",
-  "description": "We are looking for a talented engineer to join our team and bring passion for building and operating large scale platform and distributed systems leveraging cutting edge open source technologies across hybrid cloud environments.As a software engineer in AiDP reliability engineering you will work on one or many projects related to GenAI, ML, Inference and Big data platform."
  },
  {
   "title": "Software Engineering Manager, IS&T Ai & Data Platforms",
