@@ -600,6 +600,21 @@
   "description": "You will take ownership of sophisticated characterization and debugging frameworks for Mac platforms. Operating on a global scale, your expertise will bridge the gap between initial hardware architecture and final mass production, directly optimizing the quality of Mac systems. Expect to work closely with diverse, cross-functional engineering teams, with potential travel required to support worldwide operations."
  },
  {
+  "title": " Apple Vision Products Hardware System Engineer",
+  "team": "Hardware",
+  "teamCode": "HRDWR",
+  "category": "hw_sw",
+  "positionId": "200702878",
+  "postingDate": "2026年12月25日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200702878/apple-vision-products-hardware-system-engineer",
+  "minimumQualifications": "Bachelor’s degree or equivalent practical experience in Electrical Engineering.\nSolid EE fundamentals in analog/digital circuit design, signal and power integrity, and system-level troubleshooting.\nDesign and validation experience in one or more areas: SoC/MCU architectures, power systems (DC-DC, battery, PMIC, low-power design), analog circuits, sensors, or audio/camera/display/wireless integration.\nHands-on experience in prototype bring-up, debugging, and functional verification using standard lab equipment.\nExcellent communication skills in both English and Mandarin, with proven ability to collaborate across internal teams, CMs, and vendors.",
+  "preferredQualifications": "Strong failure analysis capabilities in resolving complex system and component-level issues, utilizing advanced equipment (TDR, VNA, spectrum analyzers, X-ray/CT, EDX, SEM).\nProficiency in ECAD tools (Cadence Concept HDL & Allegro) and experience with advanced PCB/flex technologies and high-speed interfaces (LPDDR4/5, PCIe, USB4, DisplayPort/LPDP, MIPI).\nExperience taking high-volume consumer electronics from initial concept to mass production with contract manufacturers.\nProficiency in firmware debugging, scripting, and applying AI solutions—including AI deployment, MCP, Agent Skills, and automated workflows—to solve practical engineering problems.",
+  "description": "This role involves partnering with R&D and manufacturing teams to design, validate, and optimize hardware circuits and systems from initial prototype bring-up through mass production. Success in this role requires proactive cross-functional collaboration with other EE teams, Firmware, Production Test, and Mechanical Engineering, as well as guiding contract manufacturer teams through engineering builds to ensure the highest bar of quality."
+ },
+ {
   "title": "Engineer Manager - Traffic (ASE)",
   "team": "Software and Services",
   "teamCode": "SFTWR",
@@ -3328,21 +3343,6 @@
   "minimumQualifications": "Demonstrated expertise in computer vision, natural language processing, and machine learning with a passion for data-centric machine learning.\nDeep understanding of multi-modal foundation models.\nStrong software development skills with proficiency in Python; hands-on experience working with deep learning toolkits like PyTorch, TensorFlow, or JAX.\nBS/MS in STEM with 7+ years of experience developing and evaluating ML applications, demonstrating a passion for understanding and improving model/data quality.",
   "preferredQualifications": "- Deep understanding of multi-modal foundation models.\n- Staying up-to-date with emerging trends in generative AI and multi-modal LLMs.\n- The ability to formulate machine learning problems, design, experiment, implement, and communicate solutions effectively.\n- Hands-on mentality to own engineering projects from inception to shipping products and the ability to work independently and as part of a cross-functional team.\n- Demonstrated publication records in relevant conferences (e.g., CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, etc.).\n- Track records of adopting ML to solve cross-disciplinary problems.\n- Demonstrated leadership in advancing machine learning research and development, including driving innovative projects, mentoring team members, or leading collaborations that resulted in impactful outcomes.",
   "description": "As a Machine Learning Engineer, you will be entrusted with the critical role of innovating and applying state-of-the-art research in foundation models to tackle complex problems. The solutions you develop will significantly impact future Apple products and the broader ML development ecosystem. You will work with a multidisciplinary team to actively participate in the data-model co-design and co-development practice. Your responsibilities will extend to the design and development of data processing pipeline, modeling methodology and effective evaluation metrics. Furthermore, you will have the opportunity to showcase your groundbreaking research work by publishing and presenting at premier academic venues."
- },
- {
-  "title": "Vision Products Hardware System Engineer",
-  "team": "Hardware",
-  "teamCode": "HRDWR",
-  "category": "hw_sw",
-  "positionId": "200565793",
-  "postingDate": "2024年8月30日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200565793/vision-products-hardware-system-engineer",
-  "minimumQualifications": "Bachelor’s degree or equivalent practical experience in Electrical Engineering.\nSolid EE fundamentals in analog/digital circuit design, signal and power integrity, and system-level troubleshooting.\nDesign and validation experience in one or more areas: SoC/MCU architectures, power systems (DC-DC, battery, PMIC, low-power design), analog circuits, sensors, or audio/camera/display/wireless integration.\nHands-on experience in prototype bring-up, debugging, and functional verification using standard lab equipment.\nExcellent communication skills in both English and Mandarin, with proven ability to collaborate across internal teams, CMs, and vendors.",
-  "preferredQualifications": "Strong failure analysis capabilities in resolving complex system and component-level issues, utilizing advanced equipment (TDR, VNA, spectrum analyzers, X-ray/CT, EDX, SEM).\nProficiency in ECAD tools (Cadence Concept HDL & Allegro) and experience with advanced PCB/flex technologies and high-speed interfaces (LPDDR4/5, PCIe, USB4, DisplayPort/LPDP, MIPI).\nExperience taking high-volume consumer electronics from initial concept to mass production with contract manufacturers.\nProficiency in firmware debugging, scripting, and applying AI solutions—including AI deployment, MCP, Agent Skills, and automated workflows—to solve practical engineering problems.",
-  "description": "This role involves partnering with R&D and manufacturing teams to design, validate, and optimize hardware circuits and systems from initial prototype bring-up through mass production. Success in this role requires proactive cross-functional collaboration with other EE teams, Firmware, Production Test, and Mechanical Engineering, as well as guiding contract manufacturer teams through engineering builds to ensure the highest bar of quality."
  },
  {
   "title": "Computer Vision Algorithm Engineer",

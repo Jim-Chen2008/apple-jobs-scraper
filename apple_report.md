@@ -1,8 +1,8 @@
 # Apple 中国区「计算机相关」岗位爬取与分析报告
 
 > 数据来源：https://jobs.apple.com/zh-cn/search?location=china-CHNC  
-> 抓取时间口径：2026-12-25  
-> 命中岗位数：**239** （从 531 条中国区在招岗位中筛选，已剔除销售/市场/职能/零售/制造质量工艺等非计算机类）
+> 抓取时间口径：2026-12-26  
+> 命中岗位数：**239** （从 535 条中国区在招岗位中筛选，已剔除销售/市场/职能/零售/制造质量工艺等非计算机类）
 
 ## 一、概览
 
@@ -261,31 +261,31 @@
 | 7 | Cloud Engineer, Health Software | Hardware | Beijing | 2026年10月02日 | [查看](https://jobs.apple.com/zh-cn/details/200686555/cloud-engineer-health-software) |
 | 8 | Mac System Engineering Program Manager | Hardware | Chengdu | 2026年8月17日 | [查看](https://jobs.apple.com/zh-cn/details/200678375/mac-system-engineering-program-manager) |
 | 9 | Mac Hardware Systems Engineer | Hardware | Chengdu | 2026年7月29日 | [查看](https://jobs.apple.com/zh-cn/details/200674741/mac-hardware-systems-engineer) |
-| 10 | Hardware System Integration Engineer - AirPods | Hardware | Shanghai | 2026年12月22日 | [查看](https://jobs.apple.com/zh-cn/details/200702142/hardware-system-integration-engineer-airpods) |
-| 11 | iPhone System Electrical Engineer | Hardware | Shanghai | 2026年12月07日 | [查看](https://jobs.apple.com/zh-cn/details/200698091/iphone-system-electrical-engineer) |
-| 12 | Software Engineering Intern - AI Tools for Hardware Engineering PM | Hardware | Shanghai | 2026年11月25日 | [查看](https://jobs.apple.com/zh-cn/details/200695874/software-engineering-intern-ai-tools-for-hardware-engineering-pm) |
-| 13 | PLC Automation Engineer (Programmable Logic Controller) | Hardware | Shanghai | 2026年11月18日 | [查看](https://jobs.apple.com/zh-cn/details/200695647/plc-automation-engineer-programmable-logic-controller) |
-| 14 | Wireless System Integration Engineer | Hardware | Shanghai | 2026年11月17日 | [查看](https://jobs.apple.com/zh-cn/details/200695407/wireless-system-integration-engineer) |
-| 15 | RF System Integration Manager | Hardware | Shanghai | 2026年11月06日 | [查看](https://jobs.apple.com/zh-cn/details/200693838/rf-system-integration-manager) |
-| 16 | Ecosystem Platforms and Partnerships - System EPM | Hardware | Shanghai | 2026年11月05日 | [查看](https://jobs.apple.com/zh-cn/details/200678055/ecosystem-platforms-and-partnerships-system-epm) |
-| 17 | RFHW Systems Engineer - Connectivity/NFC | Hardware | Shanghai | 2026年11月02日 | [查看](https://jobs.apple.com/zh-cn/details/200692446/rfhw-systems-engineer-connectivity-nfc) |
-| 18 | RFIC Validation and Characterization Engineer | Hardware | Shanghai | 2026年10月29日 | [查看](https://jobs.apple.com/zh-cn/details/200691870/rfic-validation-and-characterization-engineer) |
-| 19 | Wireless Firmware Engineer | Hardware | Shanghai | 2026年10月29日 | [查看](https://jobs.apple.com/zh-cn/details/200692146/wireless-firmware-engineer) |
-| 20 | Camera Hardware Engineer – FPGA / SI Simulation | Hardware | Shanghai | 2026年10月27日 | [查看](https://jobs.apple.com/zh-cn/details/200691796/camera-hardware-engineer-fpga-si-simulation) |
-| 21 | Hardware System Engineer – iPhone System Technologies — SoC | Hardware | Shanghai | 2026年10月26日 | [查看](https://jobs.apple.com/zh-cn/details/200691530/hardware-system-engineer-iphone-system-technologies-soc) |
-| 22 | Camera Module Design Lead | Hardware | Shanghai | 2026年10月20日 | [查看](https://jobs.apple.com/zh-cn/details/200690082/camera-module-design-lead) |
-| 23 | Mac Hardware System Design Engineer Intern (AI Tools for Hardware Engineering) | Hardware | Shanghai | 2026年10月08日 | [查看](https://jobs.apple.com/zh-cn/details/200686707/mac-hardware-system-design-engineer-intern-ai-tools-for-hardware-engineering) |
-| 24 | Touch HW EE Validation Engineer | Hardware | Shanghai | 2026年9月21日 | [查看](https://jobs.apple.com/zh-cn/details/200684744/touch-hw-ee-validation-engineer) |
-| 25 | Senior Software Engineer, Machine Learning & AI | Hardware | Shanghai | 2026年9月08日 | [查看](https://jobs.apple.com/zh-cn/details/200682296/senior-software-engineer-machine-learning-ai) |
-| 26 | Wireless RF Hardware Engineer | Hardware | Shanghai | 2026年8月19日 | [查看](https://jobs.apple.com/zh-cn/details/200678605/wireless-rf-hardware-engineer) |
-| 27 | Software Engineering Intern – AI Tools for Hardware Engineering | Hardware | Shanghai | 2026年8月10日 | [查看](https://jobs.apple.com/zh-cn/details/200676912/software-engineering-intern-ai-tools-for-hardware-engineering) |
-| 28 | DRAM Design Validation Engineer | Hardware | Shanghai | 2026年8月10日 | [查看](https://jobs.apple.com/zh-cn/details/200676915/dram-design-validation-engineer) |
-| 29 | System EE-EE/HW Intern (Shanghai) | Hardware | Shanghai | 2026年7月21日 | [查看](https://jobs.apple.com/zh-cn/details/200494601/system-ee-ee-hw-intern-shanghai) |
-| 30 | PLC Automation Engineer (Programmable Logic Controller) | Hardware | Shanghai | 2026年6月02日 | [查看](https://jobs.apple.com/zh-cn/details/200665566/plc-automation-engineer-programmable-logic-controller) |
-| 31 | Power Systems Integration Engineer (HWEE) - Wireless Power Division | Hardware | Shanghai | 2026年5月18日 | [查看](https://jobs.apple.com/zh-cn/details/200663266/power-systems-integration-engineer-hwee-wireless-power-division) |
-| 32 | SoC Test Engineering Program Manager | Hardware | Shanghai | 2026年2月06日 | [查看](https://jobs.apple.com/zh-cn/details/200645713/soc-test-engineering-program-manager) |
-| 33 | Wireless System Engineer | Hardware | Shanghai | 2026年1月07日 | [查看](https://jobs.apple.com/zh-cn/details/200640243/wireless-system-engineer) |
-| 34 | Vision Products Hardware System Engineer | Hardware | Shanghai | 2024年8月30日 | [查看](https://jobs.apple.com/zh-cn/details/200565793/vision-products-hardware-system-engineer) |
+| 10 |  Apple Vision Products Hardware System Engineer | Hardware | Shanghai | 2026年12月25日 | [查看](https://jobs.apple.com/zh-cn/details/200702878/apple-vision-products-hardware-system-engineer) |
+| 11 | Hardware System Integration Engineer - AirPods | Hardware | Shanghai | 2026年12月22日 | [查看](https://jobs.apple.com/zh-cn/details/200702142/hardware-system-integration-engineer-airpods) |
+| 12 | iPhone System Electrical Engineer | Hardware | Shanghai | 2026年12月07日 | [查看](https://jobs.apple.com/zh-cn/details/200698091/iphone-system-electrical-engineer) |
+| 13 | Software Engineering Intern - AI Tools for Hardware Engineering PM | Hardware | Shanghai | 2026年11月25日 | [查看](https://jobs.apple.com/zh-cn/details/200695874/software-engineering-intern-ai-tools-for-hardware-engineering-pm) |
+| 14 | PLC Automation Engineer (Programmable Logic Controller) | Hardware | Shanghai | 2026年11月18日 | [查看](https://jobs.apple.com/zh-cn/details/200695647/plc-automation-engineer-programmable-logic-controller) |
+| 15 | Wireless System Integration Engineer | Hardware | Shanghai | 2026年11月17日 | [查看](https://jobs.apple.com/zh-cn/details/200695407/wireless-system-integration-engineer) |
+| 16 | RF System Integration Manager | Hardware | Shanghai | 2026年11月06日 | [查看](https://jobs.apple.com/zh-cn/details/200693838/rf-system-integration-manager) |
+| 17 | Ecosystem Platforms and Partnerships - System EPM | Hardware | Shanghai | 2026年11月05日 | [查看](https://jobs.apple.com/zh-cn/details/200678055/ecosystem-platforms-and-partnerships-system-epm) |
+| 18 | RFHW Systems Engineer - Connectivity/NFC | Hardware | Shanghai | 2026年11月02日 | [查看](https://jobs.apple.com/zh-cn/details/200692446/rfhw-systems-engineer-connectivity-nfc) |
+| 19 | RFIC Validation and Characterization Engineer | Hardware | Shanghai | 2026年10月29日 | [查看](https://jobs.apple.com/zh-cn/details/200691870/rfic-validation-and-characterization-engineer) |
+| 20 | Wireless Firmware Engineer | Hardware | Shanghai | 2026年10月29日 | [查看](https://jobs.apple.com/zh-cn/details/200692146/wireless-firmware-engineer) |
+| 21 | Camera Hardware Engineer – FPGA / SI Simulation | Hardware | Shanghai | 2026年10月27日 | [查看](https://jobs.apple.com/zh-cn/details/200691796/camera-hardware-engineer-fpga-si-simulation) |
+| 22 | Hardware System Engineer – iPhone System Technologies — SoC | Hardware | Shanghai | 2026年10月26日 | [查看](https://jobs.apple.com/zh-cn/details/200691530/hardware-system-engineer-iphone-system-technologies-soc) |
+| 23 | Camera Module Design Lead | Hardware | Shanghai | 2026年10月20日 | [查看](https://jobs.apple.com/zh-cn/details/200690082/camera-module-design-lead) |
+| 24 | Mac Hardware System Design Engineer Intern (AI Tools for Hardware Engineering) | Hardware | Shanghai | 2026年10月08日 | [查看](https://jobs.apple.com/zh-cn/details/200686707/mac-hardware-system-design-engineer-intern-ai-tools-for-hardware-engineering) |
+| 25 | Touch HW EE Validation Engineer | Hardware | Shanghai | 2026年9月21日 | [查看](https://jobs.apple.com/zh-cn/details/200684744/touch-hw-ee-validation-engineer) |
+| 26 | Senior Software Engineer, Machine Learning & AI | Hardware | Shanghai | 2026年9月08日 | [查看](https://jobs.apple.com/zh-cn/details/200682296/senior-software-engineer-machine-learning-ai) |
+| 27 | Wireless RF Hardware Engineer | Hardware | Shanghai | 2026年8月19日 | [查看](https://jobs.apple.com/zh-cn/details/200678605/wireless-rf-hardware-engineer) |
+| 28 | Software Engineering Intern – AI Tools for Hardware Engineering | Hardware | Shanghai | 2026年8月10日 | [查看](https://jobs.apple.com/zh-cn/details/200676912/software-engineering-intern-ai-tools-for-hardware-engineering) |
+| 29 | DRAM Design Validation Engineer | Hardware | Shanghai | 2026年8月10日 | [查看](https://jobs.apple.com/zh-cn/details/200676915/dram-design-validation-engineer) |
+| 30 | System EE-EE/HW Intern (Shanghai) | Hardware | Shanghai | 2026年7月21日 | [查看](https://jobs.apple.com/zh-cn/details/200494601/system-ee-ee-hw-intern-shanghai) |
+| 31 | PLC Automation Engineer (Programmable Logic Controller) | Hardware | Shanghai | 2026年6月02日 | [查看](https://jobs.apple.com/zh-cn/details/200665566/plc-automation-engineer-programmable-logic-controller) |
+| 32 | Power Systems Integration Engineer (HWEE) - Wireless Power Division | Hardware | Shanghai | 2026年5月18日 | [查看](https://jobs.apple.com/zh-cn/details/200663266/power-systems-integration-engineer-hwee-wireless-power-division) |
+| 33 | SoC Test Engineering Program Manager | Hardware | Shanghai | 2026年2月06日 | [查看](https://jobs.apple.com/zh-cn/details/200645713/soc-test-engineering-program-manager) |
+| 34 | Wireless System Engineer | Hardware | Shanghai | 2026年1月07日 | [查看](https://jobs.apple.com/zh-cn/details/200640243/wireless-system-engineer) |
 | 35 | iPhone System HW Electrical Engineer-Shenzhen | Hardware | Shenzhen | 2026年12月15日 | [查看](https://jobs.apple.com/zh-cn/details/200699710/iphone-system-hw-electrical-engineer-shenzhen) |
 | 36 | Hardware Test Engineer-iPhone | Hardware | Shenzhen | 2026年11月26日 | [查看](https://jobs.apple.com/zh-cn/details/200695137/hardware-test-engineer-iphone) |
 | 37 | Camera Calibration and Instrumentation Engineer | Hardware | Shenzhen | 2026年11月18日 | [查看](https://jobs.apple.com/zh-cn/details/200695648/camera-calibration-and-instrumentation-engineer) |
