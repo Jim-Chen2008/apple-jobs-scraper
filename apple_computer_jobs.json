@@ -600,6 +600,21 @@
   "description": "You will take ownership of sophisticated characterization and debugging frameworks for Mac platforms. Operating on a global scale, your expertise will bridge the gap between initial hardware architecture and final mass production, directly optimizing the quality of Mac systems. Expect to work closely with diverse, cross-functional engineering teams, with potential travel required to support worldwide operations."
  },
  {
+  "title": "Watch System Electronic Engineer",
+  "team": "Hardware",
+  "teamCode": "HRDWR",
+  "category": "hw_sw",
+  "positionId": "200702995",
+  "postingDate": "2026年12月26日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200702995/watch-system-electronic-engineer",
+  "minimumQualifications": "Bachelor’s degree or equivalent experience in Electronics Engineering, or a related field.\nSolid understanding of signal integrity, power integrity, and common Bus protocols\nHands-on experience in board level testing and debugging with tools such as oscilloscopes and logic analyzers.\nAbility to work effectively in a collaborative, team-oriented environment.\nProficiency in English.\nWillingness to travel at a certain frequency.",
+  "preferredQualifications": "3+ years of work experience in the design and development of high speed digital and/or analog boards and systems is preferred.\nStrong hardware background with software skills is desirable.\nAbility to analyze and troubleshoot complex electronic systems efficiently.\nExcellent communication skills.\nGood ability to work under pressure.\nExperience in system coex \nHands-on software project experience (e.g., Python, C/C++, or Shell), such as developing and maintaining automated test frameworks, instrument control tools, or lab/factory data analysis pipelines",
+  "description": "Be the technical owner at Contract Manufacturer's site to support various engineering builds ranging from Proto, EVT to PVT. \nRepresent the EE team in a cross-functional team environment. \nBe able to identify EE related issues in the field. Drive resolution of cross-functional issues including those related to architecture (performance, power consumption, thermal behavior, Coex), or production (quality, reliability, failure analysis, manufacturing)"
+ },
+ {
   "title": " Apple Vision Products Hardware System Engineer",
   "team": "Hardware",
   "teamCode": "HRDWR",
