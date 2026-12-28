@@ -600,6 +600,21 @@
   "description": "You will take ownership of sophisticated characterization and debugging frameworks for Mac platforms. Operating on a global scale, your expertise will bridge the gap between initial hardware architecture and final mass production, directly optimizing the quality of Mac systems. Expect to work closely with diverse, cross-functional engineering teams, with potential travel required to support worldwide operations."
  },
  {
+  "title": "Data Scientist, Ad Platforms",
+  "team": "Machine Learning and AI",
+  "teamCode": "MLAI",
+  "category": "core",
+  "positionId": "200702208",
+  "postingDate": "2026年12月28日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200702208/data-scientist-ad-platforms",
+  "minimumQualifications": "3+ years of experiences in a data science or business analytics role.\nProgramming skills in Python and SQL, comfortable with advanced analytics tools such as R, Spark, and Tableau\nA strong passion for business intelligence and analytics with the ability to work closely with the business teams, understand business requirements, and manage complex projects related to data-driven initiatives.\nAbility to communicate and distill information from large data sets and results into simple concepts and actionable insights for a variety of audiences, such as business and leadership teams, to influence sales and marketing strategy\nBS/MS in a quantitative field, such as Business Analytics, Applied Mathematics, Econometrics, Operations Research, Social Sciences, Statistics, or equivalent professional experience.",
+  "preferredQualifications": "Previous experiences in the digital advertising industry, as a data scientist, consultant or business analytics professional.\nExperience with in-person client interactions, specifically senior-level executives, and knowledge to also work with business intelligence and data science experts\nDeep knowledge of advanced analytical techniques and statistical methods, including regression, classification, clustering, etc.",
+  "description": "As a Machine Learning Data Scientist on this team, you'll combine advanced analytics, machine learning, and statistical modeling to develop client insights that influence advertiser strategy. Working closely with Sales, Marketing, Product, Engineering, and cross-functional Data Science teams, you'll build scalable analytical solutions and translate complex analyses into strategic recommendations for customers and executive stakeholders.\n\nExamples of work include:\n- Develop and pilot client-specific insights with strategic customers.\n- Identify opportunities and recommendations that support advertiser business goals.\n- Design and evaluate advertiser experiments.\n"
+ },
+ {
   "title": "Watch System Electronic Engineer",
   "team": "Hardware",
   "teamCode": "HRDWR",
@@ -778,21 +793,6 @@
   "minimumQualifications": "Bachelors or Masters degree in Electrical Engineering or equivalent.\n2+ years relevant industry experience in designing electronics and/or embedded systems, or fresh graduate worked as key contributor on HW projects in university.\nStrong Electrical Engineering fundamentals (analog/digital design, signal/power integrity, etc.)\nHands-on experience in prototyping, bring-up, debug and validation.\nComfortable in a lab environment using oscilloscopes, spectrum analyzers, frequency counters, etc.",
   "preferredQualifications": "Experience with high volume products / consumer electronics from proof of concept to mass production; prior experience in working with contract manufacturers highly desirable.\nExpertise in board and flex designs including schematic and layout with strong abilities to implement to a timeline and deliver high quality designs.\nKnowledge in one or more of the following areas: CPU/SOC, power(DC-DC converters, battery, power management, low power design), inductive power, analog circuits, audio, RF integration and measurement, sensor design and integration, ESD safety.\nPython/scripting experience.\nDesign validation including bench analysis for proving performance to factory test for guaranteeing quality.\nExperience working with mechanical design, software, reliability, manufacturing, and operations organizations is desirable.\nExperience with challenging and multi-disciplinary failure analysis.\nExcellent written skills for clear reporting of data analysis and conclusions.",
   "description": "Seeking hardworking engineers who have passion on hardware, you will be responsible for owning aspects of system HW development from HW design to build in the factory, like PCB/flex design, crafting optimized system validation plans, owning manufacturing test requirements, prototype bringup and testing, data analysis and issue debug. \n\nKey parts of the responsibilities will be that work with manufacturing factory's EE team in the factory on tool design, testing, failure analysis, validation and other HW related cross team support. Travel to factories in other cities and countries might be needed. \n\nExperienced team members will get to influence future AirPods architectures based on learnings from successfully executing their programs."
- },
- {
-  "title": " Data Center Engineer ",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200677835",
-  "postingDate": "2026年12月21日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200677835/data-center-engineer",
-  "minimumQualifications": "Experience with DC operational tasks, including rack sizing, equipment installation and decommissioning.\nAbility to sit, stand, bend, stoop, push, pull, reach and lift as required on a continuous basis with items that can weigh up to 34 kg.\nHands-on experience with various copper and fiber cabling structures.\nExcellent communication skills, both verbally and in writing, in both Chinese and English.\nAbility to travel domestically and internationally up to 20-30% of your work schedule.",
-  "preferredQualifications": "Capable of independent problem-solving and self-motivated.\n5+ years’ experience or related experience in a data center environment.\nStrong communicator at all levels with excellent oral and written skills to a variety of audiences.\nAbility to build and grow relationships and collaborate with other teams.\nPrior experience in DC operations, supply chain, and DC construction.\nExperience with DCIM tools.\nPossess a global perspective with the ability to understand and work effectively in a culturally diverse organisation.\nAbility to manage key stakeholder interests while at the same time managing conflicting priorities and business interests.",
-  "description": "The Data Center Operations (DCO) group is looking for a Site Service Engineer. The successful candidate will be responsible for deploying and maintaining servers and supporting fixtures and infrastructure in our remote locations globally."
  },
  {
   "title": "Site Reliability Engineer — Insight Team",

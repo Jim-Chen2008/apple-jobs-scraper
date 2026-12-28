@@ -1,8 +1,8 @@
 # Apple 中国区「计算机相关」岗位爬取与分析报告
 
 > 数据来源：https://jobs.apple.com/zh-cn/search?location=china-CHNC  
-> 抓取时间口径：2026-12-27  
-> 命中岗位数：**240** （从 537 条中国区在招岗位中筛选，已剔除销售/市场/职能/零售/制造质量工艺等非计算机类）
+> 抓取时间口径：2026-12-28  
+> 命中岗位数：**240** （从 535 条中国区在招岗位中筛选，已剔除销售/市场/职能/零售/制造质量工艺等非计算机类）
 
 ## 一、概览
 
@@ -13,9 +13,9 @@
   - 数据 / 算法（运营数据类）：5
 
 - 团队分布：
-  - Software and Services：152
+  - Software and Services：151
   - Hardware：48
-  - Machine Learning and AI：27
+  - Machine Learning and AI：28
   - Students：8
   - Operations and Supply Chain：5
 
@@ -35,20 +35,20 @@
 | 要求维度 | 出现岗位数 | 占比 |
 |---|---:|---:|
 | 工作经验(年) | 234 | 97% |
-| 计算机科学 | 173 | 72% |
+| 计算机科学 | 174 | 72% |
 | 数据/大数据 | 170 | 70% |
-| 沟通协作 | 170 | 70% |
+| 沟通协作 | 169 | 70% |
 | 电子/电气工程 | 164 | 68% |
-| Python | 160 | 66% |
+| Python | 161 | 67% |
 | 相关学位(本科/硕士) | 151 | 62% |
 | 领导力/管理 | 144 | 60% |
-| C/C++ | 136 | 56% |
+| C/C++ | 135 | 56% |
 | 云计算/分布式 | 134 | 55% |
 | Java | 91 | 37% |
-| 英语能力 | 89 | 37% |
-| SQL/数据库 | 85 | 35% |
+| 英语能力 | 88 | 36% |
+| SQL/数据库 | 86 | 35% |
 | 机器学习/深度学习 | 69 | 28% |
-| 解决问题 | 68 | 28% |
+| 解决问题 | 67 | 27% |
 | 软件工程 | 64 | 26% |
 | 安全 | 49 | 20% |
 | 测试/质量 | 41 | 17% |
@@ -100,16 +100,16 @@
 | 29 | AIML - Software Engineer, Machine Learning Platform & Infrastructure | Machine Learning and AI | Beijing | 2025年8月25日 | [查看](https://jobs.apple.com/zh-cn/details/200617349/aiml-software-engineer-machine-learning-platform-infrastructure) |
 | 30 | AIML - Sr. Machine Learning Engineer - Data and ML Innovation | Machine Learning and AI | Beijing | 2025年7月25日 | [查看](https://jobs.apple.com/zh-cn/details/200611927/aiml-sr-machine-learning-engineer-data-and-ml-innovation) |
 | 31 | Cellular Protocol Stack Development Engineer-Beijing | Software and Services | Beijing | 2024年5月08日 | [查看](https://jobs.apple.com/zh-cn/details/200550604/cellular-protocol-stack-development-engineer-beijing) |
-| 32 | Engineer Manager - Traffic (ASE) | Software and Services | Shanghai | 2026年12月24日 | [查看](https://jobs.apple.com/zh-cn/details/200702892/engineer-manager-traffic-ase) |
-| 33 | Software Engineer Intern - Core OS | Software and Services | Shanghai | 2026年12月24日 | [查看](https://jobs.apple.com/zh-cn/details/200702434/software-engineer-intern-core-os) |
-| 34 | Lead SRE Software Engineer - ASE Compute | Software and Services | Shanghai | 2026年12月24日 | [查看](https://jobs.apple.com/zh-cn/details/200685607/lead-sre-software-engineer-ase-compute) |
-| 35 | Engineering Program Manager - Applied Machine Learning, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年12月23日 | [查看](https://jobs.apple.com/zh-cn/details/200700708/engineering-program-manager-applied-machine-learning-is-t-ai-data-platforms) |
-| 36 | Senior SRE Software Engineer - ASE Compute | Software and Services | Shanghai | 2026年12月23日 | [查看](https://jobs.apple.com/zh-cn/details/200681913/senior-sre-software-engineer-ase-compute) |
-| 37 | Security Site Reliability Engineer - ASE Security | Software and Services | Shanghai | 2026年12月23日 | [查看](https://jobs.apple.com/zh-cn/details/200698978/security-site-reliability-engineer-ase-security) |
-| 38 | Software Engineering Manager, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年12月22日 | [查看](https://jobs.apple.com/zh-cn/details/200700712/software-engineering-manager-is-t-ai-data-platforms) |
-| 39 | Software Engineer - ETL Platform, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年12月22日 | [查看](https://jobs.apple.com/zh-cn/details/200700715/software-engineer-etl-platform-is-t-ai-data-platforms) |
-| 40 | Revenue Strategy Lead, Apple Ads | Software and Services | Shanghai | 2026年12月22日 | [查看](https://jobs.apple.com/zh-cn/details/200702392/revenue-strategy-lead-apple-ads) |
-| 41 |  Data Center Engineer  | Software and Services | Shanghai | 2026年12月21日 | [查看](https://jobs.apple.com/zh-cn/details/200677835/data-center-engineer) |
+| 32 | Data Scientist, Ad Platforms | Machine Learning and AI | Shanghai | 2026年12月28日 | [查看](https://jobs.apple.com/zh-cn/details/200702208/data-scientist-ad-platforms) |
+| 33 | Engineer Manager - Traffic (ASE) | Software and Services | Shanghai | 2026年12月24日 | [查看](https://jobs.apple.com/zh-cn/details/200702892/engineer-manager-traffic-ase) |
+| 34 | Software Engineer Intern - Core OS | Software and Services | Shanghai | 2026年12月24日 | [查看](https://jobs.apple.com/zh-cn/details/200702434/software-engineer-intern-core-os) |
+| 35 | Lead SRE Software Engineer - ASE Compute | Software and Services | Shanghai | 2026年12月24日 | [查看](https://jobs.apple.com/zh-cn/details/200685607/lead-sre-software-engineer-ase-compute) |
+| 36 | Engineering Program Manager - Applied Machine Learning, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年12月23日 | [查看](https://jobs.apple.com/zh-cn/details/200700708/engineering-program-manager-applied-machine-learning-is-t-ai-data-platforms) |
+| 37 | Senior SRE Software Engineer - ASE Compute | Software and Services | Shanghai | 2026年12月23日 | [查看](https://jobs.apple.com/zh-cn/details/200681913/senior-sre-software-engineer-ase-compute) |
+| 38 | Security Site Reliability Engineer - ASE Security | Software and Services | Shanghai | 2026年12月23日 | [查看](https://jobs.apple.com/zh-cn/details/200698978/security-site-reliability-engineer-ase-security) |
+| 39 | Software Engineering Manager, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年12月22日 | [查看](https://jobs.apple.com/zh-cn/details/200700712/software-engineering-manager-is-t-ai-data-platforms) |
+| 40 | Software Engineer - ETL Platform, IS&T Ai & Data Platforms | Software and Services | Shanghai | 2026年12月22日 | [查看](https://jobs.apple.com/zh-cn/details/200700715/software-engineer-etl-platform-is-t-ai-data-platforms) |
+| 41 | Revenue Strategy Lead, Apple Ads | Software and Services | Shanghai | 2026年12月22日 | [查看](https://jobs.apple.com/zh-cn/details/200702392/revenue-strategy-lead-apple-ads) |
 | 42 | Site Reliability Engineer — Insight Team | Software and Services | Shanghai | 2026年12月21日 | [查看](https://jobs.apple.com/zh-cn/details/200699917/site-reliability-engineer-insight-team) |
 | 43 | Site Reliability Engineer — Insight Team | Software and Services | Shanghai | 2026年12月21日 | [查看](https://jobs.apple.com/zh-cn/details/200699913/site-reliability-engineer-insight-team) |
 | 44 | DevOps Engineering Manager – ETS / Insight | Software and Services | Shanghai | 2026年12月21日 | [查看](https://jobs.apple.com/zh-cn/details/200699923/devops-engineering-manager-ets-insight) |
@@ -333,13 +333,13 @@
 - **数据/大数据**（约 70% 的岗位提及）
 - **沟通协作**（约 70% 的岗位提及）
 - **电子/电气工程**（约 68% 的岗位提及）
-- **Python**（约 66% 的岗位提及）
+- **Python**（约 67% 的岗位提及）
 - **相关学位(本科/硕士)**（约 62% 的岗位提及）
 - **领导力/管理**（约 60% 的岗位提及）
 - **C/C++**（约 56% 的岗位提及）
 - **云计算/分布式**（约 55% 的岗位提及）
 - **Java**（约 37% 的岗位提及）
-- **英语能力**（约 37% 的岗位提及）
+- **英语能力**（约 36% 的岗位提及）
 - **SQL/数据库**（约 35% 的岗位提及）
 
 归纳起来，Apple 对中国区计算机岗位的「共同画像」是：
