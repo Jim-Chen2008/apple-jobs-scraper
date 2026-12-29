@@ -600,6 +600,36 @@
   "description": "You will take ownership of sophisticated characterization and debugging frameworks for Mac platforms. Operating on a global scale, your expertise will bridge the gap between initial hardware architecture and final mass production, directly optimizing the quality of Mac systems. Expect to work closely with diverse, cross-functional engineering teams, with potential travel required to support worldwide operations."
  },
  {
+  "title": "Software Engineer - Generative AI & ML",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200675445",
+  "postingDate": "2026年12月29日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200675445/software-engineer-generative-ai-ml",
+  "minimumQualifications": "8+ years of hands-on experience in ML, backend engineering, data engineering \n1-2 years of hands-on experience in training, fine-tuning, or evaluating LLMs\nFoundational understanding of RAG architectures and vector-based retrieval systems\nExposure to multi-agent orchestration frameworks in Rust and Python.  \nFamiliarity with modern deep learning frameworks such as PyTorch, TensorFlow, or JAX.  \nExperience with data preprocessing, tokenization, and pipeline automation.  \nProficiency in machine learning libraries (transformers, datasets).  \nStrong problem-solving and collaboration skills, with the ability to learn quickly and adapt to production-grade systems.  \nExperience working with Multi-modal LLMs to enable Voice capabilities is a plus or prior experience with STT, TTS systems.\nExperience with deploying to cloud environments (AWS, GCP, on-remote hybrid) is required. \nFluency in written and spoken Chinese to support Greater China market\nBachelor's or Master's degree in Computer Science, Machine Learning, or related field, or equivalent practical experience.",
+  "preferredQualifications": "Strong experience partnering with business and engineering team to deliver AI solutions.",
+  "description": "The Customer Systems - Gen AI Solutions team is responsible for building multi-turn, conversational, agentic LLM-based applications and frameworks to support Apple customers across numerous lines of business. You’ll be contributing hands on to a team that consists of engineers, data scientists & researchers to enhance a multi-modal, multi-agent platform with a key focus on incorporating the latest models and advancements to improve, latency, cost and customer experience. This is an incredible opportunity to contribute innovation & research to a well established generative AI platform within Apple. There is a huge amount of opportunity and growth within this space!"
+ },
+ {
+  "title": "Senior Data Services SRE - ASE Databases",
+  "team": "Software and Services",
+  "teamCode": "SFTWR",
+  "category": "core",
+  "positionId": "200683726",
+  "postingDate": "2026年12月28日",
+  "locations": [
+   "Shanghai"
+  ],
+  "link": "https://jobs.apple.com/zh-cn/details/200683726/senior-data-services-sre-ase-databases",
+  "minimumQualifications": "Demonstrated expertise developing distributed systems, database systems, storage engines, streaming or messaging systems, search platforms, coordination/consensus services, or performance engineering\nDepth in at least one data service technology, and the curiosity to learn others (the specific system matters less than the distributed systems fundamentals behind it)\nUnderstanding of core SRE concepts: monitoring, alerting, and incident management\nUnderstanding of distributed systems concepts (consistency models, replication and consensus protocols, isolation levels, crash and recovery semantics)\nProficient in one or more of: modern Java, Go (golang), Python\nOperating systems concepts (process scheduling, disk and network I/O, performance)\nStrong written and verbal communication skills, and the ability to work effectively with a geographically distributed team\nEducation: BS or MS in Computer Science / related fields or equivalent work experience",
+  "preferredQualifications": "Experience developing critical internet services and/or platform infrastructure\nPerformance engineering (design concepts, profile-guided optimization)\nService management and migrations across bare metal, virtualized (EC2), and containerized (Kubernetes) platforms\nExperience managing services run on Kubernetes\nExperience with EC2, EBS, and Terraform\nFundamentals of system-level hardware and networking components (storage devices and controllers, network interfaces, CPU and memory layout in server-class systems)\nDatacenter architecture (networking topologies, host placement strategies, and failure modes); design of multi-datacenter systems; failure domains; and wide-area networking\nExperience contributing to open source distributed systems projects\nPrior experience with development or maintenance of distributed databases, streaming systems, or storage systems",
+  "description": "ASE Databases SRE teams develop applications and tooling that are safe, reliable, scalable, and fast. This work requires an innovative spirit and an extraordinary degree of care and rigor in engineering. Team members contribute to all major components of our data service deployment infrastructure, including maintenance automation, backup services, monitoring and alerting tooling and dashboards, deployment architecture, and upstream contributions to the open source projects we run, focused on stability, performance, and scaling.\n\nThe team's work is deployed at massive scale, serving millions of queries per second over hundreds of petabytes of data across our data centers worldwide. It also has big impact, forming the platform upon which iCloud and many other internet services at Apple are built. In ASE, your work will benefit hundreds of millions of users and is critical to the success of some of the most visible current and future Apple features.\n\nDay to day, you will own the reliability and performance of one of these platforms at Apple scale. The problems are shared across our teams even when the systems differ: replication and consistency, capacity and cost, safe rollouts across thousands of nodes, multi-datacenter failure domains, and the long tail of performance. Engineers regularly work across team boundaries on tooling and infrastructure common to all of our data services, so depth in one system and curiosity about the others matters more than experience with any specific technology."
+ },
+ {
   "title": "Data Scientist, Ad Platforms",
   "team": "Machine Learning and AI",
   "teamCode": "MLAI",
@@ -855,21 +885,6 @@
   "description": "Apple eBusiness Services team is seeking an outstanding B2B Integration Software Engineer to implement innovative and scalable integration solutions. This is an excellent opportunity for a self motivated, enthusiastic, result oriented person to provide solutions using various integration technology stacks. \n"
  },
  {
-  "title": "Senior Data Services SRE - ASE Databases",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200683726",
-  "postingDate": "2026年12月18日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200683726/senior-data-services-sre-ase-databases",
-  "minimumQualifications": "Demonstrated expertise developing distributed systems, database systems, storage engines, streaming or messaging systems, search platforms, coordination/consensus services, or performance engineering\nDepth in at least one data service technology, and the curiosity to learn others (the specific system matters less than the distributed systems fundamentals behind it)\nUnderstanding of core SRE concepts: monitoring, alerting, and incident management\nUnderstanding of distributed systems concepts (consistency models, replication and consensus protocols, isolation levels, crash and recovery semantics)\nProficient in one or more of: modern Java, Go (golang), Python\nOperating systems concepts (process scheduling, disk and network I/O, performance)\nStrong written and verbal communication skills, and the ability to work effectively with a geographically distributed team\nEducation: BS or MS in Computer Science / related fields or equivalent work experience",
-  "preferredQualifications": "Experience developing critical internet services and/or platform infrastructure\nPerformance engineering (design concepts, profile-guided optimization)\nService management and migrations across bare metal, virtualized (EC2), and containerized (Kubernetes) platforms\nExperience managing services run on Kubernetes\nExperience with EC2, EBS, and Terraform\nFundamentals of system-level hardware and networking components (storage devices and controllers, network interfaces, CPU and memory layout in server-class systems)\nDatacenter architecture (networking topologies, host placement strategies, and failure modes); design of multi-datacenter systems; failure domains; and wide-area networking\nExperience contributing to open source distributed systems projects\nPrior experience with development or maintenance of distributed databases, streaming systems, or storage systems",
-  "description": "ASE Databases SRE teams develop applications and tooling that are safe, reliable, scalable, and fast. This work requires an innovative spirit and an extraordinary degree of care and rigor in engineering. Team members contribute to all major components of our data service deployment infrastructure, including maintenance automation, backup services, monitoring and alerting tooling and dashboards, deployment architecture, and upstream contributions to the open source projects we run, focused on stability, performance, and scaling.\n\nThe team's work is deployed at massive scale, serving millions of queries per second over hundreds of petabytes of data across our data centers worldwide. It also has big impact, forming the platform upon which iCloud and many other internet services at Apple are built. In ASE, your work will benefit hundreds of millions of users and is critical to the success of some of the most visible current and future Apple features.\n\nDay to day, you will own the reliability and performance of one of these platforms at Apple scale. The problems are shared across our teams even when the systems differ: replication and consistency, capacity and cost, safe rollouts across thousands of nodes, multi-datacenter failure domains, and the long tail of performance. Engineers regularly work across team boundaries on tooling and infrastructure common to all of our data services, so depth in one system and curiosity about the others matters more than experience with any specific technology."
- },
- {
   "title": "Software Engineer, Athena Platform Team, IS&T Ai & Data Platforms",
   "team": "Software and Services",
   "teamCode": "SFTWR",
@@ -1003,21 +1018,6 @@
   "minimumQualifications": "Bachelor's or Master's degree in Electrical Engineering, Computer Science, or a related field\nSolid EE fundamentals in battery-powered consumer electronics\nStrong coding skills in Lua and/or Python (familiarity with C/C++ or Shell scripting is a plus)\nKnowledge in hardware test setup, precision measurement, and issue troubleshooting\nExcellent communication skills in both English and Mandarin",
   "preferredQualifications": "Strong EE fundamentals in analog/digital circuits and DC/DC power supplies\nDirect experience in high-volume manufacturing of mobile devices, computers, or consumer electronics\nProficiency in test data post-processing and visualization\nCurious mindset with both intuitive and rigorous problem-solving skills, and a proactive drive to take complex hardware/software issues to closure\nExperience or strong interest in applying AI models to build engineering productivity tools\nStrong technical presentation and written communication skills",
   "description": "This role sits at the intersection of hardware and software, uniquely requiring expertise in both. For every new feature introduced in iPhone, you will design and implement board-level tests in collaboration with EE designers, third-party test vendors, and contract manufacturer (CM) teams. You will also work closely with system integration teams to influence Design for Testability (DFT) and pioneer innovative test methods with minimal test access. Creativity and continuous improvement are highly valued—including leveraging AI models to build internal tools that boost efficiency and accelerate test development and analysis workflows."
- },
- {
-  "title": "Senior Data Services SRE - ASE Databases",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200685601",
-  "postingDate": "2026年12月03日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200685601/senior-data-services-sre-ase-databases",
-  "minimumQualifications": "Demonstrated expertise developing distributed systems, database systems, storage engines, streaming or messaging systems, search platforms, coordination/consensus services, or performance engineering\nDepth in at least one data service technology, and the curiosity to learn others (the specific system matters less than the distributed systems fundamentals behind it)\nUnderstanding of core SRE concepts: monitoring, alerting, and incident management\nUnderstanding of distributed systems concepts (consistency models, replication and consensus protocols, isolation levels, crash and recovery semantics)\nProficient in one or more of: modern Java, Go (golang), Python\nOperating systems concepts (process scheduling, disk and network I/O, performance)\nStrong written and verbal communication skills, and the ability to work effectively with a geographically distributed team\nEducation: BS or MS in Computer Science / related fields or equivalent work experience",
-  "preferredQualifications": "Experience developing critical internet services and/or platform infrastructure\nPerformance engineering (design concepts, profile-guided optimization)\nService management and migrations across bare metal, virtualized (EC2), and containerized (Kubernetes) platforms\nExperience managing services run on Kubernetes\nExperience with EC2, EBS, and Terraform\nFundamentals of system-level hardware and networking components (storage devices and controllers, network interfaces, CPU and memory layout in server-class systems)\nDatacenter architecture (networking topologies, host placement strategies, and failure modes); design of multi-datacenter systems; failure domains; and wide-area networking\nExperience contributing to open source distributed systems projects\nPrior experience with development or maintenance of distributed databases, streaming systems, or storage systems",
-  "description": "\nASE Databases SRE teams develop applications and tooling that are safe, reliable, scalable, and fast. This work requires an innovative spirit and an extraordinary degree of care and rigor in engineering. Team members contribute to all major components of our data service deployment infrastructure, including maintenance automation, backup services, monitoring and alerting tooling and dashboards, deployment architecture, and upstream contributions to the open source projects we run, focused on stability, performance, and scaling.\n\nThe team's work is deployed at massive scale, serving millions of queries per second over hundreds of petabytes of data across our data centers worldwide. It also has big impact, forming the platform upon which iCloud and many other internet services at Apple are built. In ASE, your work will benefit hundreds of millions of users and is critical to the success of some of the most visible current and future Apple features.\n\nDay to day, you will own the reliability and performance of one of these platforms at Apple scale. The problems are shared across our teams even when the systems differ: replication and consistency, capacity and cost, safe rollouts across thousands of nodes, multi-datacenter failure domains, and the long tail of performance. Engineers regularly work across team boundaries on tooling and infrastructure common to all of our data services, so depth in one system and curiosity about the others matters more than experience with any specific technology."
  },
  {
   "title": "Senior Software Engineer - ASE Data Services",
@@ -2126,21 +2126,6 @@
   ],
   "link": "https://jobs.apple.com/zh-cn/details/200685583/software-engineer-cloud-services-engineering",
   "minimumQualifications": "3+ years of experience of strong Kubernetes knowledge\n3+ years of experience in Go (Python is a plus) and API patterns using REST/gRPC\nExperience with developer tooling and containerization.\nExperience operating and developing infrastructure and services in public cloud environments\nExcellent communication skills, capable of working with cross-functional technical and business teams and varying levels of management, in a professional manner.\nBachelor's in Computer Science or equivalent",
-  "preferredQualifications": "NA",
-  "description": "This is a highly technical, hands-on role within Apple Services Engineering. You'll be instrumental in designing, implementing, and managing new capabilities and tools for Kubernetes across both data centers and private compute environments, as well as public cloud services. We're looking for someone with extensive and deep experience in infrastructure and application management, coupled with practical knowledge of Kubernetes, public cloud platforms, software engineering, operations, and automation. You'll be responsible for ensuring the robust and scalable operation of our Kubernetes infrastructure, supporting critical Apple services. A key aspect of this role involves building and managing relationships with a diverse set of internal customers who rely on the platform. Your ability to collaborate effectively will be critical to our collective success. You'll be joining a team of highly skilled, enthusiastic, and passionate engineers working in a leading-edge and constantly evolving space."
- },
- {
-  "title": "Software Engineer - Cloud Services Engineering",
-  "team": "Software and Services",
-  "teamCode": "SFTWR",
-  "category": "core",
-  "positionId": "200685581",
-  "postingDate": "2026年9月24日",
-  "locations": [
-   "Shanghai"
-  ],
-  "link": "https://jobs.apple.com/zh-cn/details/200685581/software-engineer-cloud-services-engineering",
-  "minimumQualifications": "3+ YOE of strong Kubernetes knowledge\n3+ YOE of proficiency with various programming languages such as Go or Python or C++ and API patterns using REST/gRPC\nExperience with developer tooling and containerization.\nExperience operating and developing infrastructure and services in public cloud environments\nExcellent communication skills, capable of working with cross-functional technical and business teams and varying levels of management, in a professional manner.\nBachelor's in Computer Science or equivalent",
   "preferredQualifications": "NA",
   "description": "This is a highly technical, hands-on role within Apple Services Engineering. You'll be instrumental in designing, implementing, and managing new capabilities and tools for Kubernetes across both data centers and private compute environments, as well as public cloud services. We're looking for someone with extensive and deep experience in infrastructure and application management, coupled with practical knowledge of Kubernetes, public cloud platforms, software engineering, operations, and automation. You'll be responsible for ensuring the robust and scalable operation of our Kubernetes infrastructure, supporting critical Apple services. A key aspect of this role involves building and managing relationships with a diverse set of internal customers who rely on the platform. Your ability to collaborate effectively will be critical to our collective success. You'll be joining a team of highly skilled, enthusiastic, and passionate engineers working in a leading-edge and constantly evolving space."
  },
