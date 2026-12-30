@@ -16,14 +16,14 @@
    }
   ],
   "positionId": "114438029",
-  "postingDate": "2026年12月29日",
+  "postingDate": "2026年12月30日",
   "postingTitle": "CN-Store Leader",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-29T07:57:21.345249131Z",
+  "postDateInGMT": "2026-12-30T07:43:38.265314609Z",
   "transformedPostingTitle": "cn-store-leader",
   "reqId": "PIPE-114438029",
   "managedPipelineRole": true,
@@ -56,14 +56,14 @@
    }
   ],
   "positionId": "114438255",
-  "postingDate": "2026年12月29日",
+  "postingDate": "2026年12月30日",
   "postingTitle": "CN-Senior Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-29T07:57:21.345257197Z",
+  "postDateInGMT": "2026-12-30T07:43:38.265323084Z",
   "transformedPostingTitle": "cn-senior-manager",
   "reqId": "PIPE-114438255",
   "managedPipelineRole": true,
@@ -96,14 +96,14 @@
    }
   ],
   "positionId": "114438027",
-  "postingDate": "2026年12月29日",
+  "postingDate": "2026年12月30日",
   "postingTitle": "CN-Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-29T07:57:21.345258731Z",
+  "postDateInGMT": "2026-12-30T07:43:38.265324290Z",
   "transformedPostingTitle": "cn-manager",
   "reqId": "PIPE-114438027",
   "managedPipelineRole": true,
@@ -136,14 +136,14 @@
    }
   ],
   "positionId": "114438030",
-  "postingDate": "2026年12月29日",
+  "postingDate": "2026年12月30日",
   "postingTitle": "CN-Specialist",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-29T07:57:21.345260315Z",
+  "postDateInGMT": "2026-12-30T07:43:38.265325513Z",
   "transformedPostingTitle": "cn-specialist",
   "reqId": "PIPE-114438030",
   "managedPipelineRole": true,
@@ -3200,6 +3200,46 @@
   "postExternal": true
  },
  {
+  "id": "200605245-3715",
+  "jobSummary": "Here at Apple, the development and integration of revolutionary materials into our products are essential to the mechanical and electrical integrity, aesthetics, and overall feel our customers have come to expect. Our Materials Engineering Product Design team is dedicated to creating and optimizing these materials—bridging fundamental polymer chemistry with real-world product innovation across all product lines.",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200605245",
+  "postingDate": "2026年12月30日",
+  "postingTitle": "Internship – Polymer Chemistry & Materials Engineer",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-30T07:00:31.876Z",
+  "transformedPostingTitle": "internship-polymer-chemistry-materials-engineer",
+  "reqId": "200605245-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Hardware",
+   "teamID": "teamsAndSubTeams-HRDWR",
+   "teamCode": "HRDWR"
+  },
+  "type": "PIPE",
+  "homeOffice": false,
+  "jobPositionId": "PIPE-200605245",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
   "id": "200675445-3715",
   "jobSummary": "Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world? Join Apple’s Information Systems and Technology (IS&T) organization.  IS&T is the engine behind everything Apple does for customers and for the people who build for them. It’s Apple’s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions, and keeping the technology that defines modern life running flawlessly, IS&T makes the impossible feel effortless.Do you love building solutions to handle global complexity and immense scale? Imagine what you could do here.\n\nCustomer Systems is part of IS&T and drives the technology behind Apple's customer support experience — from contact center operations to the software powering the iconic Genius Bar. The team also builds and operates AppleCare's online support platform, which handles 6 billion visits per year, delivering seamless, high-quality support to Apple customers around the globe.",
   "locations": [
@@ -4676,6 +4716,46 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200697888",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200697856-3715",
+  "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work. \n\nWe’re a diverse collective of thinkers and doers, continuously reimagining our products and practices to help people do what they love in new ways. That innovation is inspired by a shared commitment to great work — and to each other. Because learning from the people here means we’re learning from the best. Retail Operations creates the tools and programs that empower our teams to provide, a one of a kind, only at Apple experience. We do this by obsessing over the employee and customer experience, and driving a global strategy that sets the bar. \n\nThe Today at Apple Operations team enables stores to create the best learning experiences and events that inspire customers to discover, own, and love Apple products and services. We collaborate cross-functionally, define success metrics, analyze performance, and partner globally to ensure seamless implementation and continuous improvement of initiatives.\n\nWe are looking for an outstanding Program Manager that is skilled at creating, building, leading, ideating, planning, and driving tools, programs, and resources that enable and equip teams and leaders to best care for\ncustomers. This Program Manager will deliver on Appleʼs goals and objectives for Retail by giving teams everything they need to remove friction in the customer experience while ensuring leaders are equipped and supported in leading their teams.\n",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SGI",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Shanghai",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200697856",
+  "postingDate": "2026年12月17日",
+  "postingTitle": "Program Manager, Retail Operations - Today At Apple",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-12-17T06:14:57.346Z",
+  "transformedPostingTitle": "program-manager-retail-operations-today-at-apple",
+  "reqId": "200697856-3715",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Apple Retail",
+   "teamID": "teamsAndSubTeams-APPST",
+   "teamCode": "APPST"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200697856",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -6196,46 +6276,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200682872",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200690318-3715",
-  "jobSummary": "The people here at Apple don't just build products - they build the kind of wonder that's revolutionized entire industries. It's the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry- leading environmental efforts. Join Apple, and help us leave the world better than we found it.  This position will give you the opportunity to bring our revolutionary products and amazing technology to the world by working closely with our global Apple teams to discover the root cause of product failures. You will be given every resource you need to push the boundaries of what is possible, to do the best work of your life.\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200690318",
-  "postingDate": "2026年12月01日",
-  "postingTitle": "Failure Analysis Engineer - Electrical Engineering",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-12-01T01:52:13.783Z",
-  "transformedPostingTitle": "failure-analysis-engineer-electrical-engineering",
-  "reqId": "200690318-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Hardware",
-   "teamID": "teamsAndSubTeams-HRDWR",
-   "teamCode": "HRDWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200690318",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -8600,46 +8640,6 @@
   "postExternal": true
  },
  {
-  "id": "200690330-3715",
-  "jobSummary": "Imagine what you could do here! At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. The people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it.\n\nNew Product Operations is pivotal to the dynamic development and launch of Apple’s products. A successful NPI OPM Intern is a natural facilitator; is driven, organized and detail-oriented; has a strong interest in program/project management; communicates with ease at all levels; thrives in an ambiguous environment; is adept at facilitating actions; leads through relationships and influence; and displays grace under fire.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200690330",
-  "postingDate": "2026年11月02日",
-  "postingTitle": "Module NPI OPM Intern",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-11-02T00:54:25.419Z",
-  "transformedPostingTitle": "module-npi-opm-intern",
-  "reqId": "200690330-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Operations and Supply Chain",
-   "teamID": "teamsAndSubTeams-OPMFG",
-   "teamCode": "OPMFG"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200690330",
-  "isMultiLocation": true,
-  "postExternal": true
- },
- {
   "id": "200677505-3715",
   "jobSummary": "Apple’s IS&T Retail Engineering team is seeking a SDET to own quality across our retail ecosystem — spanning eCommerce backend services, SAP integrations, and cross-functional end-to-end workflows. This is a hands-on technical leadership role: you’ll architect automation frameworks, lead testing strategy across multiple concurrent projects, and drive quality standards organization-wide.\n\nYou’ll work at the intersection of backend development, test automation, and program coordination — ensuring that features shipping to apple.com/shop and supporting retail systems meet Apple’s bar for reliability, performance, and customer experience.",
   "locations": [
@@ -10400,46 +10400,6 @@
   "postExternal": true
  },
  {
-  "id": "200686513-3715",
-  "jobSummary": "Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world? Join Apple’s Information Systems and Technology (IS&T) organization. IS&T is the engine behind everything Apple does for customers and for the people who build for them. It’s Apple’s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions, and keeping the technology that defines modern life running flawlessly, IS&T makes the impossible feel effortless.\nDo you love building solutions to handle global complexity and immense scale? Imagine what you could do here.\nRetail and Marcom Engineering, an IS&T team, builds and operates the systems and experiences that connect Apple's products with its customers. The team owns the technology behind both Apple's online and physical stores and drives the interactive marketing experiences and tools that keep creative operations moving. Together, those functions deliver the technology behind every product story Apple tells and every purchase a customer makes.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200686513",
-  "postingDate": "2026年10月14日",
-  "postingTitle": "Software Development Engineer in Test ",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-10-14T08:14:39.094Z",
-  "transformedPostingTitle": "software-development-engineer-in-test",
-  "reqId": "200686513-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200686513",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200688982-3715",
   "jobSummary": "At Apple, we work every day to create products that enrich people’s lives. Our Apple Ads group makes it possible for people around the world to easily access informative and imaginative content on their devices while helping publishers and developers promote and monetize their work. Our technology and services power advertising in the App Store, Apple News, Apple Maps and Apple TV. Our platforms are highly-performant, deployed at scale, and setting new standards for enabling effective advertising while protecting user privacy. Launched in 2016, Apple Advertising is an easy, efficient and fast-growing platform for app discovery. Apple Ads is becoming the app promotion platform of choice for iOS developers. Apple is a place where extraordinary people gravitate in order to do their best work.\n\nIf you are excited by the idea of making a real impact, and joining a team where we pride ourselves in being one of the most diverse and inclusive companies in the world, a career with Apple might be your dream job. Apple is redefining advertising on mobile devices while reaching hundreds of millions of iPhone and iPad users around the world. Through Apple Ads, advertisers and publishers get access to the most engaged consumers in the market. We’re looking for a Platform Specialist with demonstrated success to join the Global Enterprise Accounts team in our Apple Ads business.",
   "locations": [
@@ -11320,46 +11280,6 @@
   "postExternal": true
  },
  {
-  "id": "200686088-3715",
-  "jobSummary": "Imagine what you could do here. At Apple, innovative ideas have a way of quickly becoming extraordinary products, services, and customer experiences. This is where individual imaginations and experiences gather together that leads to great work. Bring passion and dedication to your job and there's no telling what you could accomplish!\n\nThe people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it!\n\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200686088",
-  "postingDate": "2026年10月06日",
-  "postingTitle": "Manufacturing Design Engineer - Intern",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-10-06T18:05:03.542Z",
-  "transformedPostingTitle": "manufacturing-design-engineer-intern",
-  "reqId": "200686088-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Operations and Supply Chain",
-   "teamID": "teamsAndSubTeams-OPMFG",
-   "teamCode": "OPMFG"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200686088",
-  "isMultiLocation": true,
-  "postExternal": true
- },
- {
   "id": "200686071-3715",
   "jobSummary": "Imagine what you could do here. At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it. \n\nActing as a key interface among Worldwide Operations Team, strategic suppliers and contract manufacturers, APO GSSM is responsible for managing strategic and tactical initiatives of the Apple supply chain. This role will focus on a specific commodity and will play a critical role in the overall success of the Apple Operation.",
   "locations": [
@@ -11760,46 +11680,6 @@
   "postExternal": true
  },
  {
-  "id": "200684393-3715",
-  "jobSummary": "Imagine what we could do together. At Apple, new ideas have a way of becoming excellent products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. The people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts.\n\nApple's B2B team manages critical integrations with Apple's supply chain partners such as manufacturers, logistics providers, banks, resellers and business customers. We are seeking a technically hands on individual with a real passion for programming and automation.\n\nJoin our dynamic team as a Software Reliability Engineer (SRE) and dive into innovative work culture fueled by machine learning, anomaly detection and threat detection. Collaborate with a highly motivated team of professionals who push boundaries and delivering exceptional results. This position offers an exciting opportunity to build your career as an SRE in a supportive environment, where continuous learning and professional development are prioritized. \n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200684393",
-  "postingDate": "2026年9月28日",
-  "postingTitle": "Site Reliability Engineer, eBusiness Services",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-28T02:50:36.699Z",
-  "transformedPostingTitle": "site-reliability-engineer-ebusiness-services",
-  "reqId": "200684393-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200684393",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200685583-3715",
   "jobSummary": "Imagine what you could do at Apple! Here, phenomenal ideas have a way of becoming great products, services, and customer experiences very quickly. We are seeking an extraordinary Software Engineer to join us in Apple Services Engineering focusing on designing, implementing, and managing new capabilities and tools for Kubernetes across data centers, private compute, and public cloud environments. Our team is responsible for ensuring the robust and scalable Kubernetes infrastructure, supporting critical Apple services, and collaborating with diverse internal customers. If this interests your creative and development chops, come join our team!",
   "locations": [
@@ -11836,46 +11716,6 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200685583",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200685611-3715",
-  "jobSummary": "The Apple Services Engineering (ASE) team is one of the most exciting examples of Apple’s long-held passion for combining art and technology. These are the people who power the App Store, Apple TV, Apple Music, Apple Podcasts, and Apple Books. And they do it on a massive scale, meeting Apple’s high expectations with high performance to deliver a huge variety of entertainment in over 35 languages to more than 150 countries. These engineers build secure, end-to-end solutions. They develop the custom software used to process all the creative work, the tools that providers use to deliver that media, all the server-side systems, and the APIs for many Apple services. Thanks to Apple’s unique integration of hardware, software, and services, engineers here partner to get behind a single unified vision. That vision always includes a deep commitment to strengthening Apple’s privacy policy, one of Apple’s core values. Although services are a bigger part of Apple’s business than ever before, these teams remain small, forward-thinking, and cross-functional, offering greater exposure to the array of opportunities here.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200685611",
-  "postingDate": "2026年9月24日",
-  "postingTitle": "Senior SRE Software Engineer - Software Developer Platform",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-24T17:30:56.314Z",
-  "transformedPostingTitle": "senior-sre-software-engineer-software-developer-platform",
-  "reqId": "200685611-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200685611",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -11960,46 +11800,6 @@
   "postExternal": true
  },
  {
-  "id": "200685591-3715",
-  "jobSummary": "Apple's Services Engineering organization (ASE) is seeking an experienced data systems engineering manager to join our Databases SRE organization. The organization is expanding its footprint into Shanghai and is seeking an experienced engineering manager to build out and lead this site.  The Databases SRE organization is responsible for the full portfolio of database and data service technologies that Apple's internet services are built on, Apache Cassandra, Apache Kafka, Apache Solr, Redis/Valkey, etcd and other coordination services, and the platforms that run them. This is a cross-service role from day one: you will build and lead a team accountable for the reliability, scalability, and performance of all of these technologies as operated from the Shanghai site, and act as the site lead for the Databases SRE organization there.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200685591",
-  "postingDate": "2026年9月24日",
-  "postingTitle": "Data Services SRE Manager - ASE Databases",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-24T17:28:16.493Z",
-  "transformedPostingTitle": "data-services-sre-manager-ase-databases",
-  "reqId": "200685591-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200685591",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200685016-3715",
   "jobSummary": "At Apple, we believe extraordinary products start with extraordinary design and manufacturing innovation. The iPhone Tooling Engineering team operates at the intersection of mechanical product design, precision tooling architecture, and advanced manufacturing processes. We turn ambitious industrial design concepts into millions of flawless parts, pushing the boundaries of what is possible in tooling technology, materials processing, and dimensional precision.\n\nAs a Tooling Engineering Intern on the iPhone team, you will collaborate with seasoned tooling engineers, product designers, and cross-functional operations teams. You will dive into real-world engineering challenges—ranging from high-precision mold design analysis and simulation to advanced manufacturing trials and root-cause troubleshooting. This internship is designed to give you hands-on exposure to world-class manufacturing engineering while helping you build a solid foundation for your engineering career.\n",
   "locations": [
@@ -12037,46 +11837,6 @@
   "homeOffice": false,
   "jobPositionId": "REQ-200685016",
   "isMultiLocation": true,
-  "postExternal": true
- },
- {
-  "id": "200685355-3715",
-  "jobSummary": " Imagine what you can do here at Apple! Apple is a place where extraordinary people gather to do their lives' best work. We believe hard work, creativity, and innovation fuel the ultimate customer experience. Each customer engagement is an opportunity to delight, engage, and inspire – and by focusing on the smallest of details, we can make big impacts on our customers. We are looking for a Full Stack Developer with a solid background in building applications and services across both front-end and back-end, using Java/J2EE & Spring frameworks alongside modern client-side technologies, and who is comfortable leveraging AI-assisted development tools to accelerate and improve the quality of software delivery. Work in an enterprise environment building innovative, end-to-end client-facing web applications — from database and services layer through to the UI. In this Software Engineer position, work on a team of software engineers building innovative, fast, and interactive applications incorporating the best technologies available, including AI/ML-powered capabilities. You'll work closely with our business collaborators and other partners to implement new solutions. In this role, work with other dedicated engineering minds across the company on some of the coolest technologies. Bring a passion for quality, a keen eye for detail, and curiosity for how AI can improve both the products we build and the way we build them, and you will be an outstanding fit. We need a motivated, critical problem solver with a sharp eye for detail, who can instrument, analyze, and identify bottlenecks in current processes — and use modern tooling, including AI, to come up with innovative solutions to address these. Come join us to do the best work of your life with a dedicated group of people. Bring your passion and dedication to the job and there's no telling what you could accomplish! ",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200685355",
-  "postingDate": "2026年9月24日",
-  "postingTitle": "Full Stack Developer, Enterprise Systems ",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-24T02:45:51.613Z",
-  "transformedPostingTitle": "full-stack-developer-enterprise-systems",
-  "reqId": "200685355-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200685355",
-  "isMultiLocation": false,
   "postExternal": true
  },
  {
@@ -12156,46 +11916,6 @@
   "type": "PIPE",
   "homeOffice": false,
   "jobPositionId": "PIPE-200685033",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200685348-3715",
-  "jobSummary": "The people here at Apple don’t just build products — we craft the kind of wonder that’s revolutionised entire industries. It’s the diversity of those people and their ideas that supports the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple and help us leave the world better than we found it.  Apple’s SAP Technology team is seeking a highly skilled SAP Basis Administrator to handle and optimise large-scale SAP systems that support critical business functions. The role focuses on ensuring system scalability, availability, performance, infrastructure security, and software lifecycle management. The ideal candidate will bring passion, creativity, and problem-solving ability to a multifaceted global environment.",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200685348",
-  "postingDate": "2026年9月23日",
-  "postingTitle": "SAP Basis Infra Engineer",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-09-23T15:31:30.707Z",
-  "transformedPostingTitle": "sap-basis-infra-engineer",
-  "reqId": "200685348-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200685348",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -13076,7 +12796,7 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200681409",
-  "isMultiLocation": false,
+  "isMultiLocation": true,
   "postExternal": true
  },
  {
@@ -14040,46 +13760,6 @@
   "postExternal": true
  },
  {
-  "id": "200678394-3715",
-  "jobSummary": "Joint Mobile Engineering Team (JMET) is a security engineering team that provides critical services for Apple across every product line. From manufacturing to customer-facing operations, the team's services span the entire lifecycle of most Apple hardware. The team designs, implements, and supports services that improve customer safety and privacy through security services tightly coupled with hardware — including server-side solutions that activate Apple devices worldwide and support Apple's efforts in eSIM. The team works closely with cross-functional teams across Apple, as well as carriers and other third parties. Many of the team's services are referenced in the iOS Security Guide or discussed publicly online.\n\nAs a Site Reliability Engineer, you will participate in initiatives that are important to the success of upcoming product launches and security initiatives. You will also work with large cross-functional teams to align expectations and validate the work you're doing.\n\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200678394",
-  "postingDate": "2026年8月25日",
-  "postingTitle": "Site Reliability Engineer",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-25T23:12:53.498Z",
-  "transformedPostingTitle": "site-reliability-engineer",
-  "reqId": "200678394-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200678394",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200678894-3715",
   "jobSummary": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.\n\nHere on the Apple Store Online team, we are responsible for Apple’s largest store. Our main goal is to deliver a magical, personal digital experience where customers can shop, buy and learn everything Apple, wherever they are. Each customer should feel like they are our only customer and our job is to set the bar for the experience they receive. To run such an extraordinary store, it takes extraordinary people, and we are looking for someone to help us do extraordinary things.\n\nWe are looking for a passionate, highly motivated, and hands-on applied Senior Machine Learning Engineer. This role will assist our Online Retail Decision Automation team by helping to research and develop the next generation of algorithms used to drive the Apple Online experience! The role spans central areas of our Apple Online Store including developing models for product search, recommendation systems (e.g. ranking, page generation), personalization (e.g. evidence, messaging, marketing), Generative AI and\noptimizing Apple-wide systems & infrastructure. As a member of the fast-paced team, you will have the outstanding and great opportunity to be part of new projects and craft upcoming products that will delight and encourage millions of Appleʼs customers ever day.",
   "locations": [
@@ -14720,86 +14400,6 @@
   "postExternal": true
  },
  {
-  "id": "200676555-3715",
-  "jobSummary": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. You will become part of a hands-on development team that sets the standard in cultivating excellence, creativity and innovation. Here, you’ll do more than join something — you’ll define something.\n\nAs one of us (SiP process NPI team), you will interface between internal product/device design, quality, supply chain, and the external suppliers to develop and deploy new System-in-Package (SiP) technologies. We are looking for individuals who are innovative with a proven track record to bring packaging solution from concept to high-volume manufacturing.\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200676555",
-  "postingDate": "2026年8月17日",
-  "postingTitle": "Product Design Engineer - SiP NPI",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-17T21:04:50.724Z",
-  "transformedPostingTitle": "product-design-engineer-sip-npi",
-  "reqId": "200676555-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Operations and Supply Chain",
-   "teamID": "teamsAndSubTeams-OPMFG",
-   "teamCode": "OPMFG"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200676555",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200677850-3715",
-  "jobSummary": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. We are looking for a great service reliability engineer to design, build and operate tools and automated systems to help run the edge infrastructure that delivers Apple's services to customers across China. If you are passionate and curious in how internet and DNS works at a fundamental level and like operating systems at scale, this is the role for you.\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200677850",
-  "postingDate": "2026年8月17日",
-  "postingTitle": "Service Reliability Engineer, Edge Services ",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-17T16:38:36.438Z",
-  "transformedPostingTitle": "service-reliability-engineer-edge-services",
-  "reqId": "200677850-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200677850",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
   "id": "200677286-3715",
   "jobSummary": "Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world? Join Apple’s Information Systems and Technology (IS&T) organization. IS&T is the engine behind everything Apple does for customers and for the people who build for them. It’s Apple’s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions, and keeping the technology that defines modern life running flawlessly, IS&T makes the impossible feel effortless.  \n\nDo you love building solutions to handle global complexity and immense scale? Imagine what you could do here. IS&T Asia Pacific (APAC) brings together all IS&T functions across the Asia Pacific region, partnering with global leadership to deliver key programs at a regional level. The team works closely with APAC business and sales teams, providing real-time visibility into how IS&T systems and tools are performing across the region.\n",
   "locations": [
@@ -15316,46 +14916,6 @@
   "type": "PIPE",
   "homeOffice": false,
   "jobPositionId": "PIPE-200676915",
-  "isMultiLocation": false,
-  "postExternal": true
- },
- {
-  "id": "200675978-3715",
-  "jobSummary": "AI & Data Platforms (AiDP) is IS&T's engine for AI-powered innovation. The team brings together data, application development, and machine learning — including generative AI — along with data services and customer success functions, to help IS&T build solutions more efficiently and streamline the adoption and embedding of generative AI across Apple.\n\nApple's AI & Data Platform (AiDP) Data Services organization is seeking an experienced, versatile engineering leader to head our Data Services SRE organization. This leader will manage a group of engineering managers and technical leads responsible for cross-cutting software and platform tooling that manages a fleet of relational, distributed-SQL, document, search, and analytics engines powering some of Apple's most critical internet services, deployed at massive scale across data centers worldwide. In AiDP, your leadership will directly shape the reliability and scalability of platforms benefiting hundreds of millions of users, and will be critical to the success of some of the most visible current and future Apple features.\n",
-  "locations": [
-   {
-    "postLocationId": "postLocation-SGI",
-    "city": "",
-    "stateProvince": "",
-    "countryName": "China",
-    "metro": "",
-    "region": "",
-    "name": "Shanghai",
-    "countryID": "iso-country-CHN",
-    "level": 5
-   }
-  ],
-  "positionId": "200675978",
-  "postingDate": "2026年8月08日",
-  "postingTitle": "Engineering Manager, Data Services, IS&T Ai & Data Platforms",
-  "localeInfo": {
-   "languageCode": "en_US",
-   "dateFormat": "MMM D, YYYY",
-   "defaultLocaleCode": "zh-CN"
-  },
-  "postDateInGMT": "2026-08-08T00:23:24.956Z",
-  "transformedPostingTitle": "engineering-manager-data-services-is-t-ai-data-platforms",
-  "reqId": "200675978-3715",
-  "managedPipelineRole": false,
-  "standardWeeklyHours": 40,
-  "team": {
-   "teamName": "Software and Services",
-   "teamID": "teamsAndSubTeams-SFTWR",
-   "teamCode": "SFTWR"
-  },
-  "type": "REQ",
-  "homeOffice": false,
-  "jobPositionId": "REQ-200675978",
   "isMultiLocation": false,
   "postExternal": true
  },
@@ -19276,7 +18836,7 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200688401",
-  "isMultiLocation": false,
+  "isMultiLocation": true,
   "postExternal": true
  },
  {
@@ -20596,6 +20156,46 @@
   "type": "REQ",
   "homeOffice": false,
   "jobPositionId": "REQ-200684989",
+  "isMultiLocation": false,
+  "postExternal": true
+ },
+ {
+  "id": "200676555-3916",
+  "jobSummary": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. You will become part of a hands-on development team that sets the standard in cultivating excellence, creativity and innovation. Here, you’ll do more than join something — you’ll define something.\n\nAs one of us (SiP process NPI team), you will interface between internal product/device design, quality, supply chain, and the external suppliers to develop and deploy new System-in-Package (SiP) technologies. We are looking for individuals who are innovative with a proven track record to bring packaging solution from concept to high-volume manufacturing.\n",
+  "locations": [
+   {
+    "postLocationId": "postLocation-SUZ",
+    "city": "",
+    "stateProvince": "",
+    "countryName": "China",
+    "metro": "",
+    "region": "",
+    "name": "Suzhou",
+    "countryID": "iso-country-CHN",
+    "level": 5
+   }
+  ],
+  "positionId": "200676555",
+  "postingDate": "2026年8月17日",
+  "postingTitle": "Product Design Engineer - SiP NPI",
+  "localeInfo": {
+   "languageCode": "en_US",
+   "dateFormat": "MMM D, YYYY",
+   "defaultLocaleCode": "zh-CN"
+  },
+  "postDateInGMT": "2026-08-17T21:04:50.724Z",
+  "transformedPostingTitle": "product-design-engineer-sip-npi",
+  "reqId": "200676555-3916",
+  "managedPipelineRole": false,
+  "standardWeeklyHours": 40,
+  "team": {
+   "teamName": "Operations and Supply Chain",
+   "teamID": "teamsAndSubTeams-OPMFG",
+   "teamCode": "OPMFG"
+  },
+  "type": "REQ",
+  "homeOffice": false,
+  "jobPositionId": "REQ-200676555",
   "isMultiLocation": false,
   "postExternal": true
  },
