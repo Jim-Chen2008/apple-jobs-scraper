@@ -16,14 +16,14 @@
    }
   ],
   "positionId": "114438029",
-  "postingDate": "2026年12月30日",
+  "postingDate": "2026年12月31日",
   "postingTitle": "CN-Store Leader",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-30T07:43:38.265314609Z",
+  "postDateInGMT": "2026-12-31T07:46:35.682617152Z",
   "transformedPostingTitle": "cn-store-leader",
   "reqId": "PIPE-114438029",
   "managedPipelineRole": true,
@@ -56,14 +56,14 @@
    }
   ],
   "positionId": "114438255",
-  "postingDate": "2026年12月30日",
+  "postingDate": "2026年12月31日",
   "postingTitle": "CN-Senior Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-30T07:43:38.265323084Z",
+  "postDateInGMT": "2026-12-31T07:46:35.682625759Z",
   "transformedPostingTitle": "cn-senior-manager",
   "reqId": "PIPE-114438255",
   "managedPipelineRole": true,
@@ -96,14 +96,14 @@
    }
   ],
   "positionId": "114438027",
-  "postingDate": "2026年12月30日",
+  "postingDate": "2026年12月31日",
   "postingTitle": "CN-Manager",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-30T07:43:38.265324290Z",
+  "postDateInGMT": "2026-12-31T07:46:35.682627162Z",
   "transformedPostingTitle": "cn-manager",
   "reqId": "PIPE-114438027",
   "managedPipelineRole": true,
@@ -136,14 +136,14 @@
    }
   ],
   "positionId": "114438030",
-  "postingDate": "2026年12月30日",
+  "postingDate": "2026年12月31日",
   "postingTitle": "CN-Specialist",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
-  "postDateInGMT": "2026-12-30T07:43:38.265325513Z",
+  "postDateInGMT": "2026-12-31T07:46:35.682629180Z",
   "transformedPostingTitle": "cn-specialist",
   "reqId": "PIPE-114438030",
   "managedPipelineRole": true,
@@ -17681,7 +17681,7 @@
  },
  {
   "id": "200699501-3435",
-  "jobSummary": "Imaging what you could do here! At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. \n\nIn this highly visible and highly hands-on role, you will have the chance to create a significant impact on Apple Products and leave a footprint for years to come. We have an opportunity for an accomplished quality engineer to lead development, and ramp for cutting edge product designs!\n",
+  "jobSummary": "Imagine what you could do here! At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. \n\nIn this highly visible and highly hands-on role, you will have the chance to create a significant impact on Apple Products and leave a footprint for years to come. We have an opportunity for an accomplished quality engineer to lead development, and ramp for cutting edge product designs!\n",
   "locations": [
    {
     "postLocationId": "postLocation-SHZ",
@@ -18897,14 +18897,14 @@
   ],
   "positionId": "200687858",
   "postingDate": "2026年10月16日",
-  "postingTitle": "Manufacturing Quality Engineering Intern, Brittles ",
+  "postingTitle": "Manufacturing Quality Engineering Intern (AI/ML)",
   "localeInfo": {
    "languageCode": "en_US",
    "dateFormat": "MMM D, YYYY",
    "defaultLocaleCode": "zh-CN"
   },
   "postDateInGMT": "2026-10-16T01:51:39.582Z",
-  "transformedPostingTitle": "manufacturing-quality-engineering-intern-brittles",
+  "transformedPostingTitle": "manufacturing-quality-engineering-intern-ai-ml",
   "reqId": "200687858-3435",
   "managedPipelineRole": false,
   "standardWeeklyHours": 40,
@@ -20081,7 +20081,7 @@
  },
  {
   "id": "200691879-3916",
-  "jobSummary": "Imaging what you could do here! At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. \n\nIn this highly visible and highly hands-on role, you will have the chance to create a significant impact on Apple Products and leave a footprint for years to come. We have an opportunity for an accomplished quality engineer to lead development, and ramp for cutting edge product designs!\n",
+  "jobSummary": "Imagine what you could do here! At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. \n\nIn this highly visible and highly hands-on role, you will have the chance to create a significant impact on Apple Products and leave a footprint for years to come. We have an opportunity for an accomplished quality engineer to lead development, and ramp for cutting edge product designs!\n",
   "locations": [
    {
     "postLocationId": "postLocation-SUZ",
